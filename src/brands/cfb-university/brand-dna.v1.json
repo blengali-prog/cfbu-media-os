@@ -1,0 +1,91 @@
+{
+  "brand": "cfb-university",
+  "version": 1,
+  "status": "draft",
+  "created": "2026-12-01",
+  "sources": {
+    "references": 13,
+    "logo": "assets/brands/cfb-university/logo.png",
+    "note": "Built from 13 published posts (3 carousels plus singles) and the wordmark file. Measurements taken in code at 1080x1440; interpretation by review. Every rule below starts as 'proposed' until an owner activates it."
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "aspect": "3:4",
+    "exportScale": 3.125,
+    "evidence": "All 12 graphic references export at 3375x4500 (3:4), not 4:5."
+  },
+  "palette": {
+    "panel": "#1E1E1F",
+    "text": "#FAFAFA",
+    "lime": "#BAF801",
+    "silver": "#C9CED6",
+    "evidence": "Panel measured #1E1E1F in 10 of 12 posts (#202021 in 2). Lime measured from the wordmark."
+  },
+  "typography": {
+    "slideFont": { "match": "Anton (open-licensed stand-in)", "style": "condensed heavy grotesque, all caps", "confirm": true },
+    "coverFont": { "match": "Anton at a larger size (open-licensed stand-in)", "style": "tall condensed heavy grotesque, all caps, heavier than slide text", "confirm": true },
+    "handleFont": { "match": "Archivo Black (stand-in)", "style": "small wide sans, very wide letter spacing", "text": "@COLLEGEFOOTBALL" },
+    "case": "ALL CAPS everywhere on-graphic",
+    "alignment": "centered",
+    "sizes_at_1440": {
+      "coverHeadline": "cap height about 172px, 2 lines, fills about 92% of width",
+      "slideHeadline": "cap height 90-127px, 1 line, sized to fill about 90% of width",
+      "detail": "cap height about 45px, 3-5 lines",
+      "question": "cap height 120-150px, 2-3 lines"
+    }
+  },
+  "layout": {
+    "photo": "full-bleed from the top edge, subject in the upper 60%, shallow depth of field, crowd or stadium bokeh behind",
+    "fade": "photo dissolves into the panel from about 45-55% of height; panel is solid from about 63-70%",
+    "textBlock": "inside the dark panel, centered, bottom margin about 90px",
+    "logo": { "position": "top-left", "x": 36, "y": 52, "widthPx": 170, "onCover": false },
+    "coverExtras": ["SWIPE >>> top corner", "@COLLEGEFOOTBALL handle centered near the bottom"]
+  },
+  "imageTreatment": {
+    "grade": "slightly warm, a little desaturated, light film grain",
+    "subject": "one or two players in team uniform, emotion or action, faces or helmets sharp",
+    "licensing": "licensed photography only, high resolution (at least 2160px on the short side for 2x export)"
+  },
+  "formats": {
+    "storyCarousel": {
+      "slides": "4-5",
+      "structure": [
+        "Cover: 2-4 word hook or question, no logo, SWIPE marker, handle",
+        "Story slides (2-3): short headline plus 1-3 sentence detail, logo top-left",
+        "Closer: debate question only, logo top-left"
+      ],
+      "evidence": "Michigan set (5 slides) and Jeremiah Smith set (4 slides) both follow this arc."
+    },
+    "singleQuestion": "photo plus one 3-line debate question (salary cap post)"
+  },
+  "voice": {
+    "headlines": "2-6 words, a frame or twist rather than a summary: NEW COACH, SAME SPOTLIGHT / THE AWKWARD PART / BUT THE TIDE BACKED OFF",
+    "detail": "1-3 sentences, about 25-45 words, factual, names the source or venue (ACCORDING TO REPORTS, REVEALED AT BIG TEN MEDIA DAYS)",
+    "legal": "anything about misconduct, arrests or investigations is hedged with ALLEGED / ALLEGEDLY and attributed",
+    "devices": ["repetition for emphasis: NOT OHIO STATE. NOT MIAMI. ALABAMA.", "end the carousel on a question the audience will argue about"],
+    "avoid": ["clickbait that the slides do not pay off", "stating allegations as fact"]
+  },
+  "sourcing": {
+    "example": "On3 post quoting Jeremiah Smith became a 4-slide carousel: cover question, claim, complication, closer question",
+    "rule": "every factual line traces to a named outlet or a first-party quote"
+  },
+  "rules": [
+    { "rule": "Use only licensed, high-resolution photography; unlicensed or low-res images block approval", "category": "imagery", "kind": "permanent", "origin": "manual", "evidence": "Owner instruction, 2026-12-01" },
+    { "rule": "Canvas is 1080x1440 (3:4)", "category": "format", "kind": "permanent", "evidence": "12 of 12 graphics" },
+    { "rule": "All on-graphic text is white, all caps and centered in the dark panel", "category": "typography", "kind": "permanent", "evidence": "12 of 12 graphics" },
+    { "rule": "Wordmark top-left at about 16% of width on every slide except the cover", "category": "logo", "kind": "permanent", "evidence": "10 of 10 non-cover slides; 0 of 2 covers" },
+    { "rule": "Cover slide: hook of 2-4 words, SWIPE marker and @COLLEGEFOOTBALL handle, no wordmark", "category": "layout", "kind": "flexible", "evidence": "2 of 2 covers" },
+    { "rule": "Photo fades into a #1E1E1F panel that holds all text", "category": "layout", "kind": "permanent", "evidence": "12 of 12 graphics" },
+    { "rule": "Slide headline is one line sized to fill the width; detail text sits below at roughly half the cap height", "category": "typography", "kind": "flexible", "evidence": "5 of 5 headline-plus-detail slides" },
+    { "rule": "Story carousels end on a debate question", "category": "structure", "kind": "flexible", "evidence": "2 of 2 carousels" },
+    { "rule": "Allegations are always hedged (alleged/allegedly) and attributed", "category": "voice", "kind": "permanent", "evidence": "Moore slide; legal risk" },
+    { "rule": "Lime appears only in the wordmark; text stays white", "category": "color", "kind": "flexible", "evidence": "12 of 12 graphics" },
+    { "rule": "No stray color band at any edge: the photo must cover the full canvas", "category": "quality", "kind": "permanent", "evidence": "A flat 36-43px band shows at the top of at least 4 of 12 exports (thinner tinted bands on others); treated as a defect to avoid" }
+  ],
+  "openQuestions": [
+    "Exact font names used in your template (the two typefaces above are close open-licensed matches)",
+    "Iowa slide exists with and without the THE AWKWARD PART headline: which do you prefer?",
+    "Which licensed photo service you use (for example Imagn / USA TODAY Sports, Getty Images, AP), so photos can be pulled with license records attached"
+  ]
+}

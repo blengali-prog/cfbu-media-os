@@ -227,3 +227,41 @@ describe("Acceptance 17 support: duplicate protection in the job table", () => {
       .rejects.toThrow(/BAD_JOB_STATE/);
   });
 });
+
+describe("Owner rule: licensed, high-quality images only", () => {
+  async function versionWithPhoto(license: object, width: number) {
+    await as(db, { superuser: true });
+    const a = await one<{ id: string }>(db, `insert into assets (brand_id, kind, storage_path, sha256, mime_type, size_bytes, width, height, license)
+      values ($1, 'photo', $2, $3, 'image/jpeg', 1000, $4, $5, $6) returning id`,
+      [s.cfb, `cfb-university/photos/${Math.random()}.jpg`, "a".repeat(64), width, Math.round(width * 1.25), JSON.stringify(license)]);
+    await as(db, { agent: "design-agent" });
+    const v = await one<{ id: string }>(db, `insert into content_versions (content_item_id, brand_id, version_no, scene, caption, source_asset_ids, content_hash)
+      values ($1, '00000000-0000-0000-0000-000000000000', 0, '{"slides":[]}', 'c', $2::uuid[], '') returning id`,
+      [s.item, `{${a.id}}`]);
+    await advance(db, s.item, ["awaiting_approval"]);
+    return v.id;
+  }
+
+  it("blocks approval when a photo has no license record", async () => {
+    const v = await versionWithPhoto({ status: "unknown" }, 4000);
+    await expect(approve(OWNER, [s.ig], future(), v)).rejects.toThrow(/LICENSE_CHECK_FAILED: UNLICENSED_ASSET/);
+  });
+
+  it("blocks approval when the license has expired", async () => {
+    const v = await versionWithPhoto({ status: "licensed", source: "Imagn", expires_at: "2020-01-01T00:00:00Z" }, 4000);
+    await expect(approve(OWNER, [s.ig], future(), v)).rejects.toThrow(/EXPIRED_LICENSE/);
+  });
+
+  it("blocks approval when the photo is below the brand's minimum width", async () => {
+    await as(db, { superuser: true });
+    await db.query(`update brands set settings = settings || '{"min_photo_px": 2160}' where id = $1`, [s.cfb]);
+    const v = await versionWithPhoto({ status: "licensed", source: "Imagn" }, 1200);
+    await expect(approve(OWNER, [s.ig], future(), v)).rejects.toThrow(/LOW_RES_IMAGE/);
+  });
+
+  it("allows a licensed, high-resolution photo", async () => {
+    const v = await versionWithPhoto({ status: "licensed", source: "Imagn", license_id: "IMG-123" }, 4000);
+    await approve(OWNER, [s.ig], future(), v);
+    expect(await state(db, s.item)).toBe("approved");
+  });
+});

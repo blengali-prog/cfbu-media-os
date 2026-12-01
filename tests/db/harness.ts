@@ -1,5 +1,5 @@
 import { PGlite } from "@electric-sql/pglite";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -14,7 +14,9 @@ export const OUTSIDER = "33333333-3333-3333-3333-333333333333";
 export async function freshDb() {
   const db = new PGlite();
   await db.exec(read("supabase/tests/auth_stub.sql"));
-  await db.exec(read("supabase/migrations/0001_foundation.sql"));
+  for (const f of readdirSync(join(root, "supabase/migrations")).filter((f) => f.endsWith(".sql")).sort()) {
+    await db.exec(read(`supabase/migrations/${f}`));
+  }
   await db.exec(`
     grant usage on schema public to authenticated, service_role;
     grant select, insert, update on all tables in schema public to authenticated, service_role;

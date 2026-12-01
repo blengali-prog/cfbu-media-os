@@ -45,9 +45,23 @@ export const ImageLayer = z.object({
   role: z.enum(["photo", "logo", "illustration", "background"]).default("photo"),
   assetId: z.string().optional(),
   aiGenerated: z.boolean().default(false),
+  opacity: z.number().min(0).max(1).default(1),
+  /** Focal point for cover crops, 0..1 (0.5,0.3 keeps faces/helmets in frame). */
+  focusX: z.number().min(0).max(1).default(0.5),
+  focusY: z.number().min(0).max(1).default(0.35),
 });
 
-export const Layer = z.discriminatedUnion("type", [TextLayer, ShapeLayer, ImageLayer]);
+/** Vertical fade, e.g. photo dissolving into the dark text panel. */
+export const FadeLayer = z.object({
+  id: z.string(),
+  type: z.literal("fade"),
+  ...Box,
+  color: Color,
+  fromOpacity: z.number().min(0).max(1).default(0),
+  toOpacity: z.number().min(0).max(1).default(1),
+});
+
+export const Layer = z.discriminatedUnion("type", [TextLayer, ShapeLayer, ImageLayer, FadeLayer]);
 
 export const Background = z.discriminatedUnion("type", [
   z.object({ type: z.literal("solid"), color: Color }),
@@ -56,7 +70,7 @@ export const Background = z.discriminatedUnion("type", [
 
 export const Slide = z.object({
   width: z.number().int().positive().default(1080),
-  height: z.number().int().positive().default(1350),
+  height: z.number().int().positive().default(1440),
   background: Background,
   layers: z.array(Layer),
 });
@@ -66,6 +80,7 @@ export const Scene = z.object({ slides: z.array(Slide).min(1).max(20) });
 export type TextLayer = z.infer<typeof TextLayer>;
 export type ShapeLayer = z.infer<typeof ShapeLayer>;
 export type ImageLayer = z.infer<typeof ImageLayer>;
+export type FadeLayer = z.infer<typeof FadeLayer>;
 export type Layer = z.infer<typeof Layer>;
 export type Slide = z.infer<typeof Slide>;
 export type Scene = z.infer<typeof Scene>;

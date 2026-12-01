@@ -2,7 +2,7 @@ import { describe, it, expect } from "vitest";
 import { renderScene } from "../../src/lib/render/render";
 import { checkScene, contrast } from "../../src/lib/render/checks";
 import { editLayer, type Scene } from "../../src/lib/render/scene";
-import { cfbUniversityKit, demoCarousel } from "../../src/templates/cfb-university";
+import { cfbUniversityKit, demoCarousel, smartQuotes } from "../../src/templates/cfb-university";
 
 const kit = cfbUniversityKit();
 
@@ -10,22 +10,22 @@ describe("deterministic rendering", () => {
   it("renders 1080x1350 PNGs and identical bytes for identical scenes", async () => {
     const a = await renderScene(demoCarousel, kit);
     const b = await renderScene(structuredClone(demoCarousel), kit);
-    expect(a).toHaveLength(2);
+    expect(a).toHaveLength(3);
     expect(a[0].width).toBe(1080);
-    expect(a[0].height).toBe(1350);
+    expect(a[0].height).toBe(1440);
     expect(a.map((s) => s.sha256)).toEqual(b.map((s) => s.sha256));
     expect(Buffer.from(a[0].png.subarray(1, 4)).toString()).toBe("PNG");
   });
 
   it("'make the logo smaller' edits one layer and leaves every other layer untouched", async () => {
-    const edited = editLayer(demoCarousel, 0, "logo-college", { size: 28 } as any);
-    const before = demoCarousel.slides[0].layers.filter((l) => l.id !== "logo-college");
-    const after = edited.slides[0].layers.filter((l) => l.id !== "logo-college");
+    const edited = editLayer(demoCarousel, 1, "logo", { w: 130, h: 74 } as any);
+    const before = demoCarousel.slides[1].layers.filter((l) => l.id !== "logo");
+    const after = edited.slides[1].layers.filter((l) => l.id !== "logo");
     expect(after).toEqual(before);
-    expect(edited.slides[1]).toEqual(demoCarousel.slides[1]);
-    expect(demoCarousel.slides[0].layers.find((l) => l.id === "logo-college")).toMatchObject({ size: 40 }); // original untouched
-    const [s0] = await renderScene({ slides: [demoCarousel.slides[0]] }, kit);
-    const [s1] = await renderScene({ slides: [edited.slides[0]] }, kit);
+    expect(edited.slides[0]).toEqual(demoCarousel.slides[0]);
+    expect(demoCarousel.slides[1].layers.find((l) => l.id === "logo")).toMatchObject({ w: 170 }); // original untouched
+    const [s0] = await renderScene({ slides: [demoCarousel.slides[1]] }, kit);
+    const [s1] = await renderScene({ slides: [edited.slides[1]] }, kit);
     expect(s1.sha256).not.toBe(s0.sha256);
   });
 
@@ -41,15 +41,31 @@ describe("deterministic QA checks", () => {
   });
 
   it("flags low contrast", () => {
-    const s = editLayer(demoCarousel, 1, "card-1-t", { color: "#1C2330" } as any);
+    const s = editLayer(demoCarousel, 1, "detail", { color: "#3A3A3C" } as any);
     expect(checkScene(s, kit).map((f) => f.code)).toContain("LOW_CONTRAST");
   });
 
   it("flags text that cannot fit", () => {
-    const s = editLayer(demoCarousel, 0, "headline", {
-      text: "An extremely long headline that keeps going and going well past what any phone screen should carry", minSize: 120,
+    const s = editLayer(demoCarousel, 1, "headline", {
+      text: "An extremely long headline that keeps going and going well past what any phone screen should carry", minSize: 150,
     } as any);
     expect(checkScene(s, kit).map((f) => f.code)).toContain("TEXT_OVERFLOW");
+  });
+
+  it("flags a photo that leaves a strip at the top edge (seen in reference exports)", () => {
+    const s = editLayer(demoCarousel, 1, "photo", { y: 36 } as any);
+    expect(checkScene(s, kit).map((f) => f.code)).toContain("EDGE_GAP");
+  });
+
+  it("flags a photo that is not from the licensed library", () => {
+    const s = editLayer(demoCarousel, 1, "photo", { assetId: undefined } as any);
+    expect(checkScene(s, kit).map((f) => f.code)).toContain("PHOTO_NOT_IN_LIBRARY");
+  });
+
+  it("uses curly apostrophes like the brand", () => {
+    const hook = demoCarousel.slides[0].layers.find((l) => l.id === "hook") as any;
+    expect(smartQuotes("CAN'T ESCAPE")).toBe("CAN\u2019T ESCAPE");
+    expect(hook.text).not.toContain("'");
   });
 
   it("computes WCAG contrast correctly", () => {

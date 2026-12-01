@@ -47,7 +47,15 @@ function checkSlide(slide: Slide, i: number, kit: BrandKit, opts: { requireLogo?
       message: `Contrast ${ratio.toFixed(2)}:1 is below ${need}:1` });
   }
 
-  if (opts.requireLogo && !slide.layers.some((l) => l.type === "image" && l.role === "logo")
+  const photo = slide.layers.find((l) => l.type === "image" && (l.role === "photo" || l.role === "background"));
+  if (photo && (photo.x > 0 || photo.y > 0 || photo.x + photo.w < slide.width)) {
+    f.push({ slide: i, layer: photo.id, code: "EDGE_GAP", severity: "error", message: "Photo leaves an uncovered strip at the edge of the canvas" });
+  }
+  if (slide.layers.some((l) => l.type === "image" && (l.role === "photo" || l.role === "background") && !l.assetId)) {
+    f.push({ slide: i, code: "PHOTO_NOT_IN_LIBRARY", severity: "error", message: "Photos must come from the licensed asset library (no assetId)" });
+  }
+  const isCover = slide.layers.some((l) => l.id === "hook");
+  if (opts.requireLogo && !isCover && !slide.layers.some((l) => l.type === "image" && l.role === "logo")
       && !slide.layers.some((l) => l.id.startsWith("logo"))) {
     f.push({ slide: i, code: "NO_LOGO", severity: "warning", message: "No logo layer on this slide" });
   }
@@ -63,9 +71,17 @@ function backgroundBehind(t: TextLayer, slide: Slide, kit: BrandKit): string {
   const idx = slide.layers.indexOf(t);
   for (let j = idx - 1; j >= 0; j--) {
     const l = slide.layers[j];
-    if (l.type === "shape" && l.opacity >= 0.85 && cx >= l.x && cx <= l.x + l.w && cy >= l.y && cy <= l.y + l.h) {
-      return resolveColor(l.fill, kit);
+    const inside = cx >= l.x && cx <= l.x + l.w && cy >= l.y && cy <= l.y + l.h;
+    if (!inside) continue;
+    if (l.type === "shape" && l.opacity >= 0.85) return resolveColor(l.fill, kit);
+    if (l.type === "fade") {
+      // judge at the text's TOP edge, where the fade is weakest
+      const t = Math.max(0, Math.min(1, (t0(l, tLayerTop(slide, idx)))));
+      const o = l.fromOpacity + (l.toOpacity - l.fromOpacity) * t;
+      if (o >= 0.85) return resolveColor(l.color, kit);
+      return "#7F7F7F"; // photo showing through: assume a mid-tone, forcing high-contrast text
     }
+    if (l.type === "image" && l.role !== "logo") return "#7F7F7F";
   }
   const b = slide.background;
   if (b.type === "solid") return resolveColor(b.color, kit);
@@ -74,6 +90,9 @@ function backgroundBehind(t: TextLayer, slide: Slide, kit: BrandKit): string {
   const [a, c] = [resolveColor(b.from, kit), resolveColor(b.to, kit)];
   return contrast(tc, a) < contrast(tc, c) ? a : c;
 }
+
+const t0 = (l: { y: number; h: number }, y: number) => (y - l.y) / l.h;
+const tLayerTop = (slide: Slide, idx: number) => slide.layers[idx].y;
 
 export function contrast(a: string, b: string): number {
   const L = (hex: string) => {

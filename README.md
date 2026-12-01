@@ -5,7 +5,7 @@ An AI media operating system for CFB University (first) and FB_Universe. It rese
 Planning package (PRD, architecture, schema, Post Bridge assessment, costs, roadmap):
 https://claude.ai/artifact/V8V7P35VhZEpjh913BoSVe
 
-## Status: Phase 1 (Foundation)
+## Status: Phase 1 done, Phase 2 (Brand DNA) started
 
 | Area | State |
 | --- | --- |
@@ -17,8 +17,11 @@ https://claude.ai/artifact/V8V7P35VhZEpjh913BoSVe
 | Durable jobs (Inngest): publish, retry, recovery sweep, status sync | Written; needs Inngest keys to run |
 | Model router with budget guard and cost logging | Written; needs Anthropic key |
 | Dashboard, sign-in, pause controls | Minimal; Approval Center UI is Phase 4 |
+| CFB University Brand DNA v1 (13 references + wordmark) | Draft in `src/brands/cfb-university/brand-dna.v1.json`; rules load as proposed |
+| CFB layouts: cover, story slide, question closer (1080x1440) | Done; side-by-side checked against published posts |
+| Licensed, high-resolution images only | Enforced in the database at approval and again before sending (migration 0002) |
 
-`npm test` runs 40 tests: 23 database safety tests against a real Postgres engine (PGlite) running the actual migration, 10 end-to-end publishing tests, and 7 rendering tests.
+`npm test` runs 47 tests: 27 database safety tests against a real Postgres engine (PGlite) running the actual migration, 10 end-to-end publishing tests, and 10 rendering tests.
 
 ## What the database guarantees
 
@@ -71,6 +74,7 @@ app/                   Next.js dashboard and API routes
 tests/                 database, publishing and rendering tests
 ```
 
-## Placeholders to replace in Phase 2
+## Still to confirm
 
-- `src/templates/cfb-university.ts`: palette approximated from the silver + lime wordmark; Oswald and Inter (SIL OFL) stand in for brand fonts; the wordmark is drawn as text. Replace with real logo files, licensed fonts and the Brand DNA extracted from your reference posts.
+- Exact template fonts: Anton and Archivo Black (SIL OFL) are close stand-ins.
+- Licensed photo provider (Imagn / USA TODAY Sports, Getty, AP, other) for automatic license records.

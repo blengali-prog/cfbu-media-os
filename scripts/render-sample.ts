@@ -17,7 +17,7 @@ slides.forEach((s, i) => {
 });
 
 // "Make the logo smaller": one layer-level edit, one re-render.
-const smaller = editLayer(editLayer(demoCarousel, 0, "logo-college", { size: 30 } as any), 0, "logo-football", { size: 30 } as any);
-const [edited] = await renderScene({ slides: [smaller.slides[0]] }, kit);
-writeFileSync("out/demo-slide-1-smaller-logo.png", edited.png);
-console.log(`out/demo-slide-1-smaller-logo.png  sha256 ${edited.sha256.slice(0, 16)}…`);
+const smaller = editLayer(demoCarousel, 1, "logo", { w: 130, h: 74 } as any);
+const [edited] = await renderScene({ slides: [smaller.slides[1]] }, kit);
+writeFileSync("out/demo-slide-2-smaller-logo.png", edited.png);
+console.log(`out/demo-slide-2-smaller-logo.png  sha256 ${edited.sha256.slice(0, 16)}…`);
