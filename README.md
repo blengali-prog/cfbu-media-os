@@ -17,11 +17,11 @@ https://claude.ai/artifact/V8V7P35VhZEpjh913BoSVe
 | Durable jobs (Inngest): publish, retry, recovery sweep, status sync | Written; needs Inngest keys to run |
 | Model router with budget guard and cost logging | Written; needs Anthropic key |
 | Dashboard, sign-in, pause controls | Minimal; Approval Center UI is Phase 4 |
-| CFB University Brand DNA v1 (13 references + wordmark) | Draft in `src/brands/cfb-university/brand-dna.v1.json`; rules load as proposed |
-| CFB layouts: cover, story slide, question closer (1080x1440) | Done; side-by-side checked against published posts |
+| CFB University Brand DNA v2 (30 references + wordmark; Anton confirmed) | Draft in `src/brands/cfb-university/brand-dna.v2.json` (v1 kept for history); rules load as proposed |
+| CFB layouts: cover, story slide, three closer forms, photo strips (1080x1440) | Done; side-by-side checked against published posts |
 | Licensed, high-resolution images only | Enforced in the database at approval and again before sending (migration 0002) |
 
-`npm test` runs 47 tests: 27 database safety tests against a real Postgres engine (PGlite) running the actual migration, 10 end-to-end publishing tests, and 10 rendering tests.
+`npm test` runs 48 tests: 27 database safety tests against a real Postgres engine (PGlite) running the actual migration, 10 end-to-end publishing tests, and 11 rendering tests.
 
 ## What the database guarantees
 
@@ -76,5 +76,5 @@ tests/                 database, publishing and rendering tests
 
 ## Still to confirm
 
-- Exact template fonts: Anton and Archivo Black (SIL OFL) are close stand-ins.
+- Handle font for @COLLEGEFOOTBALL (Archivo Black stands in; all other text is Anton, confirmed).
 - Licensed photo provider (Imagn / USA TODAY Sports, Getty, AP, other) for automatic license records.

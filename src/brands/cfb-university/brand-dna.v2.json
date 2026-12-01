@@ -1,0 +1,232 @@
+{
+  "brand": "cfb-university",
+  "version": 2,
+  "status": "draft",
+  "created": "2026-12-01",
+  "sources": {
+    "references": 30,
+    "logo": "assets/brands/cfb-university/logo.png",
+    "note": "v1 (13 posts) plus 17 more graphics and one source graphic (US LBM Coaches Poll) received 2026-12-01. Rules start as proposed until an owner activates them."
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "aspect": "3:4",
+    "exportScale": 3.125,
+    "evidence": "All 12 graphic references export at 3375x4500 (3:4), not 4:5."
+  },
+  "palette": {
+    "panel": "#1E1E1F",
+    "text": "#FAFAFA",
+    "lime": "#BAF801",
+    "silver": "#C9CED6",
+    "evidence": "Panel measured #1E1E1F in 10 of 12 posts (#202021 in 2). Lime measured from the wordmark."
+  },
+  "typography": {
+    "slideFont": {
+      "name": "Anton",
+      "confirmed": true,
+      "by": "owner, 2026-12-01",
+      "style": "condensed heavy grotesque, all caps"
+    },
+    "coverFont": {
+      "name": "Anton",
+      "confirmed": true,
+      "style": "same face at very large size: 2 lines, sometimes 3 short words per line"
+    },
+    "handleFont": {
+      "match": "Archivo Black (stand-in, small wide letterspaced handle)",
+      "confirm": true,
+      "text": "@COLLEGEFOOTBALL"
+    },
+    "case": "ALL CAPS everywhere on-graphic",
+    "alignment": "centered",
+    "sizes_at_1440": {
+      "coverHeadline": "cap height about 172px, 2 lines, fills about 92% of width",
+      "slideHeadline": "cap height 90-127px, 1 line, sized to fill about 90% of width",
+      "detail": "cap height about 45px, 3-5 lines",
+      "question": "cap height 120-150px, 2-3 lines"
+    }
+  },
+  "layout": {
+    "photo": "full-bleed from the top edge, subject in the upper 60%, shallow depth of field, crowd or stadium bokeh behind",
+    "fade": "photo dissolves into the panel from about 45-55% of height; panel is solid from about 63-70%",
+    "textBlock": "inside the dark panel, centered, bottom margin about 90px",
+    "logo": {
+      "position": "top-left",
+      "x": 36,
+      "y": 52,
+      "widthPx": 170,
+      "onCover": false
+    },
+    "coverExtras": [
+      "SWIPE >>> top corner",
+      "@COLLEGEFOOTBALL handle centered near the bottom"
+    ]
+  },
+  "imageTreatment": {
+    "grade": "slightly warm, a little desaturated, light film grain",
+    "subject": "one or two players in team uniform, emotion or action, faces or helmets sharp",
+    "licensing": "licensed photography only, high resolution (at least 2160px on the short side for 2x export)"
+  },
+  "formats": {
+    "storyCarousel": {
+      "slides": "4-5",
+      "structure": [
+        "Cover: 2-5 word hook, often a question (FSU JUST GOT TRAPPED? / IS G5 JUST A FARM SYSTEM?), SWIPE top-right, handle, no wordmark",
+        "Story slides (2-3): one-line headline that frames the beat, then 1-3 sentences of detail with the source named",
+        "Closer: a debate question, in one of three forms: question headline only; question headline plus detail; or a long question set at detail size with no headline"
+      ],
+      "evidence": "5 of 5 carousels (Michigan, Jeremiah Smith, FSU realignment, G5 talent drain, USC-Notre Dame)"
+    },
+    "newsSet": {
+      "structure": "3-4 story slides on one source (for example a poll release): lead result, the surprise, the snub",
+      "evidence": "Coaches Poll set: Ohio State No. 1, Indiana disrespected?, Bama outside the top 10"
+    },
+    "singleQuestion": "photo plus one 3-line debate question",
+    "photoLayouts": [
+      "single full-bleed photo (most slides)",
+      "multi-player collage on the cover",
+      "vertical photo strips (5 players side by side)",
+      "an announcement graphic used as the photo (schedule)"
+    ]
+  },
+  "voice": {
+    "headlines": "2-6 words, a frame or twist, sometimes a question: THE REALIGNMENT CATCH / 5-YEAR PUNISHMENT / INDIANA GOT BUMPED?",
+    "detail": "1-3 sentences, about 25-45 words, factual, names the source or venue (ACCORDING TO REPORTS, REVEALED AT BIG TEN MEDIA DAYS)",
+    "legal": "anything about misconduct, arrests or investigations is hedged with ALLEGED / ALLEGEDLY and attributed",
+    "devices": [
+      "repetition for emphasis: NOT OHIO STATE. NOT MIAMI. ALABAMA.",
+      "end the carousel on a question the audience will argue about",
+      "triads that build to a turn: FLORIDA STATE WANTS MORE MONEY. THE ACC WANTS STABILITY. THE BIG TEN AND SEC WANT CONTROL. CONGRESS MIGHT BE WRITING THE RULES"
+    ],
+    "avoid": [
+      "clickbait that the slides do not pay off",
+      "stating allegations as fact"
+    ],
+    "numbers": "Detail slides lean on exact figures (78%, 4 of 16, 29.5%, $14M to $16M, 38 of 72 first-place votes). Every number must match the cited source word for word.",
+    "attribution": [
+      "ACCORDING TO ON3",
+      "REPORTEDLY",
+      "THE AMERICAN CONFERENCE SAID",
+      "REVEALED AT BIG TEN MEDIA DAYS"
+    ]
+  },
+  "sourcing": {
+    "example": "On3 post quoting Jeremiah Smith became a 4-slide carousel: cover question, claim, complication, closer question",
+    "rule": "every factual line traces to a named outlet or a first-party quote"
+  },
+  "rules": [
+    {
+      "rule": "Use only licensed, high-resolution photography; unlicensed or low-res images block approval",
+      "category": "imagery",
+      "kind": "permanent",
+      "origin": "manual",
+      "evidence": "Owner instruction, 2026-12-01"
+    },
+    {
+      "rule": "Canvas is 1080x1440 (3:4)",
+      "category": "format",
+      "kind": "permanent",
+      "evidence": "29 of 29 graphics"
+    },
+    {
+      "rule": "All on-graphic text is white, all caps and centered in the dark panel",
+      "category": "typography",
+      "kind": "permanent",
+      "evidence": "29 of 29 graphics"
+    },
+    {
+      "rule": "Wordmark top-left at about 16% of width on every slide except the cover",
+      "category": "logo",
+      "kind": "permanent",
+      "evidence": "27 of 27 non-cover slides; 0 of 5 covers"
+    },
+    {
+      "rule": "Cover slide: hook of 2-5 words (often a question), SWIPE marker top-right and @COLLEGEFOOTBALL handle, no wordmark",
+      "category": "layout",
+      "kind": "flexible",
+      "evidence": "5 of 5 covers"
+    },
+    {
+      "rule": "Photo fades into a #1E1E1F panel that holds all text",
+      "category": "layout",
+      "kind": "permanent",
+      "evidence": "27 of 29 graphics (strip and studio covers use a darker frame)"
+    },
+    {
+      "rule": "Slide headline is one line sized to fill the width; detail text sits below at roughly half the cap height",
+      "category": "typography",
+      "kind": "flexible",
+      "evidence": "5 of 5 headline-plus-detail slides"
+    },
+    {
+      "rule": "Story carousels end on a debate question (headline-only, headline plus detail, or detail-size question)",
+      "category": "structure",
+      "kind": "flexible",
+      "evidence": "5 of 5 carousels"
+    },
+    {
+      "rule": "Allegations are always hedged (alleged/allegedly) and attributed",
+      "category": "voice",
+      "kind": "permanent",
+      "evidence": "Moore slide; legal risk"
+    },
+    {
+      "rule": "Lime appears only in the wordmark; text stays white",
+      "category": "color",
+      "kind": "flexible",
+      "evidence": "12 of 12 graphics"
+    },
+    {
+      "rule": "No stray color band at any edge: the photo must cover the full canvas",
+      "category": "quality",
+      "kind": "permanent",
+      "evidence": "A flat top band (light blue, white or tinted) shows on most exports: at least 4 of the first 12 and about 13 of the next 17. Treated as a defect to avoid."
+    },
+    {
+      "rule": "Slides use a headline whenever the beat allows one; detail-only slides are the exception",
+      "category": "structure",
+      "kind": "flexible",
+      "origin": "manual",
+      "evidence": "Owner chose the Iowa version with THE AWKWARD PART"
+    },
+    {
+      "rule": "Every number, rank, vote count or dollar figure is checked against its named source before approval",
+      "category": "accuracy",
+      "kind": "permanent",
+      "evidence": "8 of 17 new detail slides carry exact figures"
+    },
+    {
+      "rule": "No third-party watermarks or outlet logos in the photo (for example a magazine mark)",
+      "category": "quality",
+      "kind": "permanent",
+      "evidence": "One slide carries a Texas Football watermark; treated as a defect to avoid"
+    },
+    {
+      "rule": "Source graphics (polls, announcements) are research inputs, not slide art, unless licensed",
+      "category": "imagery",
+      "kind": "permanent",
+      "evidence": "Coaches Poll graphic arrived as a source"
+    }
+  ],
+  "openQuestions": [
+    "Handle font: the @COLLEGEFOOTBALL line looks like a wider face than Anton. Which font is it?",
+    "Photo source: where your photos come from today, so the photo step can pull from the same place with license records attached"
+  ],
+  "parent_version": 1,
+  "decisions": [
+    {
+      "question": "Iowa slide with or without THE AWKWARD PART headline",
+      "answer": "with the headline",
+      "by": "owner",
+      "date": "2026-12-01"
+    },
+    {
+      "question": "Template font",
+      "answer": "Anton",
+      "by": "owner",
+      "date": "2026-12-01"
+    }
+  ]
+}

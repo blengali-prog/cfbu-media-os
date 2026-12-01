@@ -8,7 +8,7 @@ values
 on conflict (slug) do nothing;
 
 -- Then load Brand DNA v1 (draft, rules proposed):
---   DATABASE_URL=... npx tsx scripts/seed-brand-dna.ts src/brands/cfb-university/brand-dna.v1.json
+--   DATABASE_URL=... npx tsx scripts/seed-brand-dna.ts src/brands/cfb-university/brand-dna.v2.json
 
 -- After you sign in once (so your auth user exists), make yourself owner of both brands:
 --   insert into public.brand_members (brand_id, user_id, role)

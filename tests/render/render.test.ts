@@ -68,6 +68,21 @@ describe("deterministic QA checks", () => {
     expect(hook.text).not.toContain("'");
   });
 
+  it("builds all three closer forms and photo strips without QA errors", async () => {
+    const { storyCarousel, demoPhoto } = await import("../../src/templates/cfb-university");
+    const ph = demoPhoto();
+    const scene = storyCarousel([
+      { kind: "cover", photo: [ph, ph, ph, ph, ph], hook: "Is G5 just a farm system?" },
+      { kind: "question", photo: ph, question: "Is FSU stuck in the ACC?", detail: "Florida State wants more money. The ACC wants stability." },
+      { kind: "question", photo: ph, question: "But if every breakout G5 star leaves after one big year, can smaller programs ever truly build?", form: "detail" },
+      { kind: "question", photo: [ph, ph, ph], question: "Which rivalry matters most?" },
+    ]);
+    expect(checkScene(scene, kit).filter((f) => f.severity === "error")).toEqual([]);
+    const out = await renderScene(scene, kit);
+    expect(out).toHaveLength(4);
+    expect(scene.slides[0].layers.filter((l) => l.id.startsWith("photo-"))).toHaveLength(5);
+  });
+
   it("computes WCAG contrast correctly", () => {
     expect(contrast("#000000", "#FFFFFF")).toBeCloseTo(21, 1);
     expect(contrast("#777777", "#FFFFFF")).toBeCloseTo(4.48, 1);

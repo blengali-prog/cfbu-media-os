@@ -47,8 +47,25 @@ const grain = (): Layer => ({
   src: (grainSrc ??= dataUri("assets/brands/cfb-university/grain.png")), aiGenerated: false, opacity: 0.05, focusX: 0.5, focusY: 0.5,
 });
 
-/** Photo, fade and panel shared by every slide. */
-function base(photo: Photo): Layer[] {
+/** Vertical photo strips (several players side by side), staggered like the brand's G5 closer. */
+function strips(photos: Photo[]): Layer[] {
+  const n = photos.length, gap = 12, side = 34, w = (W - 2 * side - gap * (n - 1)) / n;
+  return photos.map((p, i): Layer => ({
+    id: `photo-${i + 1}`, type: "image", x: Math.round(side + i * (w + gap)), y: i % 2 ? 200 : 220, w: Math.round(w),
+    h: PANEL_TOP + 30 - (i % 2 ? 200 : 220), fit: "cover", role: "illustration", src: p.src, assetId: p.assetId,
+    aiGenerated: false, opacity: 1, focusX: p.focusX ?? 0.5, focusY: p.focusY ?? 0.25,
+  }));
+}
+
+/** Photo (or photo strips), fade and panel shared by every slide. */
+function base(photo: Photo | Photo[]): Layer[] {
+  if (Array.isArray(photo)) {
+    return [
+      ...strips(photo),
+      { id: "fade", type: "fade", x: 0, y: FADE_TOP + 120, w: W, h: PANEL_TOP - FADE_TOP - 120, color: "token:panel", fromOpacity: 0, toOpacity: 1 },
+      { id: "panel", type: "shape", x: 0, y: PANEL_TOP, w: W, h: H - PANEL_TOP, fill: "token:panel", opacity: 1, radius: 0 },
+    ];
+  }
   return [
     { id: "photo", type: "image", x: 0, y: 0, w: W, h: PANEL_TOP + 80, fit: "cover", role: "photo", src: photo.src,
       assetId: photo.assetId, aiGenerated: false, opacity: 1, focusX: photo.focusX ?? 0.5, focusY: photo.focusY ?? 0.3 },
@@ -67,7 +84,7 @@ const text = (id: string, t: string, y: number, h: number, o: Partial<Extract<La
 });
 
 /** Cover: big hook, SWIPE marker, handle, no wordmark. */
-export function coverSlide(photo: Photo, hook: string): Slide {
+export function coverSlide(photo: Photo | Photo[], hook: string): Slide {
   return {
     width: W, height: H, background: { type: "solid", color: "token:panel" },
     layers: [
@@ -81,7 +98,7 @@ export function coverSlide(photo: Photo, hook: string): Slide {
 }
 
 /** Story slide: one-line headline filling the width plus detail, or detail only. */
-export function storySlide(photo: Photo, content: { headline?: string; detail?: string }): Slide {
+export function storySlide(photo: Photo | Photo[], content: { headline?: string; detail?: string }): Slide {
   const layers: Layer[] = [...base(photo), logo()];
   if (content.headline && content.detail) {
     layers.push(text("headline", content.headline, 965, 180, { size: 190, minSize: 80, maxLines: 1, letterSpacing: -1, role: "headline" }));
@@ -95,18 +112,29 @@ export function storySlide(photo: Photo, content: { headline?: string; detail?: 
   return { width: W, height: H, background: { type: "solid", color: "token:panel" }, layers };
 }
 
-/** Closer: debate question only. */
-export const questionSlide = (photo: Photo, question: string) => storySlide(photo, { headline: question });
+/**
+ * Closer, in the three forms the brand uses:
+ *  - "headline": the question alone, big (IS MICHIGAN ABOUT TO BOUNCE BACK UNDER WHITTINGHAM?)
+ *  - "headline+detail": question headline plus context (IS FSU STUCK IN THE ACC? + detail)
+ *  - "detail": a longer question set at detail size, no headline (BUT IF EVERY BREAKOUT G5 STAR...)
+ */
+export function questionSlide(photo: Photo | Photo[], question: string, opts: { detail?: string; form?: "headline" | "headline+detail" | "detail" } = {}): Slide {
+  const form = opts.form ?? (opts.detail ? "headline+detail" : "headline");
+  if (form === "detail") return storySlide(photo, { detail: question });
+  if (form === "headline+detail") return storySlide(photo, { headline: question, detail: opts.detail });
+  return storySlide(photo, { headline: question });
+}
 
-export function storyCarousel(slides: Array<
-  | { kind: "cover"; photo: Photo; hook: string }
-  | { kind: "story"; photo: Photo; headline?: string; detail?: string }
-  | { kind: "question"; photo: Photo; question: string }
->): Scene {
+export type SlideSpec =
+  | { kind: "cover"; photo: Photo | Photo[]; hook: string }
+  | { kind: "story"; photo: Photo | Photo[]; headline?: string; detail?: string }
+  | { kind: "question"; photo: Photo | Photo[]; question: string; detail?: string; form?: "headline" | "headline+detail" | "detail" };
+
+export function storyCarousel(slides: SlideSpec[]): Scene {
   return {
     slides: slides.map((s) =>
       s.kind === "cover" ? coverSlide(s.photo, s.hook)
-        : s.kind === "question" ? questionSlide(s.photo, s.question)
+        : s.kind === "question" ? questionSlide(s.photo, s.question, s)
         : storySlide(s.photo, s)),
   };
 }

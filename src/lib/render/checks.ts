@@ -51,7 +51,7 @@ function checkSlide(slide: Slide, i: number, kit: BrandKit, opts: { requireLogo?
   if (photo && (photo.x > 0 || photo.y > 0 || photo.x + photo.w < slide.width)) {
     f.push({ slide: i, layer: photo.id, code: "EDGE_GAP", severity: "error", message: "Photo leaves an uncovered strip at the edge of the canvas" });
   }
-  if (slide.layers.some((l) => l.type === "image" && (l.role === "photo" || l.role === "background") && !l.assetId)) {
+  if (slide.layers.some((l) => l.type === "image" && l.role !== "logo" && !l.id.startsWith("grain") && !l.assetId)) {
     f.push({ slide: i, code: "PHOTO_NOT_IN_LIBRARY", severity: "error", message: "Photos must come from the licensed asset library (no assetId)" });
   }
   const isCover = slide.layers.some((l) => l.id === "hook");
