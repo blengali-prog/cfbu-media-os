@@ -35,9 +35,11 @@
       "style": "same face at very large size: 2 lines, sometimes 3 short words per line"
     },
     "handleFont": {
-      "match": "Archivo Black (stand-in, small wide letterspaced handle)",
-      "confirm": true,
-      "text": "@COLLEGEFOOTBALL"
+      "name": "Norwester",
+      "confirmed": true,
+      "by": "owner, 2026-12-01",
+      "text": "@COLLEGEFOOTBALL",
+      "style": "small, very wide letter spacing"
     },
     "case": "ALL CAPS everywhere on-graphic",
     "alignment": "centered",
@@ -211,7 +213,6 @@
     }
   ],
   "openQuestions": [
-    "Handle font: the @COLLEGEFOOTBALL line looks like a wider face than Anton. Which font is it?",
     "Photo source: where your photos come from today, so the photo step can pull from the same place with license records attached"
   ],
   "parent_version": 1,
@@ -225,6 +226,12 @@
     {
       "question": "Template font",
       "answer": "Anton",
+      "by": "owner",
+      "date": "2026-12-01"
+    },
+    {
+      "question": "Handle font",
+      "answer": "Norwester",
       "by": "owner",
       "date": "2026-12-01"
     }

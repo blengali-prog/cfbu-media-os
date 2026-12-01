@@ -76,5 +76,6 @@ tests/                 database, publishing and rendering tests
 
 ## Still to confirm
 
-- Handle font for @COLLEGEFOOTBALL (Archivo Black stands in; all other text is Anton, confirmed).
+- Fonts are final: Anton (all slide text) and Norwester (handle), both SIL OFL.
+
 - Licensed photo provider (Imagn / USA TODAY Sports, Getty, AP, other) for automatic license records.

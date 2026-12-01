@@ -9,8 +9,8 @@ import type { BrandKit, Layer, Scene, Slide } from "../lib/render/scene";
  * (src/brands/cfb-university/brand-dna.v1.json), measured from 12 published graphics:
  *   1080x1440 canvas, full-bleed licensed photo, fade into a #1E1E1F panel,
  *   white all-caps centered text, wordmark top-left except on covers.
- * Fonts are open-licensed stand-ins (Anton, Archivo Black) until the template's real
- * font files are supplied.
+ * Fonts match the template: Anton for all slide text, Norwester for the @COLLEGEFOOTBALL handle
+ * (both confirmed by the owner, 2026-12-01).
  */
 
 const require = createRequire(import.meta.url);
@@ -29,7 +29,7 @@ export function cfbUniversityKit(): BrandKit {
     palette: { panel: "#1E1E1F", text: "#FAFAFA", lime: "#BAF801", silver: "#C9CED6", muted: "#A7ACB3" },
     fonts: [
       { name: "Anton", weight: 400, data: font("@fontsource/anton", "anton-latin-400-normal.woff") },
-      { name: "Archivo Black", weight: 400, data: font("@fontsource/archivo-black", "archivo-black-latin-400-normal.woff") }, // handle only
+      { name: "Norwester", weight: 400, data: font("@fontsource/norwester", "norwester-latin-400-normal.woff") }, // @COLLEGEFOOTBALL handle
     ],
     safeMargin: 24,
   };
@@ -44,7 +44,7 @@ const logo = (): Layer => ({
 });
 const grain = (): Layer => ({
   id: "grain", type: "image", x: 0, y: 0, w: W, h: H, fit: "cover", role: "illustration",
-  src: (grainSrc ??= dataUri("assets/brands/cfb-university/grain.png")), aiGenerated: false, opacity: 0.05, focusX: 0.5, focusY: 0.5,
+  src: (grainSrc ??= dataUri("assets/brands/cfb-university/grain.png")), aiGenerated: false, opacity: 0.035, focusX: 0.5, focusY: 0.5,
 });
 
 /** Vertical photo strips (several players side by side), staggered like the brand's G5 closer. */
@@ -91,7 +91,7 @@ export function coverSlide(photo: Photo | Photo[], hook: string): Slide {
       ...base(photo),
       text("swipe", "SWIPE >>>", 60, 80, { x: 700, w: 340, size: 60, maxLines: 1, align: "right", role: "label" }),
       text("hook", hook, 880, 450, { size: 260, minSize: 130, maxLines: 2, lineHeight: 0.9, letterSpacing: -1, role: "headline" }),
-      text("handle", "@COLLEGEFOOTBALL", 1348, 40, { size: 28, letterSpacing: 9, role: "credit", font: "Archivo Black" }),
+      text("handle", "@COLLEGEFOOTBALL", 1350, 36, { size: 25, letterSpacing: 7.5, role: "credit", font: "Norwester" }),
       grain(),
     ],
   };
