@@ -91,6 +91,11 @@
       "multi-player collage on the cover",
       "vertical photo strips (5 players side by side)",
       "an announcement graphic used as the photo (schedule)"
+    ],
+    "registry": "src/brands/cfb-university/formats.ts (validated copy limits) and reference-copy.json (8 published sets)",
+    "needsExamples": [
+      "tweet-card (template named CFB TWEET VIDPHOTO TEMP)",
+      "reel"
     ]
   },
   "voice": {
@@ -235,5 +240,11 @@
       "by": "owner",
       "date": "2026-12-01"
     }
-  ]
+  ],
+  "copyLimits": {
+    "hook": "3-6 words, up to 27 chars in references",
+    "headline": "2-6 words, up to 30 chars",
+    "detail": "12-38 words, up to 206 chars",
+    "closer": "always a question; headline form up to 9 words, detail form up to 24 words"
+  }
 }

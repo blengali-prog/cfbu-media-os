@@ -1,0 +1,73 @@
+{
+  "note": "On-graphic copy transcribed from 29 published CFB University graphics (received 2026-12-01). Used as few-shot examples for the copywriting agent and to set the copy limits in formats.ts. Roles: cover, story, closer. Source graphics are listed separately and are research inputs only.",
+  "sets": [
+    {
+      "id": "michigan-drama", "format": "story-carousel", "topic": "Michigan program turmoil",
+      "slides": [
+        { "role": "cover", "hook": "CAN’T ESCAPE THE DRAMA" },
+        { "role": "story", "headline": "NEW COACH, SAME SPOTLIGHT", "detail": "KYLE WHITTINGHAM IS NOW TRYING TO STABILIZE MICHIGAN AFTER A MESSY OFFSEASON" },
+        { "role": "story", "detail": "MOORE WAS FIRED IN DECEMBER AFTER AN ALLEGED INAPPROPRIATE RELATIONSHIP WITH A STAFF MEMBER, THEN WAS LATER ARRESTED FOR ALLEGEDLY TRESPASSING AT THE EMPLOYEE’S HOUSE AND THREATENING HER" },
+        { "role": "story", "headline": "THE UNDERWOOD PRESSURE IS REAL", "detail": "BRYCE UNDERWOOD IS STILL THE BIGGEST PIECE OF THE FUTURE. HE HAD FLASHES AS A FRESHMAN, BUT YEAR 2 IS WHERE MICHIGAN FANS EXPECT THE LEAP. AND AFTER TRAINING WITH JOE BURROW, THE HYPE IS ONLY GETTING LOUDER" },
+        { "role": "closer", "form": "headline", "headline": "IS MICHIGAN ABOUT TO BOUNCE BACK UNDER WHITTINGHAM?" }
+      ]
+    },
+    {
+      "id": "jeremiah-smith-bama", "format": "story-carousel", "topic": "Jeremiah Smith said Alabama was his dream school",
+      "source": "On3 post on X quoting Smith at Big Ten Media Days",
+      "slides": [
+        { "role": "cover", "hook": "ALABAMA MISSED ON JEREMIAH?" },
+        { "role": "story", "headline": "HIS DREAM SCHOOL WAS BAMA", "detail": "JEREMIAH SMITH REVEALED AT BIG TEN MEDIA DAYS THAT ALABAMA WAS HIS DREAM SCHOOL GROWING UP. NOT OHIO STATE. NOT MIAMI. ALABAMA" },
+        { "role": "story", "headline": "BUT THE TIDE BACKED OFF", "detail": "ACCORDING TO REPORTS, SMITH SAID ALABAMA THOUGHT THERE WAS “NO CHANCE” AFTER HE COMMITTED TO OHIO STATE" },
+        { "role": "closer", "form": "headline", "headline": "ALL-TIME RECRUITING MISS?" }
+      ]
+    },
+    {
+      "id": "iowa-tampering", "format": "story-carousel", "topic": "Iowa and transfer tampering", "partial": true,
+      "slides": [
+        { "role": "story", "headline": "THE AWKWARD PART", "detail": "IOWA ITSELF WAS HIT BY THE NCAA EARLIER THIS YEAR FOR TRANSFER TAMPERING VIOLATIONS INVOLVING IMPERMISSIBLE CONTACT WITH A PLAYER BEFORE HE ENTERED THE PORTAL" }
+      ]
+    },
+    {
+      "id": "salary-cap", "format": "single-question", "topic": "Salary cap and contracts",
+      "slides": [ { "role": "closer", "form": "headline", "headline": "WOULD A SALARY CAP AND REAL CONTRACTS FIX COLLEGE FOOTBALL?" } ]
+    },
+    {
+      "id": "fsu-trapped", "format": "story-carousel", "topic": "College sports bill and FSU's conference options",
+      "slides": [
+        { "role": "cover", "hook": "FSU JUST GOT TRAPPED?" },
+        { "role": "story", "headline": "THE REALIGNMENT CATCH", "detail": "THE NEW COLLEGE SPORTS BILL IS MOSTLY BEING DISCUSSED AS AN NIL FIX. BUT IT COULD ALSO MAKE CONFERENCE JUMPING WAY HARDER" },
+        { "role": "story", "headline": "THE 19-TEAM PROBLEM", "detail": "ONE MAJOR CONCERN: POWER CONFERENCES COULD REPORTEDLY BE CAPPED AT 19 SCHOOLS. THE BIG TEN ALREADY HAS 18. IF THAT FINAL SPOT IS SAVED FOR NOTRE DAME, WHERE DOES THAT LEAVE FLORIDA STATE?" },
+        { "role": "story", "headline": "5-YEAR PUNISHMENT", "detail": "A SCHOOL MOVING FROM ONE POWER CONFERENCE TO ANOTHER COULD BE FORCED TO SPEND FIVE YEARS AS AN INDEPENDENT FIRST. FOR NOTRE DAME, INDEPENDENCE WORKS. FOR FSU? THAT COULD BE A FINANCIAL NIGHTMARE" },
+        { "role": "closer", "form": "headline+detail", "headline": "IS FSU STUCK IN THE ACC?", "detail": "FLORIDA STATE WANTS MORE MONEY. THE ACC WANTS STABILITY. THE BIG TEN AND SEC WANT CONTROL. CONGRESS MIGHT BE WRITING THE RULES" }
+      ]
+    },
+    {
+      "id": "g5-farm-system", "format": "story-carousel", "topic": "Group of Five talent drain",
+      "slides": [
+        { "role": "cover", "hook": "IS G5 JUST A FARM SYSTEM?", "layout": "collage" },
+        { "role": "story", "headline": "THE BEST PLAYERS ARE LEAVING", "detail": "THE AMERICAN CONFERENCE SAID 78% OF ITS FIRST AND SECOND-TEAM PLAYERS TRANSFERRED. ONLY 4 OF 16 FIRST-TEAM AMERICAN PLAYERS STILL ON COLLEGE ROSTERS STAYED IN THE LEAGUE" },
+        { "role": "story", "headline": "THIS IS BIGGER THAN ONE LEAGUE", "detail": "OUT OF 114 RETURNING G6 ALL-CONFERENCE PLAYERS, ONLY 29.5% STAYED WITH THEIR 2025 TEAM. OF THE 81 WHO TRANSFERRED, 73 WENT TO POWER 4 PROGRAMS" },
+        { "role": "story", "headline": "THE MONEY GAP IS BRUTAL", "detail": "POWER 4 ROSTERS ARE REPORTEDLY COSTING AT LEAST $14M TO $16M, WITH CONTENDERS PUSHING PAST $30M AND SOME NEARING $40M. MOST G6 PROGRAMS ARE OPERATING WITH ONLY A FEW MILLION" },
+        { "role": "closer", "form": "detail", "detail": "BUT IF EVERY BREAKOUT G5 STAR LEAVES AFTER 1 BIG YEAR, CAN SMALLER PROGRAMS EVER TRULY BUILD?", "layout": "strips" }
+      ]
+    },
+    {
+      "id": "usc-notre-dame", "format": "story-carousel", "topic": "USC-Notre Dame series returns",
+      "slides": [
+        { "role": "cover", "hook": "RIVALRY IS BACK" },
+        { "role": "story", "headline": "THE RIVALRY RETURNS", "detail": "USC ANNOUNCED IT WILL PLAY NOTRE DAME AGAIN IN A FOUR-GAME SERIES BEGINNING IN 2030. THE FIRST MATCHUP IS SET FOR WEEK 1 AT THE COLISEUM", "layout": "announcement-graphic" },
+        { "role": "story", "headline": "INDIANA GOT BUMPED?", "detail": "ACCORDING TO ON3, NOTRE DAME’S PLANNED SERIES WITH INDIANA IS OFF NOW THAT USC IS BACK IN THE FOLD" },
+        { "role": "closer", "form": "detail", "detail": "USC VS NOTRE DAME HAS HISTORY, BRANDS, TROPHIES, AND NATIONAL ATTENTION. BUT IN THE NEW CFB ERA, SHOULD NOTRE DAME KEEP PROTECTING OLD RIVALRIES?" }
+      ]
+    },
+    {
+      "id": "coaches-poll", "format": "news-set", "topic": "Preseason Coaches Poll",
+      "source": "2026 US LBM Coaches Poll preseason top 25 graphic",
+      "slides": [
+        { "role": "story", "headline": "OHIO STATE TAKES NO. 1", "detail": "OHIO STATE GOT 38 OF 72 FIRST-PLACE VOTES AND STARTS THE SEASON ON TOP. BUT OREGON, GEORGIA, TEXAS, NOTRE DAME, AND INDIANA ALL GOT FIRST-PLACE VOTES TOO" },
+        { "role": "story", "headline": "INDIANA GOT DISRESPECTED?", "detail": "INDIANA IS THE DEFENDING NATIONAL CHAMP. INDIANA GOT 14 FIRST-PLACE VOTES. INDIANA STILL LANDED AT NO. 6" },
+        { "role": "story", "headline": "BAMA OUTSIDE THE TOP 10", "detail": "ALABAMA STARTS AT NO. 11. FOR MOST PROGRAMS, THAT IS RESPECT. FOR ALABAMA, THAT FEELS LIKE PEOPLE ARE WAITING TO SEE IF THE STANDARD IS SLIPPING" }
+      ]
+    }
+  ]
+}

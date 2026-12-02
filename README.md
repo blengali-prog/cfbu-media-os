@@ -19,9 +19,10 @@ https://claude.ai/artifact/V8V7P35VhZEpjh913BoSVe
 | Dashboard, sign-in, pause controls | Minimal; Approval Center UI is Phase 4 |
 | CFB University Brand DNA v2 (30 references + wordmark; Anton confirmed) | Draft in `src/brands/cfb-university/brand-dna.v2.json` (v1 kept for history); rules load as proposed |
 | CFB layouts: cover, story slide, three closer forms, photo strips (1080x1440) | Done; side-by-side checked against published posts |
+| CFB post formats: story carousel, news set, single question | `src/brands/cfb-university/formats.ts`; copy limits measured from 8 published sets, all of which pass |
 | Licensed, high-resolution images only | Enforced in the database at approval and again before sending (migration 0002) |
 
-`npm test` runs 48 tests: 27 database safety tests against a real Postgres engine (PGlite) running the actual migration, 10 end-to-end publishing tests, and 11 rendering tests.
+`npm test` runs 54 tests: 27 database safety tests against a real Postgres engine (PGlite) running the actual migration, 10 end-to-end publishing tests, and 11 rendering tests.
 
 ## What the database guarantees
 
