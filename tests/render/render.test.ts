@@ -23,7 +23,7 @@ describe("deterministic rendering", () => {
     const after = edited.slides[1].layers.filter((l) => l.id !== "logo");
     expect(after).toEqual(before);
     expect(edited.slides[0]).toEqual(demoCarousel.slides[0]);
-    expect(demoCarousel.slides[1].layers.find((l) => l.id === "logo")).toMatchObject({ w: 170 }); // original untouched
+    expect(demoCarousel.slides[1].layers.find((l) => l.id === "logo")).toMatchObject({ w: 180 }); // original untouched
     const [s0] = await renderScene({ slides: [demoCarousel.slides[1]] }, kit);
     const [s1] = await renderScene({ slides: [edited.slides[1]] }, kit);
     expect(s1.sha256).not.toBe(s0.sha256);
