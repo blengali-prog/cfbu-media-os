@@ -1,0 +1,27 @@
+{
+  "id": "example-bama-drop",
+  "story": "CFP committee drops Alabama from No. 6 to No. 13 in its latest rankings.",
+  "sources": [
+    {
+      "name": "CFP Committee rankings release"
+    }
+  ],
+  "photos": {
+    "a": {
+      "file": "../tests/pipeline/fixtures/photo-2400.jpg",
+      "provider": "imagn",
+      "imageId": "00000000",
+      "credit": "Placeholder-Imagn Images"
+    }
+  },
+  "caption": "Alabama just took a massive hit in the CFP rankings.\n\nThe committee dropped the Crimson Tide from No. 6 to No. 13 after this weekend.\n\nToo harsh, or exactly right?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "The CFP Committee drops Alabama from #6 to #13.",
+        "photo": "a"
+      }
+    ]
+  }
+}

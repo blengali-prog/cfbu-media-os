@@ -1,10 +1,11 @@
-node_modules/
-.next/
-out/
+!.env.example
 *.tsbuildinfo
-next-env.d.ts
+.DS_Store
 .env
 .env.*
-!.env.example
+.next/
 .vercel
-.DS_Store
+/out
+next-env.d.ts
+node_modules/
+out/
