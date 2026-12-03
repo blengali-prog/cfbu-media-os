@@ -1,0 +1,39 @@
+{
+  "id": "ucla-chesney-extension",
+  "story": "UCLA extends Bob Chesney on a reported six-year deal averaging about $10.84M a year after a 10-2 debut season.",
+  "sources": [
+    {
+      "name": "ESPN (Pete Thamel / Paolo Uggetti) via ABC7, Dec 1, 2026",
+      "url": "https://abc7.com/post/ucla-extends-bob-chesney-schools-biggest-turnaround/20107557/"
+    },
+    {
+      "name": "CBS Sports (Robby Kalland), Dec 1, 2026",
+      "url": "https://www.cbssports.com/college-football/news/ucla-extends-bob-chesney-massive-raise/"
+    },
+    {
+      "name": "FOX 11 Los Angeles: 'UCLA signs coach Bob Chesney to contract extension after 10-2 season'",
+      "url": "https://www.foxla.com/news/ucla-bob-chesney-contract-extension"
+    },
+    {
+      "name": "NCAA.com (Big Ten title game time and network), Dec 2, 2026",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-02/everything-know-about-group-six-conference-title-games-cfp-race"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "tbd-chesney",
+      "credit": "TBD: pick on Imagn (Bob Chesney, UCLA sideline 2026)"
+    }
+  },
+  "caption": "Bob Chesney just got PAID.\n\nUCLA extended Chesney on Tuesday. His new six-year deal runs through 2032 and averages $10.84 million a year, according to ESPN's Pete Thamel.\n\nThe Bruins won three games in 2025. In Chesney's first season they went 10-2, their first 10-win regular season since 1998, and they play Indiana for the Big Ten title Saturday at 8 p.m. ET on FOX.\n\nWorth every penny, or too much too soon?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "UCLA is reportedly giving Bob Chesney a six-year extension worth nearly $11 million a year.\n\nOne year ago the Bruins won 3 games. This year: 10 wins and a shot at the Big Ten title.",
+        "photo": "a"
+      }
+    ]
+  }
+}

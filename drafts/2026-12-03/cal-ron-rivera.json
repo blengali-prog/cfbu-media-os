@@ -1,0 +1,31 @@
+{
+  "id": "cal-ron-rivera",
+  "story": "Cal names GM Ron Rivera its head coach for 2027 after parting ways with Tosh Lupoi following a 4-8 season.",
+  "sources": [
+    {
+      "name": "Associated Press (Josh Dubow) via KSL, Dec 1, 2026",
+      "url": "https://www.ksl.com/article/51649156/cal-hires-ron-rivera-as-coach-after-cutting-ties-with-tosh-lupoi-after-1-season"
+    },
+    {
+      "name": "ESPN (Kyle Bonagura) via ABC7 San Francisco, Dec 1, 2026",
+      "url": "https://abc7news.com/post/cal-moves-gm-ron-rivera-head-coach-27-starts-search/20107713/"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "tbd-rivera",
+      "credit": "TBD: pick on Imagn (Ron Rivera at Cal, or NFL sideline if no Cal shot)"
+    }
+  },
+  "caption": "Ron Rivera is going from the front office to the sideline.\n\nCal named Rivera, its general manager, head coach for 2027 after parting ways with Tosh Lupoi following a 4-8 season.\n\nRivera was an All-American linebacker at Cal in 1983. He went 102-103-2 in 13 NFL seasons with Carolina and Washington and led the Panthers to Super Bowl 50.\n\nChancellor Rich Lyons said Cal plans to run a coaching search over the next year, and Rivera says he'll be part of that process.\n\nCan an NFL lifer turn Cal around?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "Cal names Ron Rivera its head coach for 2027.\n\nThe former Panthers and Commanders coach, a Cal All-American linebacker in 1983, moves from GM to the sideline after Tosh Lupoi's one season.",
+        "photo": "a"
+      }
+    ]
+  }
+}

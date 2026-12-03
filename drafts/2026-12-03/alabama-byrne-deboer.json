@@ -1,0 +1,35 @@
+{
+  "id": "alabama-byrne-deboer",
+  "story": "Alabama AD Greg Byrne says 'of course' Kalen DeBoer will be back as coach in 2027 after a 9-3 season and Iron Bowl loss.",
+  "sources": [
+    {
+      "name": "ESPN (Alex Scarborough), Dec 3, 2026, quoting Byrne on 95.3 The Bear",
+      "url": "https://www.espn.com/college-football/story/_/id/50675385/alabama-ad-course-deboer-return-coach-27"
+    },
+    {
+      "name": "Yahoo Sports (Nick Bromberg), Dec 3, 2026",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/alabama-ad-says-of-course-kalen-deboer-will-be-back-in-2027-143746453.html"
+    },
+    {
+      "name": "The Big Lead, Dec 3, 2026",
+      "url": "https://www.thebiglead.com/alabama-ad-greg-byrne-confirms-kalen-deboers-return-for-2027-season/"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "tbd-deboer",
+      "credit": "TBD: pick on Imagn (Kalen DeBoer, Alabama sideline, Iron Bowl Nov 28 2026)"
+    }
+  },
+  "caption": "Kalen DeBoer isn't going anywhere.\n\nAlabama AD Greg Byrne said Thursday on 95.3 The Bear that DeBoer will be back in 2027: \"Don't even go there. Of course he is.\"\n\nThe Tide finished 9-3 after a 30-23 Iron Bowl loss to Auburn and sit at No. 13 in the CFP rankings, likely on the outside of the playoff. DeBoer is 29-11 in three seasons, according to ESPN.\n\nByrne admitted the season \"isn't the standard,\" but said three head coaches in four years \"is not ideal in any situation.\"\n\nRight call, or should Bama fans be worried?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "Alabama AD Greg Byrne on whether Kalen DeBoer will be back in 2027:\n\n\"Don't even go there. Of course he is.\"",
+        "photo": "a"
+      }
+    ]
+  }
+}

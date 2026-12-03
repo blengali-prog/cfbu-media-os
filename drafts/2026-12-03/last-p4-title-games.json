@@ -1,0 +1,88 @@
+{
+  "id": "last-p4-title-games",
+  "story": "This weekend is the last conference championship weekend for the SEC, Big Ten, ACC and Big 12 before the CFP expands to 24 teams in 2027.",
+  "sources": [
+    {
+      "name": "Yahoo Sports (Ross Dellenger), 'Inside the death of college football conference championship games', Dec 1, 2026",
+      "url": "https://sports.yahoo.com/college-football/article/inside-the-death-of-college-football-conference-championship-games-and-what-comes-next-195549180.html"
+    },
+    {
+      "name": "CBS Sports (John Talty), 24-team playoff for 2027, Nov 9, 2026",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-format-expanding-to-24-teams-for-2027-season/"
+    },
+    {
+      "name": "Big Ten release via Cornhuskers Wire, Nov 9, 2026",
+      "url": "https://sports.yahoo.com/articles/big-ten-announces-end-championship-193847439.html"
+    },
+    {
+      "name": "NCAA.com (Abigail DeYoung), championship schedule, Dec 2, 2026",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-02/everything-know-about-group-six-conference-title-games-cfp-race"
+    },
+    {
+      "name": "USA Today (Eddie Timanus) via Yahoo, Dec 3, 2026",
+      "url": "https://sports.yahoo.com/college-football/articles/college-football-picks-championship-weekend-101618175.html"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "tbd-p4-cover",
+      "credit": "TBD: pick on Imagn (SEC Championship Game confetti/trophy celebration, Atlanta)"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "tbd-p4-bigten",
+      "credit": "TBD: pick on Imagn (Big Ten Championship Game, Lucas Oil Stadium)"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "tbd-p4-matchups",
+      "credit": "TBD: pick on Imagn (Georgia vs Texas or Indiana vs UCLA 2026 action)"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "tbd-p4-drinkwitz",
+      "credit": "TBD: pick on Imagn (Eli Drinkwitz, Missouri sideline 2026)"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "tbd-p4-closer",
+      "credit": "TBD: pick on Imagn (conference championship trophy close-up)"
+    }
+  },
+  "caption": "THIS IS THE LAST ONE.\n\nThis weekend is the final edition of conference championship games in the SEC, Big Ten, ACC and Big 12. The College Football Playoff expands to 24 teams in 2027 and the four power leagues are dropping their title games.\n\nThe last slate: Utah vs. Texas Tech on Friday, then Miami vs. Wake Forest, Georgia vs. Texas and Indiana vs. UCLA on Saturday.\n\nStarting next season, power conference champions will be decided by tiebreakers, according to Yahoo Sports.\n\nWill you miss championship weekend?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "THE LAST ONE EVER",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "END OF AN ERA",
+        "detail": "THE SEC, BIG TEN, ACC AND BIG 12 PLAY THEIR [[FINAL TITLE GAMES]] THIS WEEKEND. THE PLAYOFF EXPANDS TO 24 TEAMS NEXT SEASON.",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "THE FINAL FOUR MATCHUPS",
+        "detail": "UTAH VS. TEXAS TECH. MIAMI VS. WAKE FOREST. GEORGIA VS. TEXAS. AND [[INDIANA VS. UCLA]], WITH A PLAYOFF SPOT ON THE LINE.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "NOT EVERYONE IS ON BOARD",
+        "detail": "\"WHY ARE WE ASSOCIATED WITH CONFERENCES ANYMORE IF WE'RE NOT PLAYING FOR A CONFERENCE CHAMPIONSHIP?\" ASKED MISSOURI COACH [[ELI DRINKWITZ]].",
+        "photo": "s3"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "WILL YOU MISS CONFERENCE TITLE GAMES?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

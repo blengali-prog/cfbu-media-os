@@ -1,0 +1,84 @@
+{
+  "id": "g6-playoff-race",
+  "story": "Boise State, Liberty, New Mexico and UTSA head into championship weekend fighting for the one Group of Six playoff spot.",
+  "sources": [
+    {
+      "name": "NCAA.com (Abigail DeYoung), Dec 2, 2026",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-02/everything-know-about-group-six-conference-title-games-cfp-race"
+    },
+    {
+      "name": "SI (Bob Lundeberg), G6 bid rule, Jan 27, 2026",
+      "url": "https://www.si.com/college/boise-state/football/college-football-playoff-changes-format-for-group-of-six-representation"
+    },
+    {
+      "name": "FanSided (Wynston Wilcox), Dec 1, 2026",
+      "url": "https://fansided.com/college-football/boise-state-s-cfp-cushion-is-shrinking-in-the-latest-g6-rankings"
+    },
+    {
+      "name": "The Daily Campus (Elliot Koplas), Dec 3, 2026",
+      "url": "https://dailycampus.com/2026/12/03/elliots-take-the-cfps-fifth-rankings-and-reactions-heading-into-championship-weekend/"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "tbd-g6-cover",
+      "credit": "TBD: pick on Imagn (Boise State blue turf wide shot or Broncos celebration 2026)"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "tbd-g6-boise",
+      "credit": "TBD: pick on Imagn (Boise State RB Dylan Riley 2026)"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "tbd-g6-liberty",
+      "credit": "TBD: pick on Imagn (Liberty Flames player 2026)"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "tbd-g6-nm-utsa",
+      "credit": "TBD: pick on Imagn (New Mexico or UTSA (QB Owen McCown) 2026)"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "tbd-g6-closer",
+      "credit": "TBD: pick on Imagn (CFP logo/trophy or G6 crowd shot)"
+    }
+  },
+  "caption": "Who's grabbing the Group of Six playoff spot? 👀\n\nBoise State (10-2) is the projected G6 playoff team after Tuesday's CFP rankings, per NCAA.com. The Broncos get a Pac-12 title rematch with San Diego State, who already beat them, Friday at 8 p.m. ET on CBS.\n\nLiberty (11-1) is ranked ahead of Boise in the AP poll and hosts Jacksonville State in the C-USA title game Friday. The highest-ranked G6 team gets the bid, conference title or not.\n\nNew Mexico (10-2) hosts North Dakota State on Friday, and UTSA (10-2) hosts North Texas on Saturday.\n\nWho's your pick?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "FOUR TEAMS, ONE SPOT",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "BOISE STATE HOLDS IT NOW",
+        "detail": "THE BRONCOS (10-2) ARE THE PROJECTED G6 PLAYOFF TEAM. FRIDAY'S PAC-12 TITLE GAME IS [[A REMATCH WITH SAN DIEGO STATE]], WHO ALREADY BEAT THEM.",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "LIBERTY IS LURKING",
+        "detail": "THE FLAMES ARE 11-1 AND RANKED AHEAD OF BOISE IN THE AP POLL. THE TOP-RANKED G6 TEAM GETS IN, [[CONFERENCE TITLE OR NOT]].",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "NEW MEXICO AND UTSA WAIT",
+        "detail": "BOTH ARE 10-2 AND HOST TITLE GAMES THIS WEEKEND. A WIN PLUS [[A BOISE STATE LOSS]] COULD FLIP THE COMMITTEE'S PICK.",
+        "photo": "s3"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "WHO GETS THE LAST PLAYOFF SPOT?",
+        "photo": "closer"
+      }
+    ]
+  }
+}
