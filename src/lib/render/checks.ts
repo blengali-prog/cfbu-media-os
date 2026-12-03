@@ -79,6 +79,9 @@ function backgroundBehind(t: TextLayer, slide: Slide, kit: BrandKit): string {
       const t = Math.max(0, Math.min(1, (t0(l, tLayerTop(slide, idx)))));
       const o = l.fromOpacity + (l.toOpacity - l.fromOpacity) * t;
       if (o >= 0.85) return resolveColor(l.color, kit);
+      // see-through fade: judge against what is under it (a flat tile stays a flat tile)
+      const under = slide.layers.slice(0, j).reverse().find((u) => cx >= u.x && cx <= u.x + u.w && cy >= u.y && cy <= u.y + u.h);
+      if (under?.type === "shape" && under.opacity >= 0.85) return resolveColor(under.fill, kit);
       return "#7F7F7F"; // photo showing through: assume a mid-tone, forcing high-contrast text
     }
     if (l.type === "image" && l.role !== "logo") return "#7F7F7F";

@@ -20,11 +20,14 @@ export const TextLayer = z.object({
   minSize: z.number().positive().optional(), // auto-shrink floor; overflow below this fails QA
   color: Color,
   align: z.enum(["left", "center", "right"]).default("left"),
+  valign: z.enum(["top", "middle", "bottom"]).optional(),
   lineHeight: z.number().positive().default(1.05),
   maxLines: z.number().int().positive().optional(),
   uppercase: z.boolean().default(false),
   letterSpacing: z.number().default(0),
   role: z.enum(["headline", "subhead", "body", "stat", "label", "cta", "credit"]).default("body"),
+  /** Color for phrases marked [[like this]] in the text (the brand's lime keyword highlight). */
+  highlightColor: Color.optional(),
 });
 
 export const ShapeLayer = z.object({
@@ -46,6 +49,7 @@ export const ImageLayer = z.object({
   assetId: z.string().optional(),
   aiGenerated: z.boolean().default(false),
   opacity: z.number().min(0).max(1).default(1),
+  radius: z.number().min(0).optional(),     // rounded corners; w/2 makes a circle (avatars)
   /** Focal point for cover crops, 0..1 (0.5,0.3 keeps faces/helmets in frame). */
   focusX: z.number().min(0).max(1).default(0.5),
   focusY: z.number().min(0).max(1).default(0.35),
@@ -59,6 +63,9 @@ export const FadeLayer = z.object({
   color: Color,
   fromOpacity: z.number().min(0).max(1).default(0),
   toOpacity: z.number().min(0).max(1).default(1),
+  /** Which way the fade runs, from fromOpacity to toOpacity. Default "down". */
+  direction: z.enum(["down", "up", "right", "left"]).optional(),
+  radius: z.number().min(0).optional(),
 });
 
 export const Layer = z.discriminatedUnion("type", [TextLayer, ShapeLayer, ImageLayer, FadeLayer]);

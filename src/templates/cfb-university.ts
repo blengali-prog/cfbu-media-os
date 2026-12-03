@@ -9,6 +9,8 @@ import type { BrandKit, Layer, Scene, Slide } from "../lib/render/scene";
  * (src/brands/cfb-university/brand-dna.v1.json), measured from 12 published graphics:
  *   1080x1440 canvas, full-bleed licensed photo, fade into a #1E1E1F panel,
  *   white all-caps centered text, wordmark top-left except on covers.
+ * Lime keyword highlight: wrap a phrase in [[double brackets]] in any headline or detail
+ * ("NOTRE DAME NEGOTIATED [[PROTECTED PLAYOFF ACCESS]] INTO..."). One phrase per slide is the norm.
  * Fonts match the template: Anton for all slide text, Norwester for the @COLLEGEFOOTBALL handle
  * (both confirmed by the owner, 2026-12-01).
  */
@@ -80,16 +82,18 @@ export const smartQuotes = (t: string) =>
 
 const text = (id: string, t: string, y: number, h: number, o: Partial<Extract<Layer, { type: "text" }>>): Layer => ({
   id, type: "text", x: SIDE, y, w: W - 2 * SIDE, h, text: smartQuotes(t), font: "Anton", weight: 400, size: 140, color: "token:text",
-  align: "center", lineHeight: 1.0, uppercase: true, letterSpacing: 0, role: "body", ...o,
+  align: "center", lineHeight: 1.0, uppercase: true, letterSpacing: 0, role: "body", highlightColor: "token:lime", ...o,
 });
 
-/** Cover: big hook, SWIPE marker, handle, no wordmark. */
-export function coverSlide(photo: Photo | Photo[], hook: string): Slide {
+/** Cover: big hook, SWIPE marker (top-right by default; some covers use top-left), handle, no wordmark. */
+export function coverSlide(photo: Photo | Photo[], hook: string, swipe: "left" | "right" = "right"): Slide {
   return {
     width: W, height: H, background: { type: "solid", color: "token:panel" },
     layers: [
       ...base(photo),
-      text("swipe", "SWIPE >>>", 60, 80, { x: 700, w: 340, size: 60, maxLines: 1, align: "right", role: "label" }),
+      text("swipe", "SWIPE >>>", 60, 80, swipe === "right"
+        ? { x: 700, w: 340, size: 60, maxLines: 1, align: "right", role: "label" }
+        : { x: 40, w: 340, size: 60, maxLines: 1, align: "left", role: "label" }),
       text("hook", hook, 880, 450, { size: 260, minSize: 130, maxLines: 2, lineHeight: 0.9, letterSpacing: -1, role: "headline" }),
       text("handle", "@COLLEGEFOOTBALL", 1350, 36, { size: 25, letterSpacing: 7.5, role: "credit", font: "Norwester" }),
       grain(),
@@ -104,7 +108,8 @@ export function storySlide(photo: Photo | Photo[], content: { headline?: string;
     layers.push(text("headline", content.headline, 965, 180, { size: 190, minSize: 80, maxLines: 1, letterSpacing: -1, role: "headline" }));
     layers.push(text("detail", content.detail, 1140, 250, { size: 66, minSize: 40, maxLines: 5, lineHeight: 1.0, letterSpacing: -0.5 }));
   } else if (content.detail) {
-    layers.push(text("detail", content.detail, 990, 380, { size: 80, minSize: 44, maxLines: 6, lineHeight: 1.0, letterSpacing: -0.5 }));
+    // Paragraph-only story (most common in the 3:4 era): starts higher, lines ~82px, about 92% width.
+    layers.push(text("detail", content.detail, 890, 480, { x: 40, w: W - 80, size: 82, minSize: 44, maxLines: 6, lineHeight: 1.0, letterSpacing: -0.5 }));
   } else if (content.headline) {
     layers.push(text("headline", content.headline, 975, 400, { size: 200, minSize: 90, maxLines: 3, lineHeight: 0.98, letterSpacing: -1, role: "headline" }));
   }
@@ -126,14 +131,14 @@ export function questionSlide(photo: Photo | Photo[], question: string, opts: { 
 }
 
 export type SlideSpec =
-  | { kind: "cover"; photo: Photo | Photo[]; hook: string }
+  | { kind: "cover"; photo: Photo | Photo[]; hook: string; swipe?: "left" | "right" }
   | { kind: "story"; photo: Photo | Photo[]; headline?: string; detail?: string }
   | { kind: "question"; photo: Photo | Photo[]; question: string; detail?: string; form?: "headline" | "headline+detail" | "detail" };
 
 export function storyCarousel(slides: SlideSpec[]): Scene {
   return {
     slides: slides.map((s) =>
-      s.kind === "cover" ? coverSlide(s.photo, s.hook)
+      s.kind === "cover" ? coverSlide(s.photo, s.hook, s.swipe)
         : s.kind === "question" ? questionSlide(s.photo, s.question, s)
         : storySlide(s.photo, s)),
   };

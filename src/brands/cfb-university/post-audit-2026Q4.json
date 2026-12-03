@@ -1,0 +1,49 @@
+{
+  "source": "@collegefootball Instagram sample, Sep 2 - Dec 2 2026",
+  "note": "108 of 1,106 posts captured and classified by three capture agents; per-post notes in the working set",
+  "inventory": {
+    "posts": 1106,
+    "carousels": 729,
+    "reels": 248,
+    "images": 129
+  },
+  "sample_counts": {
+    "tweet-card": 25,
+    "story-carousel": 18,
+    "clip-carousel": 16,
+    "rankings": 14,
+    "reel": 13,
+    "final-score": 5,
+    "highlight-banner": 3,
+    "schedule-graphic": 2,
+    "player-hype-poster": 2,
+    "meme-carousel": 2,
+    "bracket-prediction": 2,
+    "white-caption-frame": 2,
+    "playoff-bracket": 1,
+    "meme-dump": 1,
+    "highlight-clip": 1,
+    "clip-roundup": 1
+  },
+  "templates_built": {
+    "story-carousel": "src/templates/cfb-university.ts",
+    "tweet-card": "src/templates/cfb-tweet-card.ts",
+    "rankings-top25 / rankings-watch": "src/templates/cfb-rankings.ts"
+  },
+  "not_templated_yet": [
+    "final-score (5)",
+    "clip/score clip carousels (video)",
+    "reels",
+    "highlight-banner",
+    "player-hype-poster",
+    "bold-predictions list",
+    "AP poll light poster"
+  ],
+  "copy_errors_seen": [
+    "typos on story slides (LLEAVITT, EVER for EVEN, A PHYSICAL CONFRONTATIONS)",
+    "score hyphens missing (31 24)",
+    "graphic vs caption mismatch (halftime score; WEEK 6 vs Week 5)",
+    "FINAL POLL label in September",
+    "row label NOTRE DAME predicting a UNC win"
+  ]
+}

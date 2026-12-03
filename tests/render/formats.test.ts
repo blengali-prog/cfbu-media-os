@@ -62,8 +62,8 @@ describe("brand formats", () => {
   });
 
   it("formats without examples cannot be produced yet", () => {
-    expect(FORMATS["tweet-card"].status).toBe("needs-examples");
-    const d: PostDraft = { format: "tweet-card", sources: [], slides: [{ role: "closer", form: "headline", headline: "WHO WINS THIS ONE?", photo: ph }] };
+    expect(FORMATS["reel"].status).toBe("needs-examples");
+    const d: PostDraft = { format: "reel", sources: [], slides: [{ role: "closer", form: "headline", headline: "WHO WINS THIS ONE?", photo: ph }] };
     expect(() => buildPost(d)).toThrow(/needs reference examples/);
   });
 });
