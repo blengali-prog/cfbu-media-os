@@ -22,7 +22,8 @@ try {
   console.error(`BLOCKED ${raw.id ?? specPath}\n${e.message}`);
   process.exit(1);
 }
-const stop = blocking(built);
+const stop = blocking(built).filter((x: any) => x.code !== "PHOTO_PENDING");
+const pending = built.issues.filter((x) => x.code === "PHOTO_PENDING");
 if (stop.length) {
   console.error(`BLOCKED ${built.spec.id}\n` + stop.map((x: any) => `- ${x.code}: ${x.message}`).join("\n"));
   process.exit(1);
@@ -35,13 +36,14 @@ slides.forEach((s, i) => writeFileSync(join(dir, `slide-${i + 1}.png`), s.png));
 writeFileSync(join(dir, "caption.txt"), built.spec.caption.trim() + "\n");
 
 const warn = [...built.issues, ...built.qa].filter((x) => x.severity === "warning" && !["TEXT_TOO_SMALL", "NOT_UPPERCASE"].includes(x.code));
-const credits = Object.entries(built.spec.photos).map(([k, p]) => `- ${k}: ${p.credit} (${p.provider} #${p.imageId})`);
+const credits = Object.entries(built.spec.photos).map(([k, p]) => `- ${k}: ${p.credit} (${p.provider} #${p.imageId})${p.file ? "" : " (pending)"}`);
 writeFileSync(join(dir, "review.md"), [
-  `# ${built.spec.id}`, "", built.spec.story, "",
+  `# ${built.spec.id}${pending.length ? " (PREVIEW: waiting on photos, not approvable yet)" : ""}`, "", built.spec.story, "",
+  ...(pending.length ? ["## Photos to drop in", ...pending.map((p) => `- ${p.message}`), ""] : []),
   `Format: ${built.spec.post.format}, ${slides.length} slide(s)`, "",
   "## Sources", ...built.spec.sources.map((s) => `- ${s.name}${s.url ? ` ${s.url}` : ""}`), "",
   "## Photo credits", ...(credits.length ? credits : ["- none (graphic only)"]), "",
   "## Check before approving", ...(warn.length ? warn.map((w: any) => `- ${w.message}`) : ["- nothing flagged"]), "",
   "## Caption", "", built.spec.caption.trim(), "",
 ].join("\n"));
-console.log(`OK ${built.spec.id}: ${slides.length} slide(s) -> ${dir}${warn.length ? ` (${warn.length} to check)` : ""}`);
+console.log(`${pending.length ? "PREVIEW" : "OK"} ${built.spec.id}: ${slides.length} slide(s) -> ${dir}${warn.length ? ` (${warn.length} to check)` : ""}`);

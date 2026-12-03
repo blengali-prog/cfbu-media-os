@@ -39,6 +39,11 @@ describe("post pipeline", () => {
   it("refuses photos without license details", () => {
     expect(() => buildFromSpec({ ...carousel, photos: { a: { file: "photo-2400.jpg" } } }, dir)).toThrow();
   });
+  it("renders a preview while a photo is pending, but it cannot be approved", () => {
+    const { file, ...pendingRef } = photo;
+    const b = buildFromSpec({ ...carousel, photos: { a: { ...pendingRef, link: "https://imagn.com/" } } }, dir);
+    expect(blocking(b).map((x) => x.code)).toEqual(["PHOTO_PENDING"]);
+  });
   it("blocks low-resolution photos", () => {
     const b = buildFromSpec({ ...carousel, photos: { a: { ...photo, file: "photo-small.jpg" } } }, dir);
     expect(blocking(b).map((x) => x.code)).toContain("LOW_RES_IMAGE");

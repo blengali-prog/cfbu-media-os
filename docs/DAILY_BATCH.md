@@ -34,22 +34,22 @@ The mix for 5 drafts (the page's real mix is about 2 tweet cards : 1 carousel : 
 - No rumors from anonymous accounts. If only one outlet has it, say "per <outlet>" in the caption.
 - Check team records, rankings and scores against the official site or ESPN, not memory.
 
-## 3. Photos (Imagn first, then Sami's own photos)
+## 3. Photos (Imagn shot list; Sami drops the files in)
 
-Sources, in order: **Imagn** (Sami's subscription), then photos **Sami supplies** (sent in chat or put in
-a folder he connects), each at least **1080x1080** (the renderer blocks anything smaller).
-Never photos from Google or other web searches, other outlets' graphics, or AI images.
+Photos of players and coaches are never downloaded or pulled from the web by the run: not from Google,
+social media, team sites or broadcast grabs. The run **finds** the photo; Sami **downloads** it.
 
-Sami is signed in to Imagn in the desktop app's built-in browser. For each draft that needs a photo:
-1. Search imagn.com for the player, coach or game. Prefer recent editorial action shots, faces visible,
-   at least 1080x1080 (bigger is sharper).
-2. Download at full size within Sami's subscription. Record the **image ID** and the **credit line**
-   exactly as Imagn shows it (e.g. "Kirby Lee-Imagn Images").
-3. The file lands in ~/Downloads on Sami's Mac. Stage it into the workspace with device_stage_files
-   and move it to photos/$DAY/.
-4. If Imagn has nothing suitable or is unreachable, use a photo Sami has supplied (provider "team-supplied"
-   or "owned", with his credit line). If there is none, finish the copy, render what needs no photo
-   (Top 25), and list which drafts are waiting on a photo and what kind of shot would work.
+1. In the built-in browser (Sami is signed in to Imagn), search imagn.com for each draft's player, coach
+   or game. Pick the best recent editorial shot, faces visible, at least 1080x1080.
+2. Put it in the spec as a pending photo: provider "imagn", the **image ID**, the exact **credit line**,
+   and the image page **link**, with no `file`. make-post renders a PREVIEW with a labelled stand-in and
+   marks the draft "waiting on photos, not approvable yet".
+3. In the delivery message, give Sami a numbered shot list: draft, image ID, link. He downloads them
+   (or sends his own photos in chat, at least 1080x1080, provider "owned" or "team-supplied" with his credit).
+4. When Sami says the photos are in, stage them from the folder he connected (or take them from chat),
+   add each `file` to the spec, re-render, and send the final slides.
+
+Never AI images or other outlets' graphics. If Imagn is unreachable, describe the shot each draft needs.
 
 ## 4. Write the spec and render
 
@@ -74,7 +74,7 @@ busy areas, typos. Re-render until it is clean.
 
 Send every slide PNG with SendUserFile (status proactive), grouped by draft, then one message:
 numbered list of the 5 drafts with format, one-line story, the "Check before approving" items from
-review.md, and the full caption. Ask which to approve, edit or drop. Commit the specs:
+review.md, the full caption, and the photo shot list (image ID + link per draft). Ask which to approve, edit or drop. Commit the specs:
 `git add drafts && git commit -m "Drafts $DAY"` (push only if the session has push access).
 
 ## 6. After approval: publish through Post Bridge

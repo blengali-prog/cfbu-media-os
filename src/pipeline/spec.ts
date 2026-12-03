@@ -7,7 +7,10 @@ import { z } from "zod";
  */
 
 export const PhotoRef = z.object({
-  file: z.string(),                                   // local path to the downloaded image
+  /** Local path to the image Sami downloaded or supplied. Leave out while the photo is pending. */
+  file: z.string().optional(),
+  /** Where Sami can grab it (e.g. the Imagn image page) while the photo is pending. */
+  link: z.string().url().optional(),
   provider: z.enum(["imagn", "getty", "ap", "team-supplied", "owned"]),
   imageId: z.string().min(1),                         // provider's image number, for the license record
   credit: z.string().min(3),                          // e.g. "Kirby Lee-Imagn Images"

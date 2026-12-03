@@ -41,7 +41,18 @@ export function imageSize(buf: Buffer): { w: number; h: number } {
 
 const MIME: Record<string, string> = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
 
+/** Stand-in for a photo Sami hasn't dropped in yet: a dark gradient labelled with the image to fetch. */
+function pendingPhoto(key: string, ref: PhotoRef): Photo {
+  const label = `PHOTO PENDING: ${ref.provider.toUpperCase()} #${ref.imageId}`.replace(/[<&>]/g, "");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5361"/><stop offset="1" stop-color="#262b33"/></linearGradient></defs><rect width="1600" height="1600" fill="url(#g)"/><text x="800" y="560" font-family="sans-serif" font-size="56" fill="#d7dbe0" text-anchor="middle">${label}</text></svg>`;
+  return { src: `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`, assetId: `${ref.provider}:${ref.imageId}`, focusX: 0.5, focusY: 0.3 };
+}
+
 export function loadPhoto(key: string, ref: PhotoRef, baseDir: string, issues: Issue[]): Photo {
+  if (!ref.file) {
+    issues.push({ code: "PHOTO_PENDING", severity: "error", message: `Photo "${key}" is waiting on Sami: ${ref.provider} #${ref.imageId}${ref.link ? ` ${ref.link}` : ""}` });
+    return pendingPhoto(key, ref);
+  }
   const path = isAbsolute(ref.file) ? ref.file : resolve(baseDir, ref.file);
   const buf = readFileSync(path);
   const { w, h } = imageSize(buf);
