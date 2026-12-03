@@ -84,7 +84,8 @@ export function tweetCardSlide(input: TweetCardOptions, kit = tweetCardKit()): S
     name.w = Math.ceil(measurer(name, kit)(name.text, 47)) + 4;
     layers.push(
       { id: "avatar", type: "shape", x: AV.x, y: AV.y, w: AV.d, h: AV.d, fill: "token:black", opacity: 1, radius: AV.d / 2 },
-      { id: "logo", type: "image", x: AV.x + 12, y: AV.y + 28, w: AV.d - 24, h: AV.d - 56, fit: "contain", role: "logo",
+      // the wordmark nearly fills the avatar (about 84% of its width), centered
+      { id: "logo", type: "image", x: AV.x + AV.d * 0.08, y: AV.y + (AV.d - (AV.d * 0.84) / 1.758) / 2, w: AV.d * 0.84, h: (AV.d * 0.84) / 1.758, fit: "contain", role: "logo",
         src: dataUri("assets/brands/cfb-university/logo.png"), aiGenerated: false, opacity: 1, focusX: 0.5, focusY: 0.5 },
       name,
       { id: "badge", type: "image", x: name.x + name.w + 4, y: 38, w: 26, h: 26, fit: "contain", role: "logo", src: BADGE,

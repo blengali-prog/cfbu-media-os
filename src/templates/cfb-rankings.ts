@@ -37,9 +37,9 @@ const txt = (id: string, t: string, x: number, y: number, w: number, h: number, 
 });
 const box = (id: string, x: number, y: number, w: number, h: number, fill: string, radius = 0, opacity = 1): Layer =>
   ({ id, type: "shape", x, y, w, h, fill, opacity, radius });
-const wordmark = (x: number, y: number, w: number): Layer => ({
-  id: "logo", type: "image", x, y, w, h: Math.round(w / 1.758), fit: "contain", role: "logo",
-  src: png("assets/brands/cfb-university/logo.png"), aiGenerated: false, opacity: 1, focusX: 0.5, focusY: 0.5,
+const wordmark = (x: number, y: number, w: number, opacity = 1, id = "logo"): Layer => ({
+  id, type: "image", x, y, w, h: Math.round(w / 1.758), fit: "contain", role: "logo",
+  src: png("assets/brands/cfb-university/logo.png"), aiGenerated: false, opacity, focusX: 0.5, focusY: 0.5,
 });
 
 /** Placeholder mark color on the white plate: the team color when it reads on white, else its darker color. */
@@ -70,7 +70,7 @@ export function top25Grid(o: Top25Options): Slide {
   if (o.teams.length !== 25) throw new Error(`Top 25 grid needs 25 teams, got ${o.teams.length}`);
   const L = 57, R = 1023, TILE = 180, GAP = 16, TOP = 300;
   const layers: Layer[] = [
-    wordmark(46, 50, 64),
+    wordmark(44, 56, 66),
     txt("kicker", o.kicker ?? "COLLEGE FOOTBALL", 140, 54, 800, 52, { size: 40, letterSpacing: 13, color: "token:lime" }),
     txt("title", o.title ?? "TOP 25 RANKINGS", 90, 118, 900, 140, { size: 150, minSize: 90, letterSpacing: 0, role: "headline" }),
     box("rule-top", L, 266, R - L, 3, "token:lime"),
@@ -89,7 +89,7 @@ export function top25Grid(o: Top25Options): Slide {
   layers.push(
     box("rule-bottom", L, 1288, R - L, 3, "token:lime"),
     txt("label", o.label, L, 1318, 500, 60, { size: 44, align: "left", minSize: 28 }),
-    wordmark(632, 1334, 52),
+    wordmark(650, 1337, 46, 0.6, "logo-footer"),     // small, muted mark beside the handle
     txt("handle", "@COLLEGEFOOTBALL", 690, 1330, R - 690, 40, { font: "Norwester", size: 31, letterSpacing: 4, align: "right", role: "credit" }),
   );
   return { width: RW, height: RH, background: { type: "solid", color: "token:ink" }, layers };

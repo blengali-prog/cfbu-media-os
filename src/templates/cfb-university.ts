@@ -24,7 +24,7 @@ export const W = 1080, H = 1440;
 const PANEL_TOP = 960;          // solid panel from here (about 67%)
 const FADE_TOP = 640;           // photo starts dissolving here (about 44%)
 const SIDE = 24;                // text margin; headlines fill about 95% of width
-const LOGO = { x: 36, y: 52, w: 170, h: Math.round(170 / 1.758) };
+const LOGO = { x: 30, y: 60, w: 180, h: Math.round(180 / 1.758) };   // re-measured on 3:4 story slides
 
 export function cfbUniversityKit(): BrandKit {
   return {
