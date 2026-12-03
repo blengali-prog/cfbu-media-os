@@ -2,7 +2,7 @@
 insert into public.brands (slug, name, description, settings, daily_budget_cents, monthly_budget_cents)
 values
   ('cfb-university', 'CFB University', 'College football. Wordmark: COLLEGE (silver) FOOTBALL (lime).',
-   '{"min_photo_px": 2160, "canvas": [1080, 1440], "licensed_images_only": true}', 400, 7500),
+   '{"min_photo_px": 1080, "canvas": [1080, 1440], "licensed_images_only": true}', 400, 7500),
   ('fb-universe',    'FB_Universe',    'NFL-focused content brand (@FB_UNIVERSE).',
    '{"min_photo_px": 1080, "licensed_images_only": true}', 200, 4000)
 on conflict (slug) do nothing;

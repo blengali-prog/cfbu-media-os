@@ -43,6 +43,11 @@ describe("post pipeline", () => {
     const b = buildFromSpec({ ...carousel, photos: { a: { ...photo, file: "photo-small.jpg" } } }, dir);
     expect(blocking(b).map((x) => x.code)).toContain("LOW_RES_IMAGE");
   });
+  it("accepts 1080x1080 and blocks a short side under 1080", () => {
+    expect(blocking(buildFromSpec({ ...carousel, photos: { a: { ...photo, file: "photo-1080.jpg" } } }, dir))).toEqual([]);
+    const b = buildFromSpec({ ...carousel, photos: { a: { ...photo, file: "photo-wide-short.jpg" } } }, dir);
+    expect(blocking(b).map((x) => x.code)).toContain("LOW_RES_IMAGE");
+  });
   it("blocks copy that breaks the brand format", () => {
     const bad = structuredClone(carousel); (bad.post.slides[3] as any).headline = "NOTRE DAME HAS THIS GUARANTEE";
     expect(() => buildFromSpec(bad, dir)).toThrow(/question/);

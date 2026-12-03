@@ -34,19 +34,22 @@ The mix for 5 drafts (the page's real mix is about 2 tweet cards : 1 carousel : 
 - No rumors from anonymous accounts. If only one outlet has it, say "per <outlet>" in the caption.
 - Check team records, rankings and scores against the official site or ESPN, not memory.
 
-## 3. Photos (Imagn, in the built-in browser)
+## 3. Photos (Imagn first, then Sami's own photos)
+
+Sources, in order: **Imagn** (Sami's subscription), then photos **Sami supplies** (sent in chat or put in
+a folder he connects), each at least **1080x1080** (the renderer blocks anything smaller).
+Never photos from Google or other web searches, other outlets' graphics, or AI images.
 
 Sami is signed in to Imagn in the desktop app's built-in browser. For each draft that needs a photo:
 1. Search imagn.com for the player, coach or game. Prefer recent editorial action shots, faces visible,
-   long edge **2160px or more** (the renderer blocks anything under 1600px).
+   at least 1080x1080 (bigger is sharper).
 2. Download at full size within Sami's subscription. Record the **image ID** and the **credit line**
    exactly as Imagn shows it (e.g. "Kirby Lee-Imagn Images").
 3. The file lands in ~/Downloads on Sami's Mac. Stage it into the workspace with device_stage_files
    and move it to photos/$DAY/.
-4. If Imagn is unreachable or signed out, do not substitute photos from anywhere else. Ship the
-   Top 25 (needs no photo), finish the copy for the rest, and tell Sami which drafts are waiting on photos.
-
-Never use AI-generated images, screenshots of other outlets' graphics, or photos from Google results.
+4. If Imagn has nothing suitable or is unreachable, use a photo Sami has supplied (provider "team-supplied"
+   or "owned", with his credit line). If there is none, finish the copy, render what needs no photo
+   (Top 25), and list which drafts are waiting on a photo and what kind of shot would work.
 
 ## 4. Write the spec and render
 

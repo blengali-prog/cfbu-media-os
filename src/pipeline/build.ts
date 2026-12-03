@@ -14,8 +14,7 @@ import { PostSpec, type PhotoRef } from "./spec";
  * draft; warnings travel with it to Sami's review.
  */
 
-export const MIN_PHOTO_LONG_EDGE = 1600;   // hard floor for a 1080-wide slide
-export const GOOD_PHOTO_LONG_EDGE = 2160;  // brand setting min_photo_px; below this is a warning
+export const MIN_PHOTO_SIDE = 1080;   // owner rule 2026-12-03: at least 1080x1080
 
 export interface Built { spec: PostSpec; scene: Scene; kit: BrandKit; issues: Issue[]; qa: Finding[] }
 
@@ -46,9 +45,7 @@ export function loadPhoto(key: string, ref: PhotoRef, baseDir: string, issues: I
   const path = isAbsolute(ref.file) ? ref.file : resolve(baseDir, ref.file);
   const buf = readFileSync(path);
   const { w, h } = imageSize(buf);
-  const long = Math.max(w, h);
-  if (long < MIN_PHOTO_LONG_EDGE) issues.push({ code: "LOW_RES_IMAGE", severity: "error", message: `Photo "${key}" is ${w}x${h}; needs at least ${MIN_PHOTO_LONG_EDGE}px on the long edge` });
-  else if (long < GOOD_PHOTO_LONG_EDGE) issues.push({ code: "LOW_RES_IMAGE", severity: "warning", message: `Photo "${key}" is ${w}x${h}; ${GOOD_PHOTO_LONG_EDGE}px+ looks best` });
+  if (Math.min(w, h) < MIN_PHOTO_SIDE) issues.push({ code: "LOW_RES_IMAGE", severity: "error", message: `Photo "${key}" is ${w}x${h}; needs at least ${MIN_PHOTO_SIDE}x${MIN_PHOTO_SIDE}` });
   const mime = MIME[extname(path).toLowerCase()] ?? "image/jpeg";
   return { src: `data:${mime};base64,${buf.toString("base64")}`, assetId: `${ref.provider}:${ref.imageId}`, focusX: ref.focusX, focusY: ref.focusY };
 }
