@@ -72,22 +72,32 @@ create or replace function app.claim_pipeline_jobs(p_worker text, p_limit intege
 returns setof public.pipeline_jobs language plpgsql security definer set search_path = public as $$
 begin
   return query
-  with ready as (
+  with eligible as (
+    -- rank ready jobs within each brand; a brand gets at most (max_concurrency - running) of them
+    select x.id, x.priority, x.run_after, x.created_at from (
+      select j.id, j.priority, j.run_after, j.created_at,
+             row_number() over (partition by j.brand_id order by j.priority desc, j.run_after, j.created_at) as rn,
+             b.max_concurrency - (select count(*) from public.pipeline_jobs r
+                                   where r.brand_id = j.brand_id and r.status = 'running') as free_slots
+        from public.pipeline_jobs j
+        join public.brands b on b.id = j.brand_id
+       where j.status = 'queued' and j.run_after <= now()
+         and (p_kinds is null or j.kind = any(p_kinds))
+         and not app.is_paused(j.brand_id)
+    ) x
+    where x.rn <= x.free_slots
+  ),
+  locked as (
     select j.id from public.pipeline_jobs j
-      join public.brands b on b.id = j.brand_id
-     where j.status = 'queued' and j.run_after <= now()
-       and (p_kinds is null or j.kind = any(p_kinds))
-       and not app.is_paused(j.brand_id)
-       and (select count(*) from public.pipeline_jobs r
-             where r.brand_id = j.brand_id and r.status = 'running') < b.max_concurrency
+     where j.id in (select id from eligible) and j.status = 'queued'
      order by j.priority desc, j.run_after, j.created_at
      limit greatest(p_limit, 0)
-     for update of j skip locked
+     for update skip locked
   )
   update public.pipeline_jobs j
      set status = 'running', locked_by = p_worker, locked_at = now(),
          attempts = j.attempts + 1, updated_at = now()
-    from ready where j.id = ready.id
+    from locked where j.id = locked.id
   returning j.*;
 end $$;
 

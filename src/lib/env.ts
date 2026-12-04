@@ -9,6 +9,12 @@ const Server = z.object({
   ANTHROPIC_API_KEY: z.string().min(10).optional(),
   PUBLISHING_MODE: z.enum(["live", "mock"]).default("mock"),
   STORAGE_BUCKET: z.string().default("media"),
+  // Media intelligence / continuous operation (all optional; features stay off until set)
+  PIPELINE_ENABLED: z.enum(["true", "false"]).default("false"),
+  GEMINI_API_KEY: z.string().min(10).optional(),
+  GEMINI_MODEL: z.string().optional(),
+  APIFY_TOKEN: z.string().min(10).optional(),
+  APIFY_IMAGE_ACTOR_ID: z.string().optional(),
 });
 
 export type ServerEnv = z.infer<typeof Server>;

@@ -7,6 +7,9 @@ import { PostBridgeClient } from "../lib/publishing/postbridge";
 import { publishApprovedJob } from "../lib/publishing/publisher";
 import { SqlPublishStore } from "../lib/publishing/sql-store";
 import type { PublishingProvider } from "../lib/publishing/types";
+import { recoverStale, runOnce } from "../lib/ops/queue";
+import { discoverHandler, scheduleDiscovery } from "../lib/ops/handlers";
+import { makeLogger } from "../lib/ops/log";
 
 /**
  * Durable background jobs. They run in the cloud whether or not the dashboard is open.
@@ -117,4 +120,24 @@ export const syncStatuses = inngest.createFunction(
   },
 );
 
-export const functions = [publishOnApproval, retryPublish, recoverStuckJobs, syncStatuses];
+/**
+ * Continuous pipeline (off unless PIPELINE_ENABLED=true). Every 5 minutes: recover jobs left
+ * running by a dead worker, enqueue discovery per enabled source (idempotent per 15-minute
+ * bucket), then run one worker pass. Pipeline jobs never approve or publish.
+ */
+export const pipelineTick = inngest.createFunction(
+  { id: "pipeline-tick", triggers: [{ cron: "*/5 * * * *" }], concurrency: { limit: 1 } },
+  async ({ step }) => {
+    if (serverEnv().PIPELINE_ENABLED !== "true") return { skipped: "PIPELINE_ENABLED is not true" };
+    const recovered = await step.run("recover-stale", () => recoverStale(db()));
+    const bucket = new Date(Math.floor(Date.now() / 900_000) * 900_000).toISOString();
+    const scheduled = await step.run("schedule-discovery", () => scheduleDiscovery(db(), bucket));
+    const ran = await step.run("work", () =>
+      // Not wrapped in one transaction: each claim/finish commits on its own, so a slow feed
+      // never holds row locks and a crash leaves jobs for recover-stale.
+      runOnce(db(), `inngest-${bucket}`, { discover: discoverHandler() }, { limit: 10, log: makeLogger({ fn: "pipeline-tick" }) }));
+    return { recovered, scheduled, ran };
+  },
+);
+
+export const functions = [publishOnApproval, retryPublish, recoverStuckJobs, syncStatuses, pipelineTick];
