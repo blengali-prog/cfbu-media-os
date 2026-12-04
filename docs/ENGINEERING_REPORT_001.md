@@ -117,15 +117,14 @@ For 30 drafts/day (3 brands × 10):
 
 1. No Supabase or Vercel project visible to the connected accounts.
 2. `remix-studio-private` (and any server running Video-01) is not connected to this session.
-3. Pushing this branch to GitHub was refused by this session's permission check; the commits are local.
-4. NFL and FB Universe brand standards and accounts not supplied.
-5. Post Bridge connector currently shows no social accounts (see the workspace issue).
+3. NFL and FB Universe brand standards and accounts not supplied.
+4. Post Bridge connector currently shows no social accounts (see the workspace issue).
 
 ## 10. Owner actions required
 
 1. Decide where production runs: create or connect the Supabase project and the Vercel project (or point to the
    existing ones), then add every repository and server that holds the photo/video services to a session.
-2. Allow the push of `feature/media-intelligence-v1`, review it, and decide on merging.
+2. Review `feature/media-intelligence-v1` (pushed) and decide on merging; ask for a pull request if you want one.
 3. Apply 0005 and 0006 to a Supabase **branch** first; production only with your sign-off.
 4. Supply the NFL brand (name, handle, DNA, fonts, colors, logos) and FB Universe standards.
 5. Provide `GEMINI_API_KEY` / `GEMINI_MODEL` and (optional) `APIFY_TOKEN` / `APIFY_IMAGE_ACTOR_ID` in the hosting
@@ -134,4 +133,4 @@ For 30 drafts/day (3 brands × 10):
 
 ## 11. Commits
 
-See `git log feature/media-intelligence-v1` (listed in the hand-off message). No pull request: push was not permitted.
+`c827b3c` migrations · `2ff6033` engine, registry, queue · `39bc13f` tests · this report. Branch pushed to GitHub; no pull request opened.
