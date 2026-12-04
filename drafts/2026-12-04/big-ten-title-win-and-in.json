@@ -1,0 +1,113 @@
+{
+  "id": "big-ten-title-win-and-in",
+  "story": "No. 11 Indiana and No. 14 UCLA, both 10-2 with banged-up QBs, play Saturday for the Big Ten's automatic CFP bid.",
+  "sources": [
+    {
+      "name": "Big Ten Conference (8 p.m. ET, FOX, Lucas Oil Stadium)",
+      "url": "https://bigten.org/fb/article/60292/"
+    },
+    {
+      "name": "NCAA.com (Stan Becton), CFP rankings, Dec 1, 2026",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-01/alabama-falls-iowa-rises-penultimate-college-football-playoff-rankings-2026"
+    },
+    {
+      "name": "FOX Sports, CFP rankings, Dec 1, 2026",
+      "url": "https://www.foxsports.com/stories/college-football/2026-college-football-playoff-rankings-georgia-remains-no-1-alabama-ucla-fall-from-top-12"
+    },
+    {
+      "name": "NCAA.com CFP bracket projection (Indiana last in, UCLA out)",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-01/college-football-playoff-bracket-based-current-committee-rankings"
+    },
+    {
+      "name": "AP (Michael Marot) via TSN, Dec 1, 2026 (QB injuries, stats, Cignetti quote)",
+      "url": "https://www.tsn.ca/ncaa/football/article/no-10-indiana-no-15-ucla-relying-on-quarterbacks-fighting-through-late-season-injuries/"
+    },
+    {
+      "name": "ESPN (Adam Rittenberg) via ABC7, Nov 29, 2026 (automatic bid; UCLA started 10-0)",
+      "url": "https://abc7.com/post/cignetti-chesney-appreciative-second-chance-cfp-granted-indiana-ucla/20100460"
+    },
+    {
+      "name": "SI Betting, Dec 1, 2026 (BetMGM Indiana -14)",
+      "url": "https://www.si.com/betting/indiana-vs-ucla-prediction-odds-and-key-players-for-college-football-big-ten-championship-game-2026"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30499140",
+      "credit": "Rich Janzaruk/Herald-Times-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904874/preview/30499140"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "30471252",
+      "credit": "Robert Goddin-Imagn Images",
+      "link": "https://imagn.com/setImages/904351/preview/30471252"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30471299",
+      "credit": "Robert Goddin-Imagn Images",
+      "link": "https://imagn.com/setImages/904351/preview/30471299"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30467162",
+      "credit": "Kirby Lee-Imagn Images",
+      "link": "https://imagn.com/setImages/904297/preview/30467162"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "30465450",
+      "credit": "Kirby Lee-Imagn Images",
+      "link": "https://imagn.com/setImages/904297/preview/30465450"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30467345",
+      "credit": "Robert Goddin-Imagn Images",
+      "link": "https://imagn.com/setImages/904351/preview/30467345"
+    }
+  },
+  "caption": "Win and you're in. 🏈\n\nNo. 11 Indiana (10-2) and No. 14 UCLA (10-2) meet Saturday at 8 p.m. ET on FOX in Indianapolis with the Big Ten's automatic playoff bid on the line. NCAA.com's bracket based on the latest CFP rankings has Indiana as the last team in and UCLA out.\n\nIndiana QB Josh Hoover hurt his throwing shoulder against Ohio State in October, but Curt Cignetti says he's \"close to 100%,\" according to the AP. UCLA's Ty Dieffenbach is playing through a sore hip and an injured left leg.\n\nThe Bruins started 10-0 before losing to Michigan in triple overtime and to USC. Indiana is about a 14-point favorite at BetMGM, per SI.\n\nWho's taking the Big Ten's bid?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "WIN AND YOU'RE IN",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "ONE GAME, ONE BID",
+        "detail": "NO. 11 INDIANA AND NO. 14 UCLA, BOTH 10-2, MEET SATURDAY IN INDIANAPOLIS. THE WINNER TAKES [[THE BIG TEN'S AUTOMATIC BID]].",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "HOOVER IS NEAR 100%",
+        "detail": "INDIANA'S QB HURT HIS THROWING SHOULDER VS. OHIO STATE IN OCTOBER. LAST WEEK HE WENT [[17 OF 21 FOR 284 YARDS]] AND 3 TDS VS. PURDUE.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "UCLA'S QB IS BANGED UP",
+        "detail": "TY DIEFFENBACH HAS A SORE HIP AND AN INJURED LEFT LEG. HE THREW [[THREE INTERCEPTIONS]] IN THE 45-10 LOSS TO USC.",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "THE BRUINS STARTED 10-0",
+        "detail": "THEN CAME A TRIPLE-OT LOSS AT MICHIGAN AND A BLOWOUT VS. USC. INDIANA IS NOW [[ABOUT A 14-POINT FAVORITE]].",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "CAN UCLA PULL OFF THE UPSET?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

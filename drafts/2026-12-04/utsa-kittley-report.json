@@ -1,0 +1,32 @@
+{
+  "id": "utsa-kittley-report",
+  "story": "UTSA is reportedly hiring FAU coach Zach Kittley to replace Jeff Traylor (USA TODAY, anonymous sources; not announced).",
+  "sources": [
+    {
+      "name": "USA TODAY (John Brice) via Yahoo Sports, Dec 3, 2026",
+      "url": "https://sports.yahoo.com/college-football/articles/utsa-football-hiring-florida-atlantics-172620827.html"
+    },
+    {
+      "name": "ESPN coaching carousel tracker (Traylor to Baylor; UTSA vs North Texas title game)",
+      "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "29755097",
+      "credit": "Matt Pendleton-Imagn Images",
+      "link": "https://imagn.com/setImages/887080/preview/29755097"
+    }
+  },
+  "caption": "UTSA has reportedly found its next coach.\n\nThe Roadrunners are hiring Florida Atlantic's Zach Kittley to replace Jeff Traylor, who left for Baylor, according to USA TODAY. The school has not announced it yet.\n\nKittley went 4-8 in his first season at FAU and 8-4 this year, including a win over UTSA last month. Before that, he ran Texas Tech's offense for three seasons.\n\nTraylor's Roadrunners still play North Texas in the American title game Saturday, per ESPN.\n\nGood hire for UTSA?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "UTSA is reportedly hiring Florida Atlantic coach Zach Kittley to replace Jeff Traylor.\n\nKittley went 4-8, then 8-4 with the Owls, including a win over the Roadrunners last month.",
+        "photo": "a"
+      }
+    ]
+  }
+}

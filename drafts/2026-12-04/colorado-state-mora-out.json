@@ -1,0 +1,101 @@
+{
+  "id": "colorado-state-mora-out",
+  "story": "Colorado State fires Jim Mora after one 3-9 season, citing intimidating and unprofessional conduct; Mora's attorney has raised legal action.",
+  "sources": [
+    {
+      "name": "Fort Collins Coloradoan (Kevin Lytle, Miles Blumhardt, Kelly Lyell) via Yahoo Sports, Dec 1, 2026",
+      "url": "https://sports.yahoo.com/college-football/articles/csu-coach-jim-mora-fired-232741504.html"
+    },
+    {
+      "name": "Yahoo Sports (Ryan Young), Dec 1, 2026",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/colorado-state-fires-coach-jim-mora-for-cause-after-ad-others-placed-on-leave-233343463.html"
+    },
+    {
+      "name": "ProFootballTalk (Mike Florio), Nov 30, 2026 (attorney statement to ESPN)",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lawyer-says-jim-mora-is-considering-legal-action-against-colorado-state"
+    },
+    {
+      "name": "ESPN coaching carousel tracker (3-9, lost 9 of 10 after 2-0 start)",
+      "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30469837",
+      "credit": "Christopher Hanewinckel-Imagn Images",
+      "link": "https://imagn.com/setImages/904370/preview/30469837"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "30307994",
+      "credit": "Isaiah J. Downing-Imagn Images",
+      "link": "https://imagn.com/setImages/901018/preview/30307994"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30356963",
+      "credit": "James Snook-Imagn Images",
+      "link": "https://imagn.com/setImages/902030/preview/30356963"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30236606",
+      "credit": "Kevin Lytle/The Coloradoan-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/899245/preview/30236606"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "30308254",
+      "credit": "Isaiah J. Downing-Imagn Images",
+      "link": "https://imagn.com/setImages/901018/preview/30308254"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30302774",
+      "credit": "Isaiah J. Downing-Imagn Images",
+      "link": "https://imagn.com/setImages/901018/preview/30302774"
+    }
+  },
+  "caption": "Jim Mora's run at Colorado State is over after one season.\n\nThe university announced Dec. 1 that Mora was fired, saying Chancellor Tony Frank determined he engaged in \"a pattern of intimidating, demeaning and unprofessional conduct\" toward employees, coaches and medical personnel, according to the Coloradoan. Further specifics have not been released.\n\nAD John Weber and two other administrators were placed on leave Nov. 30, per Yahoo Sports. That night, Mora's attorney told ESPN they were \"considering all of our options, including legal action.\"\n\nThe Rams went 3-9, losing nine of their last 10. Special teams coach Kyle Krantz is expected to serve as interim coach.\n\nWho should Colorado State hire next?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "MORA OUT AT COLORADO STATE",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "ONE SEASON, 3-9",
+        "detail": "COLORADO STATE HIRED JIM MORA FROM UCONN LAST YEAR. THE RAMS STARTED 2-0, THEN [[LOST NINE OF THEIR LAST 10]].",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "WHAT THE SCHOOL SAID",
+        "detail": "ACCORDING TO CSU, CHANCELLOR TONY FRANK FOUND [[A PATTERN OF INTIMIDATING, DEMEANING]] AND UNPROFESSIONAL CONDUCT TOWARD STAFF, COACHES AND MEDICAL PERSONNEL.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "THE AD IS ON LEAVE TOO",
+        "detail": "AD JOHN WEBER AND TWO OTHER ADMINISTRATORS WERE REPORTEDLY PLACED ON LEAVE. SPECIAL TEAMS COACH [[KYLE KRANTZ]] IS EXPECTED TO BE INTERIM COACH.",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "MORA'S SIDE PUSHES BACK",
+        "detail": "AFTER HE WAS PLACED ON LEAVE, HIS ATTORNEY TOLD ESPN THEY WERE [[CONSIDERING ALL OPTIONS, INCLUDING LEGAL ACTION]].",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "WHO SHOULD COLORADO STATE HIRE NEXT?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

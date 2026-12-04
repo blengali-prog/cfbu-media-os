@@ -1,0 +1,36 @@
+{
+  "id": "desean-jackson-bethune-cookman",
+  "story": "Bethune-Cookman names DeSean Jackson head coach after two seasons (14-10) at Delaware State.",
+  "sources": [
+    {
+      "name": "HBCU Sports (Chris Stevens, Kenn Rashad), Dec 3, 2026",
+      "url": "https://hbcusports.com/2026/12/03/bethune-cookman-hires-desean-jackson-after-two-seasons-at-delaware-state/"
+    },
+    {
+      "name": "ClickOrlando (WKMG), Dec 3, 2026",
+      "url": "https://www.clickorlando.com/sports/2026/12/03/former-nfl-star-desean-jackson-named-as-bethune-cookmans-17th-head-football-coach/"
+    },
+    {
+      "name": "Bethune-Cookman Athletics release (not readable from here)",
+      "url": "https://bcuathletics.com/news/2026/12/2/bethune-cookman-university-names-desean-jackson-head-football-coach.aspx"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30198328",
+      "credit": "William Bretzger/Delaware News Journal-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/898298/preview/30198328"
+    }
+  },
+  "caption": "DeSean Jackson is taking his talents to the SWAC.\n\nBethune-Cookman named Jackson its new head coach this week, per HBCU Sports. He went 8-4 and 6-6 in two seasons at Delaware State, a program that went 1-11 the year before he arrived.\n\nB-CU finished 5-7 this fall and moved on from Raymond Woodie Jr. last month after a 16-30 run over four seasons, according to HBCU Sports.\n\nCan DeSean get the Wildcats back to winning?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "DeSean Jackson is headed to Bethune-Cookman.\n\nThe former Eagles star leaves Delaware State after going 14-10 in two seasons as a head coach.",
+        "photo": "a"
+      }
+    ]
+  }
+}

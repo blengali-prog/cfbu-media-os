@@ -1,0 +1,32 @@
+{
+  "id": "cincinnati-jay-hill",
+  "story": "Cincinnati hires Michigan defensive coordinator Jay Hill as head coach on Dec. 3 (five-year deal per FOX Sports).",
+  "sources": [
+    {
+      "name": "ESPN coaching carousel tracker, updated Dec 3, 2026",
+      "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings"
+    },
+    {
+      "name": "FOX Sports coaching carousel tracker, Dec 3, 2026",
+      "url": "https://www.foxsports.com/stories/college-football/coaching-carousel-tracker-fired-list"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30463537",
+      "credit": "Junfu Han-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904256/preview/30463537"
+    }
+  },
+  "caption": "Cincinnati is going with a defensive mind.\n\nThe Bearcats hired Michigan defensive coordinator Jay Hill on Thursday on a five-year deal, according to FOX Sports. He replaces Scott Satterfield, who went 21-28 in four seasons.\n\nHill went 68-39 as Weber State's head coach with six FCS playoff appearances, per ESPN, and has also coached at BYU and Utah.\n\nCan Hill turn Cincinnati into a Big 12 contender?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "Cincinnati hires Michigan DC Jay Hill as its new head coach.\n\nHill went 68-39 at Weber State with six FCS playoff trips before one season running the Michigan defense.",
+        "photo": "a"
+      }
+    ]
+  }
+}
