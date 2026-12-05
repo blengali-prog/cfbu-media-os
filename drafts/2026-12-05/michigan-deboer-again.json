@@ -1,0 +1,105 @@
+{
+  "id": "michigan-deboer-again",
+  "story": "ESPN's Pete Thamel says Michigan is widely expected to fire Kyle Whittingham in the coming days and target Alabama's Kalen DeBoer again (reported, nothing official).",
+  "sources": [
+    {
+      "name": "SB Nation / Maize n Brew (Nick Durand) via Yahoo Sports, Dec 5, 2026 (Thamel on College GameDay, transcribed quotes)",
+      "url": "https://sports.yahoo.com/college-football/articles/report-michigan-expected-fire-kyle-151518744.html"
+    },
+    {
+      "name": "Sports Illustrated CFB-HQ (Stacey Blackwood), Dec 5, 2026 (6-6, 45-0 vs Ohio State, Kerr interim AD, 30-23 Iron Bowl)",
+      "url": "https://www.si.com/fannation/college/cfb-hq/news/pete-thamel-michigan-coaching-update-kalen-deboer-kyle-whittingham"
+    },
+    {
+      "name": "The Comeback (Kevin Harrish) via Yahoo Sports, Dec 5, 2026",
+      "url": "https://sports.yahoo.com/college-football/articles/michigan-reportedly-targeting-alabama-kalen-211046982.html"
+    },
+    {
+      "name": "ESPN (Alex Scarborough), Dec 3, 2026: Byrne on 95.3 The Bear, 'Of course he is', 9-3",
+      "url": "https://www.espn.com/college-football/story/_/id/50675385/alabama-ad-course-deboer-return-coach-27"
+    },
+    {
+      "name": "Yahoo Sports (Nick Bromberg), Dec 3, 2026",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/alabama-ad-says-of-course-kalen-deboer-will-be-back-in-2027-143746453.html"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30470420",
+      "credit": "Junfu Han-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904256/preview/30470420"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "30465913",
+      "credit": "Junfu Han-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904256/preview/30465913"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30502978",
+      "credit": "Eric Seals-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/905080/preview/30502978"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30472615",
+      "credit": "Gary Cosby Jr.-Tuscaloosa News-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904415/preview/30472615"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "30511440",
+      "credit": "Jake Crandall/ Advertiser-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/905254/preview/30511440"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30467881",
+      "credit": "David Leong-Imagn Images",
+      "link": "https://imagn.com/setImages/904364/preview/30467881"
+    }
+  },
+  "caption": "Michigan might be chasing Kalen DeBoer AGAIN. 👀\n\nESPN's Pete Thamel said on College GameDay that it's the \"widespread expectation\" Michigan fires Kyle Whittingham in the upcoming days, after a 6-6 first season that ended 45-0 at Ohio State. Nothing is official.\n\nThamel said Michigan is expected to \"do exactly what it did last year\" and target DeBoer, and that sources in Alabama's building call it \"an elephant in the room.\" He also named Jake Dickert, Will Stein, Bob Chesney and Eli Drinkwitz.\n\nAlabama AD Greg Byrne said Thursday DeBoer will be back in 2027: \"Of course he is,\" per ESPN. The Tide went 9-3 after a 30-23 Iron Bowl loss.\n\nWould DeBoer really leave Tuscaloosa for Ann Arbor?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "MICHIGAN EYES DEBOER AGAIN",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "6-6 IN YEAR ONE",
+        "detail": "KYLE WHITTINGHAM'S FIRST MICHIGAN TEAM WENT 6-6 AND CLOSED THE REGULAR SEASON WITH [[A 45-0 LOSS AT OHIO STATE]].",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "A SWIFT EVALUATION",
+        "detail": "MICHIGAN BROUGHT IN INTERIM AD DEREK KERR THIS WEEK. ACCORDING TO ESPN'S PETE THAMEL, IT'S THE [[WIDESPREAD EXPECTATION]] WHITTINGHAM IS OUT IN THE UPCOMING DAYS.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "TARGET: KALEN DEBOER",
+        "detail": "THAMEL SAYS MICHIGAN IS EXPECTED TO DO WHAT IT DID LAST YEAR AND [[TARGET ALABAMA'S KALEN DEBOER]]. DEBOER PUBLICLY SHUT THAT DOWN LAST DECEMBER.",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "BAMA SAYS HE'S STAYING",
+        "detail": "ALABAMA AD GREG BYRNE SAID THURSDAY DEBOER WILL BE BACK IN 2027: [[\"OF COURSE HE IS.\"]] THE TIDE WENT 9-3 AFTER A 30-23 IRON BOWL LOSS.",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "WOULD DEBOER REALLY LEAVE ALABAMA FOR MICHIGAN?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

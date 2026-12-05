@@ -1,0 +1,19 @@
+{
+  "id": "toledo-mac-champs",
+  "story": "Toledo beats Buffalo 17-16 at Ford Field for its 13th MAC title, on Connor Walendzak's 1-yard TD run with 2:51 left.",
+  "sources": [
+    { "name": "AP via ABC News, Dec 5, 2026", "url": "https://abcnews.com/Sports/wireStory/connor-walendzaks-late-td-run-helps-toledo-beat-138694397" },
+    { "name": "WTVG 13abc, Dec 5, 2026 (17-16, Ford Field)", "url": "https://www.13abc.com/2026/12/05/toledo-defeats-buffalo-win-mac-championship/" },
+    { "name": "Last Word on Sports (Drew Crabtree) via Yahoo Sports, Dec 5, 2026 (Jacobs replaced Candle; Walendzak 18-74)", "url": "https://sports.yahoo.com/college-football/articles/toledo-rockets-past-buffalo-win-213833816.html" }
+  ],
+  "photos": {
+    "a": { "provider": "imagn", "imageId": "29740816", "credit": "Dale Young-Imagn Images", "link": "https://imagn.com/setImages/886916/preview/29740816" }
+  },
+  "caption": "The Rockets are MAC champions again. 🚀\n\nToledo beat Buffalo 17-16 at Ford Field on Saturday. Connor Walendzak's 1-yard touchdown run with 2:51 left capped a 15-play drive, the Rockets' longest of the season, according to the AP.\n\nIt's Toledo's 13th conference title and first since 2022, in Mike Jacobs' first season as head coach. Buffalo had beaten the Rockets 23-8 in the regular season.\n\nWhat bowl should Toledo get?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      { "text": "Toledo is your MAC champion.\n\nConnor Walendzak's 1-yard TD run with 2:51 left beat Buffalo 17-16, giving the Rockets their 13th title in Mike Jacobs' first season.", "photo": "a" }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "new-mexico-mountain-west-title",
+  "story": "New Mexico beats North Dakota State 30-27 for its first conference title since 1964, days after coach Jason Eck was announced at TCU.",
+  "sources": [
+    { "name": "Albuquerque Journal (Sean Reider), Dec 4, 2026", "url": "https://www.abqjournal.com/sports/lobos-claim-first-conference-title-since-1964/3174915" },
+    { "name": "NDSU Athletics recap and box score, Dec 4, 2026", "url": "https://gobison.com/news/2026/12/5/football-new-mexico-beats-north-dakota-state-for-mountain-west-championship-30-27" },
+    { "name": "FOX Sports coaching carousel tracker (Eck to TCU announced Dec. 1)", "url": "https://www.foxsports.com/stories/college-football/coaching-carousel-tracker-fired-list" },
+    { "name": "NBC Sports / AP: NDSU, winner of 10 FCS titles, joins Mountain West in 2026", "url": "https://www.nbcsports.com/college-football/news/north-dakota-state-winner-of-10-fcs-titles-jumps-to-fbs-to-join-mountain-west-in-football" }
+  ],
+  "photos": {
+    "cover": { "provider": "imagn", "imageId": "30121417", "credit": "Marco Garcia-Imagn Images", "link": "https://imagn.com/setImages/896388/preview/30121417" },
+    "s1": { "provider": "imagn", "imageId": "30121422", "credit": "Marco Garcia-Imagn Images", "link": "https://imagn.com/setImages/896388/preview/30121422" },
+    "s2": { "provider": "imagn", "imageId": "30121419", "credit": "Marco Garcia-Imagn Images", "link": "https://imagn.com/setImages/896388/preview/30121419" },
+    "s3": { "provider": "imagn", "imageId": "30119216", "credit": "Marco Garcia-Imagn Images", "link": "https://imagn.com/setImages/896388/preview/30119216" },
+    "s4": { "provider": "imagn", "imageId": "30357465", "credit": "Marco Garcia-Imagn Images", "link": "https://imagn.com/setImages/902025/preview/30357465" },
+    "closer": { "provider": "imagn", "imageId": "30119221", "credit": "Marco Garcia-Imagn Images", "link": "https://imagn.com/setImages/896388/preview/30119221" }
+  },
+  "caption": "62 years. That's how long New Mexico waited. 🐺\n\nThe Lobos beat North Dakota State 30-27 Friday night in Albuquerque for their first conference title since 1964 and their first ever in the Mountain West, according to the Albuquerque Journal.\n\nNicholas Romero's 34-yard field goal with 2:55 left put UNM ahead, and NDSU's 48-yard try to tie it with 26 seconds left sailed wide left.\n\nJason Eck, announced as TCU's head coach on Tuesday, still coached the Lobos to a program-record 11th win. NDSU, the 10-time FCS champ, is 10-3 in its first Mountain West season.\n\nCan New Mexico keep it rolling without Eck?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      { "role": "cover", "hook": "LOBOS END A 62-YEAR WAIT", "photo": "cover" },
+      { "role": "story", "headline": "30-27 OVER NDSU", "detail": "NEW MEXICO BEAT NORTH DAKOTA STATE FRIDAY IN ALBUQUERQUE FOR ITS [[FIRST CONFERENCE TITLE SINCE 1964]] AND FIRST EVER IN THE MOUNTAIN WEST.", "photo": "s1" },
+      { "role": "story", "headline": "DECIDED BY THE KICKERS", "detail": "NICHOLAS ROMERO HIT A 34-YARD FIELD GOAL WITH 2:55 LEFT. NDSU'S 48-YARD TRY TO TIE IT WITH 26 SECONDS LEFT [[SAILED WIDE LEFT]].", "photo": "s2" },
+      { "role": "story", "headline": "THEIR COACH IS LEAVING", "detail": "JASON ECK WAS ANNOUNCED AS TCU'S HEAD COACH ON TUESDAY. HE STILL LED THE LOBOS TO [[A PROGRAM-RECORD 11TH WIN]].", "photo": "s3" },
+      { "role": "story", "headline": "NDSU'S FIRST FBS RUN", "detail": "THE 10-TIME FCS CHAMPION BISON REACHED THE TITLE GAME IN [[THEIR FIRST MOUNTAIN WEST SEASON]] AND ARE NOW 10-3.", "photo": "s4" },
+      { "role": "closer", "form": "headline", "headline": "CAN NEW MEXICO KEEP WINNING WITHOUT ECK?", "photo": "closer" }
+    ]
+  }
+}

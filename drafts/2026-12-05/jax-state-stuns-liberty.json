@@ -1,0 +1,18 @@
+{
+  "id": "jax-state-stuns-liberty",
+  "story": "Jacksonville State rallies from 17-3 down to beat No. 22 Liberty 20-17 for the Conference USA title, ending Liberty's CFP hopes.",
+  "sources": [
+    { "name": "AP (Bryson Gordon) via ABC News, Dec 4, 2026", "url": "https://abcnews.com/Sports/wireStory/jacksonville-state-rallies-beat-22-liberty-20-17-138683287" },
+    { "name": "Conference USA recap headline: Rippa's winner lifts Gamecocks over No. 22 Liberty (page not readable from here)", "url": "https://conferenceusa.com/news/2026/12/5/football-fb-rippas-winner-lifts-gamecocks-over-no-22-liberty-in-cusa-title-game.aspx" }
+  ],
+  "photos": {
+    "a": { "provider": "imagn", "imageId": "30472023", "credit": "William Bretzger/Delaware News Journal-USA TODAY NETWORK via Imagn Images", "link": "https://imagn.com/setImages/904403/preview/30472023" }
+  },
+  "caption": "Liberty's playoff dream is OVER.\n\nJacksonville State trailed No. 22 Liberty 17-3 early in the third quarter, then scored the final 17 points to win the Conference USA title 20-17 on Garrison Rippa's 37-yard field goal, according to the AP.\n\nCaden Creel threw for 192 yards and ran in the tying touchdown. The loss ends Liberty's chance at its first College Football Playoff berth.\n\nBiggest upset of championship weekend?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      { "text": "Jacksonville State just knocked No. 22 Liberty out of the playoff race.\n\nThe Gamecocks erased a 17-3 deficit and won the CUSA title 20-17 on a Garrison Rippa field goal.", "photo": "a" }
+    ]
+  }
+}

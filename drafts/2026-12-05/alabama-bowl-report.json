@@ -1,0 +1,19 @@
+{
+  "id": "alabama-bowl-report",
+  "story": "On3's Brett McMurphy reports Alabama wants to skip the SEC's top bowls for the Gasparilla Bowl; AD Greg Byrne calls opt-out threat reports '100% inaccurate.'",
+  "sources": [
+    { "name": "Saturday Down South (Cory Nightingale), Dec 4, 2026, relaying On3's Brett McMurphy", "url": "https://www.saturdaydownsouth.com/news/college-football/alabama-wants-to-skip-secs-top-bowl-games-could-opt-out-of-bowl-if-its-denied-per-report/" },
+    { "name": "Athlon Sports (Antonio G Losada) via Yahoo Sports, Dec 5, 2026, quoting Byrne to AL.com's Nick Kelly", "url": "https://sports.yahoo.com/college-football/articles/alabama-responds-controversial-bowl-game-153500713.html" },
+    { "name": "AL.com (Nick Kelly), Byrne quote (not readable from here; verify)", "url": "https://www.al.com/alabamafootball/2026/12/alabama-ad-greg-byrne-says-reports-of-threatening-bowl-opt-out-100-inaccurate.html" }
+  ],
+  "photos": {
+    "a": { "provider": "imagn", "imageId": "27539463", "credit": "David Leong-Imagn Images", "link": "https://imagn.com/setImages/776820/preview/27539463" }
+  },
+  "caption": "Does Alabama want its season OVER?\n\nOn3's Brett McMurphy reported Friday that Alabama would rather play in the Gasparilla Bowl on Dec. 18 than the Citrus Bowl on Jan. 2, and could opt out of a bowl if the SEC doesn't allow it. Per Saturday Down South, the Citrus pays $8.5 million per team and the Gasparilla $1.1 million.\n\nAD Greg Byrne pushed back to AL.com: \"the reports that we threatened to opt out are 100% inaccurate.\" Bowl matchups come out Sunday.\n\nShould Bama play whatever bowl it gets?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      { "text": "Alabama AD Greg Byrne says reports the Tide threatened to opt out of its bowl are \"100% inaccurate.\"\n\nOn3's Brett McMurphy reported Bama would rather play in the Gasparilla Bowl than the Citrus Bowl.", "photo": "a" }
+    ]
+  }
+}
