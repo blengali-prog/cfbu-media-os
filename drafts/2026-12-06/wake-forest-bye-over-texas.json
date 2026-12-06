@@ -1,0 +1,97 @@
+{
+  "id": "wake-forest-bye-over-texas",
+  "story": "The CFP committee jumps 12-1 ACC champ Wake Forest past Texas for the No. 4 seed and a first-round bye in its first CFP appearance.",
+  "sources": [
+    {
+      "name": "ESPN (Mark Schlabach), Dec 6, 2026: CFP rewards Wake Forest with No. 4 seed; Yurachek quotes; Cignetti post",
+      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
+    },
+    {
+      "name": "AP via ESPN, Dec 6, 2026: final AP Top 25 before bracket (Wake top 5 for first time; Boise State won Pac-12 28-17)",
+      "url": "https://www.espn.com/college-football/story/_/id/50702840/wake-forest-rises-no-4-ahead-texas-ap-top-25-poll"
+    },
+    {
+      "name": "ESPN, Dec 6, 2026: CFP final ranking and bracket",
+      "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30521979",
+      "credit": "Bob Donnan-Imagn Images",
+      "link": "https://imagn.com/setImages/905458/preview/30521979"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "30521984",
+      "credit": "Jim Dedmon-Imagn Images",
+      "link": "https://imagn.com/setImages/905458/preview/30521984"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30521996",
+      "credit": "Jim Dedmon-Imagn Images",
+      "link": "https://imagn.com/setImages/905458/preview/30521996"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30521974",
+      "credit": "Bob Donnan-Imagn Images",
+      "link": "https://imagn.com/setImages/905458/preview/30521974"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "30521429",
+      "credit": "Dale Zanine-Imagn Images",
+      "link": "https://imagn.com/setImages/905489/preview/30521429"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30521260",
+      "credit": "Jim Dedmon-Imagn Images",
+      "link": "https://imagn.com/setImages/905458/preview/30521260"
+    }
+  },
+  "caption": "Wake Forest has a FIRST-ROUND BYE. 😳\n\nPicked 13th in the ACC preseason media poll, the Demon Deacons beat Miami 34-31 for their first ACC title in 20 years and won 12 games for the first time in school history under first-year coach Jake Dickert.\n\nThe committee moved Wake up three spots to No. 4, ahead of 10-3 Texas. Chair Hunter Yurachek: \"We really did not take into account that they were a conference champion.\" He pointed to the neutral-site win over a near full-strength Miami.\n\nTexas ranked first in strength of schedule per ESPN Analytics; Wake ranked 49th, but third in strength of record to Texas' fourth.\n\nDid Wake Forest deserve the bye over Texas?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "WAKE FOREST GETS THE BYE",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "PICKED 13TH IN THE ACC",
+        "detail": "WAKE FOREST WAS PICKED 13TH IN THE ACC PRESEASON MEDIA POLL. NOW IT'S [[12-1 AND ACC CHAMPION]] IN JAKE DICKERT'S FIRST SEASON.",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "JUMPED TEXAS FOR NO. 4",
+        "detail": "A 34-31 WIN OVER MIAMI MOVED WAKE UP THREE SPOTS AND PAST 10-3 TEXAS FOR [[A FIRST-ROUND BYE]] IN ITS FIRST CFP APPEARANCE.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "THE CHAIR EXPLAINS",
+        "detail": "HUNTER YURACHEK: [[\"WE REALLY DID NOT TAKE INTO ACCOUNT THAT THEY WERE A CONFERENCE CHAMPION.\"]] HE POINTED TO THE NEUTRAL-SITE WIN OVER MIAMI.",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "TEXAS HAD THE NO. 1 SOS",
+        "detail": "PER ESPN ANALYTICS, TEXAS RANKED FIRST IN STRENGTH OF SCHEDULE. WAKE RANKED 49TH, BUT [[THIRD IN STRENGTH OF RECORD]], ONE SPOT AHEAD OF TEXAS.",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "DID WAKE DESERVE THE BYE OVER TEXAS?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

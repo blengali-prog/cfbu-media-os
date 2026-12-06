@@ -1,0 +1,97 @@
+{
+  "id": "no-bama-no-ohio-state",
+  "story": "For the first time in CFP history, neither Alabama (No. 13) nor Ohio State (No. 20) is in the playoff field.",
+  "sources": [
+    {
+      "name": "ESPN on X (@espn), Dec 6, 2026 12:42 PM, as embedded by Heavy: 'Alabama and Ohio State are both on the outside looking in for the first time in CFP history'",
+      "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-ohio-state-make-unprecedented-cfp-history/"
+    },
+    {
+      "name": "Heavy (Billy Heyen), Dec 6, 2026: first time neither in the field, four-team or 12-team era; Alabama 'second team out', Iron Bowl loss",
+      "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-ohio-state-make-unprecedented-cfp-history/"
+    },
+    {
+      "name": "NCAA.com, Dec 6, 2026: final CFP top 25 with records",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds"
+    },
+    {
+      "name": "ESPN, Dec 6, 2026: CFP final ranking and bracket",
+      "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket"
+    },
+    {
+      "name": "Sports Illustrated CFB-HQ (Stacey Blackwood), Dec 5, 2026: Michigan 6-6, 45-0 loss at Ohio State",
+      "url": "https://www.si.com/fannation/college/cfb-hq/news/pete-thamel-michigan-coaching-update-kalen-deboer-kyle-whittingham"
+    },
+    {
+      "name": "AP via ESPN, Dec 6, 2026: final AP Top 25 before bracket (Wake top 5 for first time; Boise State won Pac-12 28-17)",
+      "url": "https://www.espn.com/college-football/story/_/id/50702840/wake-forest-rises-no-4-ahead-texas-ap-top-25-poll"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30468814",
+      "credit": "David Leong-Imagn Images",
+      "link": "https://imagn.com/setImages/904364/preview/30468814"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "30471334",
+      "credit": "Gary Cosby Jr.-Tuscaloosa News-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904335/preview/30471334"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30466028",
+      "credit": "Junfu Han-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904256/preview/30466028"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30117160",
+      "credit": "Rob Gray-Imagn Images",
+      "link": "https://imagn.com/setImages/896298/preview/30117160"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30471193",
+      "credit": "Jake Crandall/ Advertiser-USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/904303/preview/30471193"
+    }
+  },
+  "caption": "NO ALABAMA. NO OHIO STATE.\n\nFor the first time in College Football Playoff history, four-team era or 12-team era, neither the Crimson Tide nor the Buckeyes made the field.\n\nAlabama (9-3) lost the Iron Bowl to Auburn and finished No. 13, the second team out behind USC. Ohio State beat Michigan 45-0 but finished 8-4 and No. 20 in the committee's final rankings.\n\nNext season the playoff expands to 24 teams.\n\nIs this the end of the Bama-Ohio State era?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "NO BAMA. NO OSU.",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "ALABAMA FINISHED 13TH",
+        "detail": "AFTER LOSING THE IRON BOWL TO AUBURN, 9-3 ALABAMA LANDED AT NO. 13 IN THE FINAL RANKINGS, [[THE SECOND TEAM OUT]] BEHIND USC.",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "OHIO STATE FINISHED 20TH",
+        "detail": "OHIO STATE BEAT MICHIGAN 45-0 TO CLOSE THE REGULAR SEASON, BUT [[FOUR LOSSES]] LEFT THE BUCKEYES 8-4 AND 20TH IN THE COMMITTEE'S FINAL RANKINGS.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "A CFP FIRST",
+        "detail": "IT'S THE FIRST PLAYOFF FIELD, FOUR-TEAM OR 12-TEAM, WITHOUT ALABAMA OR OHIO STATE. NEXT SEASON, [[THE BRACKET GROWS TO 24 TEAMS]].",
+        "photo": "s3"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "IS THIS THE END OF AN ERA?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

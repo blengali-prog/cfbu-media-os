@@ -1,0 +1,53 @@
+{
+  "id": "cfp-final-top-25",
+  "story": "The CFP committee's final top 25 of the 2026 season, released on Selection Sunday.",
+  "sources": [
+    {
+      "name": "NCAA.com, Dec 6, 2026: final CFP top 25 with records",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds"
+    },
+    {
+      "name": "ESPN, Dec 6, 2026: CFP final ranking and bracket",
+      "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket"
+    },
+    {
+      "name": "ESPN (Mark Schlabach), Dec 6, 2026: CFP rewards Wake Forest with No. 4 seed; Yurachek quotes; Cignetti post",
+      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
+    }
+  ],
+  "photos": {},
+  "caption": "The committee's FINAL top 25 is here.\n\nGeorgia (12-1), Utah (13-0), Notre Dame (11-1) and Wake Forest (12-1) hold the top four spots and the first-round byes.\n\nUSC is No. 12 but the first team out, with Alabama right behind at No. 13. Ohio State landed at No. 20.\n\nWhich team is ranked too high? 👇",
+  "post": {
+    "format": "rankings-top25",
+    "teams": [
+      "georgia",
+      "utah",
+      "notre-dame",
+      "wake-forest",
+      "texas",
+      "tennessee",
+      "miami",
+      "byu",
+      "indiana",
+      "texas-tech",
+      "iowa",
+      "usc",
+      "alabama",
+      "oklahoma",
+      "ucla",
+      "arizona",
+      "oregon",
+      "houston",
+      "florida",
+      "ohio-state",
+      "ole-miss",
+      "washington",
+      "auburn",
+      "kentucky",
+      "wisconsin"
+    ],
+    "kicker": "COLLEGE FOOTBALL PLAYOFF",
+    "title": "FINAL TOP 25",
+    "label": "SELECTION SUNDAY 2026"
+  }
+}

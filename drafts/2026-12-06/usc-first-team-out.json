@@ -1,0 +1,40 @@
+{
+  "id": "usc-first-team-out",
+  "story": "USC finishes No. 12 in the final CFP rankings but misses the field because unranked Boise State takes the Group of 6 auto bid.",
+  "sources": [
+    {
+      "name": "ESPN (Mark Schlabach), Dec 6, 2026: CFP rewards Wake Forest with No. 4 seed; Yurachek quotes; Cignetti post",
+      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
+    },
+    {
+      "name": "NCAA.com, Dec 6, 2026: final CFP top 25 with records",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds"
+    },
+    {
+      "name": "ESPN, Dec 6, 2026: CFP final ranking and bracket",
+      "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket"
+    },
+    {
+      "name": "AP via ESPN, Dec 6, 2026: final AP Top 25 before bracket (Wake top 5 for first time; Boise State won Pac-12 28-17)",
+      "url": "https://www.espn.com/college-football/story/_/id/50702840/wake-forest-rises-no-4-ahead-texas-ap-top-25-poll"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30467477",
+      "credit": "Kirby Lee-Imagn Images",
+      "link": "https://imagn.com/setImages/904297/preview/30467477"
+    }
+  },
+  "caption": "Is the Group of 6 auto bid FAIR?\n\nUSC (9-3) finished No. 12 in the committee's final rankings and is the first team out. The last spot went to Boise State as the highest-ranked Group of 6 champion, per ESPN.\n\nThe Broncos (11-2) won the Pac-12 title 28-17 over San Diego State but weren't in the committee's top 25 (the AP had them No. 21). They'll play at No. 5 Texas in the first round.\n\nNext year the field grows to 24 teams. Did USC get robbed?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "USC finished No. 12 in the final CFP rankings and still missed the playoff.\n\nBoise State, which wasn't in the committee's top 25, got the last spot as the top Group of 6 champion.",
+        "photo": "a"
+      }
+    ]
+  }
+}

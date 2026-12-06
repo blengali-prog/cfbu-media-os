@@ -1,0 +1,36 @@
+{
+  "id": "cignetti-corrupted-and-rigged",
+  "story": "Indiana's Curt Cignetti posts 'Corrupted and rigged......google it!' on X after Big Ten champ Indiana is seeded No. 9 and sent to No. 8 BYU.",
+  "sources": [
+    {
+      "name": "ESPN (Mark Schlabach), Dec 6, 2026: CFP rewards Wake Forest with No. 4 seed; Yurachek quotes; Cignetti post",
+      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
+    },
+    {
+      "name": "Athlon Sports (Antonio G Losada), Dec 6, 2026: quotes and embeds the post from @CCignettiIU",
+      "url": "https://athlonsports.com/college-football/indiana-curt-cignetti-cfp-rankings-corrupted-rigged-byu-playoff"
+    },
+    {
+      "name": "Bleacher Report (Kinnu Singh), Dec 6, 2026 headline",
+      "url": "https://bleacherreport.com/articles/25542033-curt-cignetti-posts-corrupted-and-rigged-shocking-reaction-indianas-final-cfp-ranking"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30524961",
+      "credit": "Robert Goddin-Imagn Images",
+      "link": "https://imagn.com/setImages/905519/preview/30524961"
+    }
+  },
+  "caption": "Curt Cignetti is NOT happy with the committee. 👀\n\nIndiana beat UCLA 31-21 for its second straight Big Ten title, then got the No. 9 seed and a first-round trip to No. 8 BYU. Cignetti's response on X: \"Corrupted and rigged......google it!\"\n\nCFP chair Hunter Yurachek said the committee moved Indiana up from 11 to 9 after the UCLA win, but BYU's October win over Notre Dame \"held BYU's spot at eight,\" per ESPN.\n\nDid the defending champs deserve a home playoff game?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "Indiana won the Big Ten and still got sent on the road to BYU as the ninth seed.\n\nCurt Cignetti's reaction: \"Corrupted and rigged......google it!\"",
+        "photo": "a"
+      }
+    ]
+  }
+}
