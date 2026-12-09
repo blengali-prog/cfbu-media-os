@@ -1,0 +1,36 @@
+{
+  "id": "arch-manning-sling",
+  "story": "A photo of Arch Manning in a sling spread before Texas' CFP first-round game vs. Boise State; Orangebloods reports a very minor clavicle issue and 247Sports reports the sling was precautionary.",
+  "sources": [
+    {
+      "name": "Bleacher Report (Scott Polacek), Dec 8, 2026: Orangebloods' Anwar Richardson reported 'no reason for alarm', 'a very minor clavicle issue'; 247Sports' Chip Brown reported the sling was 'precautionary' and Manning 'is fine'; per CBS's Brad Crawford, Manning was bandaged at his postgame presser after diving near the goal line in the SEC title loss to Georgia",
+      "url": "https://bleacherreport.com/articles/25543189-arch-manning-injury-update-after-texas-qb-uses-sling-photo-ahead-cfp-game-vs-boise-state"
+    },
+    {
+      "name": "CBS Sports (Brad Crawford), Dec 8, 2026: photo of Manning in a sling 'making the rounds on social media'; No. 5 Texas vs. No. 12 Boise State Dec. 19",
+      "url": "https://www.cbssports.com/college-football/news/arch-manning-sling-texas-concerned-college-football-playoff/"
+    },
+    {
+      "name": "Longview News-Journal (Jack Stallard), Dec 9, 2026: CFP first round Dec. 19, (12) Boise State at (5) Texas, 2:30 p.m.",
+      "url": "https://news-journal.com/2026/12/09/college-football-65/"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30521949",
+      "credit": "Brett Davis-Imagn Images",
+      "link": "https://imagn.com/setImages/905489/preview/30521949"
+    }
+  },
+  "caption": "Should Texas fans be worried about Arch Manning? 😬\n\nA photo of Manning in a sling made the rounds this week. He was bandaged at his postgame press conference after diving near the goal line in the SEC Championship loss to Georgia, per CBS Sports.\n\nOrangebloods' Anwar Richardson reported it's \"a very minor clavicle issue\" and there's \"no reason for alarm.\" 247Sports' Chip Brown reported the sling was precautionary, per Bleacher Report.\n\nNo. 5 Texas hosts No. 12 Boise State in the College Football Playoff first round on Dec. 19.\n\nDoes this change your pick for Texas-Boise State?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "Arch Manning was spotted in a sling ahead of Texas' playoff game against Boise State.\n\nOrangebloods reports it's a very minor clavicle issue and there's no reason for alarm.",
+        "photo": "a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tv-viewership-drop",
+  "story": "College football's average TV viewership fell 9.5% in the 2026 regular season per SBJ data; ABC still led, CBS and NBC grew, and Ohio State-Texas was the most-watched game.",
+  "sources": [
+    {
+      "name": "Awful Announcing (Drew Lerner), Dec 9, 2026, citing Sports Business Journal: average viewership down 9.5%; ABC 6.2M over 44 games, down 10% from 6.9M; Fox 3.1M, down 8%; ESPN 1.7M, down 8%; CBS 4.1M, up 35%; NBC 3.7M, up 14%; 13 weeks vs 14",
+      "url": "https://awfulannouncing.com/espn/viewership-slips-2026-season.html"
+    },
+    {
+      "name": "The Big Lead (Hunter Hodies), Dec 9, 2026, citing SBJ: down 9.5%; ABC 44 games, 6.2M, down 10% from 6.9M; Fox 3.136M, down 8%; ESPN down 8%; CBS up 35%; NBC up 14%",
+      "url": "https://www.thebiglead.com/2026-college-football-average-viewership-down-9-5-from-2025/"
+    },
+    {
+      "name": "Front Office Sports (David Rumsey), Dec 4, 2026: Ohio State-Texas 14M on ABC, most-watched regular-season game; FBS average down 10%",
+      "url": "https://frontofficesports.com/article/college-football-viewership-down-10-in-2026-regular-season/"
+    },
+    {
+      "name": "Sports Media Watch (Jon Lewis), Dec 6, 2026: ABC 6.2M, down 10% from 6.9M; Ohio State-Texas 13.99M",
+      "url": "https://www.sportsmediawatch.com/2026/12/abc-most-watched-college-football-broadcaster-cbs-tops-big-ten/"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "29843857",
+      "credit": "Adam Cairns/Columbus Dispatch / USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/889406/preview/29843857"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "29843867",
+      "credit": "Adam Cairns/Columbus Dispatch / USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/889406/preview/29843867"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30054899",
+      "credit": "David Leong-Imagn Images",
+      "link": "https://imagn.com/setImages/894767/preview/30054899"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30309566",
+      "credit": "Michael Caterina-Imagn Images",
+      "link": "https://imagn.com/setImages/900925/preview/30309566"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "29843863",
+      "credit": "Adam Cairns/Columbus Dispatch / USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/889406/preview/29843863"
+    }
+  },
+  "caption": "College football's TV numbers DROPPED this year. 📉\n\nAverage viewership fell 9.5% in the 2026 regular season, per Sports Business Journal data reported by Awful Announcing and The Big Lead. This season also had one fewer week than 2025.\n\nABC still led every network at 6.2 million viewers per game across 44 games, down from 6.9 million. Fox and ESPN each dropped 8%, while CBS jumped 35% and NBC rose 14%.\n\nOhio State-Texas was the most-watched regular-season game at about 14 million viewers, per Front Office Sports.\n\nWhy do you think fewer fans are tuning in?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "FEWER FANS ARE WATCHING",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "VIEWERSHIP DOWN 9.5%",
+        "detail": "AVERAGE COLLEGE FOOTBALL VIEWERSHIP FELL [[9.5% FROM 2025]] IN THE 2026 REGULAR SEASON, PER SPORTS BUSINESS JOURNAL DATA. THIS SEASON ALSO HAD ONE FEWER WEEK.",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "ABC STILL LED THE WAY",
+        "detail": "ABC AVERAGED 6.2 MILLION VIEWERS ACROSS 44 GAMES, TOPS AMONG ALL NETWORKS, BUT THAT WAS [[DOWN 10% FROM 6.9 MILLION]] IN 2025.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "CBS AND NBC WENT UP",
+        "detail": "CBS SAW THE BIGGEST JUMP, [[UP 35% TO 4.1 MILLION]] PER GAME. NBC ROSE 14% TO 3.7 MILLION, WHILE FOX AND ESPN EACH FELL 8%.",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "OHIO STATE-TEXAS RULED",
+        "detail": "OHIO STATE AT TEXAS ON ABC WAS THE MOST-WATCHED GAME OF THE REGULAR SEASON, DRAWING [[ABOUT 14 MILLION VIEWERS]].",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "WHY ARE FANS TUNING OUT?",
+        "photo": "cover"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "year-of-the-upset",
+  "story": "USA TODAY Sports ranks the 10 upsets that defined the wild 2026 regular season, from UMass over Rutgers as a 29.5-point underdog to Auburn beating No. 1 Georgia and No. 5 Alabama.",
+  "sources": [
+    {
+      "name": "USA TODAY Sports (Paul Myerberg) via Yahoo, Dec 9, 2026: UMass 37, Rutgers 21 (Sept. 3, 29.5-pt underdog); Auburn 27, No. 1 Georgia 24 (Oct. 17); Rutgers 25, Penn State 24 (Nov. 21, 25.5-pt underdog; trailed 24-17, go-ahead TD then two-point pass); Auburn 30, No. 5 Alabama 23 (Nov. 28; ended Alabama's 91-game home win streak vs. unranked teams; Alabama eliminated from playoff)",
+      "url": "https://sports.yahoo.com/college-football/articles/crazy-college-footballs-2026-regular-101149879.html"
+    },
+    {
+      "name": "ESPN, Sept 4, 2026: UMass 37-21 at Rutgers, ended 16-game losing streak; Rutgers 29.5-point favorite (DraftKings)",
+      "url": "https://africa.espn.com/college-football/story/_/id/49819908/umass-rutgers-college-football-2026-week-1-upset-numbers"
+    },
+    {
+      "name": "theScore (Dane Belbeck): UMass 29.5-point underdog, 16-game losing streak",
+      "url": "https://www.thescore.com/news/3592073"
+    },
+    {
+      "name": "Longview News-Journal, Dec 9, 2026: Georgia is the CFP's No. 1 seed",
+      "url": "https://news-journal.com/2026/12/09/college-football-65/"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30471039",
+      "credit": "David Leong-Imagn Images",
+      "link": "https://imagn.com/setImages/904364/preview/30471039"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "29729829",
+      "credit": "Vincent Carchietta-Imagn Images",
+      "link": "https://imagn.com/setImages/886674/preview/29729829"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30116289",
+      "credit": "Dale Zanine-Imagn Images",
+      "link": "https://imagn.com/setImages/896265/preview/30116289"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30419016",
+      "credit": "Matthew O'Haren-Imagn Images",
+      "link": "https://imagn.com/setImages/903259/preview/30419016"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "30470943",
+      "credit": "David Leong-Imagn Images",
+      "link": "https://imagn.com/setImages/904364/preview/30470943"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30471044",
+      "credit": "David Leong-Imagn Images",
+      "link": "https://imagn.com/setImages/904364/preview/30471044"
+    }
+  },
+  "caption": "2026 was the YEAR OF THE UPSET. 🤯\n\nUSA TODAY Sports ranked the 10 upsets that defined the regular season. UMass snapped a 16-game losing streak by beating Rutgers 37-21 as a 29.5-point underdog in Week 1.\n\nAuburn beat No. 1 Georgia 27-24 in October, then knocked No. 5 Alabama out of the playoff picture with a 30-23 win in the Iron Bowl. Rutgers also beat Penn State 25-24 as a 25.5-point underdog.\n\nWhich upset shocked you the most?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "THE YEAR OF THE UPSET",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "UMASS STUNNED RUTGERS",
+        "detail": "UMASS ENTERED ON A 16-GAME LOSING STREAK, THEN WON 37-21 AT RUTGERS IN WEEK 1 [[AS A 29.5-POINT UNDERDOG]].",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "AUBURN TOPPLED NO. 1 GEORGIA",
+        "detail": "AUBURN KNOCKED OFF NO. 1 GEORGIA 27-24 ON OCT. 17. THE BULLDOGS RECOVERED TO EARN [[THE PLAYOFF'S NO. 1 SEED]].",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "RUTGERS SHOCKED PENN STATE",
+        "detail": "RUTGERS BEAT PENN STATE 25-24 ON NOV. 21 AS A [[25.5-POINT UNDERDOG]], WINNING IT WITH A LATE TOUCHDOWN AND A TWO-POINT CONVERSION.",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "AUBURN WON THE IRON BOWL",
+        "detail": "AUBURN BEAT NO. 5 ALABAMA 30-23, ENDING BAMA'S [[91-GAME HOME WIN STREAK]] AGAINST UNRANKED TEAMS AND KNOCKING THE TIDE OUT OF THE PLAYOFF.",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "WHAT WAS THE BIGGEST UPSET?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

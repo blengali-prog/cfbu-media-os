@@ -1,0 +1,28 @@
+{
+  "id": "on3-all-america-team",
+  "story": "On3 releases its 2026 All-America team: Utah's Devon Dampier is the first-team QB; Texas and Tennessee each place three players on the first team.",
+  "sources": [
+    {
+      "name": "On3 (Chris Low) via Yahoo Sports, Dec 9, 2026: 2026 On3 All-America first team. QB Devon Dampier (Utah); WR Jeremiah Smith (Ohio State), WR Charlie Becker (Indiana); Texas: Edge Colin Simmons, LB Rasheem Biles, S Jelani McDonald; Tennessee: RB DeSean Bishop, DT Xavier Gilliam, PK Cooper Ranvier",
+      "url": "https://sports.yahoo.com/college-football/articles/2026-on3-college-football-america-142458856.html"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30517051",
+      "credit": "Kevin Jairaj-Imagn Images",
+      "link": "https://imagn.com/setImages/905389/preview/30517051"
+    }
+  },
+  "caption": "Who got SNUBBED? 👀\n\nOn3 released its 2026 All-America team on Wednesday. Utah's Devon Dampier is the first-team quarterback, with Ohio State's Jeremiah Smith and Indiana's Charlie Becker at receiver.\n\nTexas (Colin Simmons, Rasheem Biles, Jelani McDonald) and Tennessee (DeSean Bishop, Xavier Gilliam, Cooper Ranvier) each put three players on the first team, the most of any school.\n\nWho deserved a first-team spot and didn't get one?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "On3's All-America first team is out.\n\nUtah's Devon Dampier is the QB, and Texas and Tennessee lead the way with three first-teamers each.",
+        "photo": "a"
+      }
+    ]
+  }
+}

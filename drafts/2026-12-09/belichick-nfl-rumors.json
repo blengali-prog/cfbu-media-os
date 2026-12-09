@@ -1,0 +1,32 @@
+{
+  "id": "belichick-nfl-rumors",
+  "story": "Asked about NFL speculation before UNC's Duke's Mayo Bowl matchup with Illinois, Bill Belichick didn't deny the rumors and said he's focused on the bowl game.",
+  "sources": [
+    {
+      "name": "Yardbarker (Zac Wassink), Dec 9, 2026, quoting Yahoo Sports' Nick Bromberg: \"I'm focused on the bowl game, and that's what I'm going to talk about\"; \"They're gonna come up. They came up last year... I don't control them.\"; Duke's Mayo Bowl vs. Illinois",
+      "url": "https://www.yardbarker.com/nfl/articles/bill_belichick_declines_to_deny_rumors_suggesting_he_could_leave_north_carolina_for_nfl_return_this_winter/s1_13132_44686385"
+    },
+    {
+      "name": "CBS Sports (Brad Crawford), Dec 8, 2026: Belichick 'stiff arms NFL speculation' ahead of Mayo Bowl vs. Illinois; same bowl-focus quote",
+      "url": "https://www.cbssports.com/nfl/news/bill-belichick-nfl-north-carolina-bowl/"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30356715",
+      "credit": "Bob Donnan-Imagn Images",
+      "link": "https://imagn.com/setImages/902004/preview/30356715"
+    }
+  },
+  "caption": "Is Bill Belichick about to head back to the NFL? 👀\n\nAsked about NFL rumors ahead of North Carolina's Duke's Mayo Bowl matchup with Illinois, Belichick didn't deny them. He said he's focused on the bowl game and that's what he's going to talk about, per Yahoo Sports' Nick Bromberg and CBS Sports.\n\n\"They came up last year,\" Belichick said of the rumors, per Bromberg. \"I don't control them.\"\n\nDoes Belichick coach in the NFL again?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "Bill Belichick was asked about the NFL rumors before UNC's bowl game.\n\nHe didn't deny them. He said he's focused on the bowl game, and that's all he's going to talk about.",
+        "photo": "a"
+      }
+    ]
+  }
+}
