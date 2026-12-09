@@ -1,0 +1,19 @@
+{
+  "id": "michigan-talks-to-dickert",
+  "story": "Michigan has had an initial conversation with Wake Forest's Jake Dickert about its head coaching vacancy, per ESPN's Pete Thamel and The Athletic's Bruce Feldman, while Wake Forest prepares for a CFP quarterfinal.",
+  "sources": [
+    { "name": "Pete Thamel (ESPN) on X, Dec 8, 2026, as quoted by ClickOnDetroit (Brandon Carr): Dickert 'has had an initial conversation with Michigan'", "url": "https://www.clickondetroit.com/sports/2026/12/08/michigan-football-coaching-search-wake-forests-jake-dickert-has-initial-conversation-with-wolverines/" },
+    { "name": "Bruce Feldman (The Athletic) on X, Dec 8, 2026, as quoted by Detroit Sports Nation: initial meeting; Will Stein and Kenny Dillingham meetings scheduled this week", "url": "https://detroitsportsnation.com/michigan-football-coaching-search-will-stein-kenny-dillingham-meetings/richardknight/college-sports/u-of-m-news/12/08/2026/513566/" },
+    { "name": "USA TODAY Sports via Yahoo (Curtright, Brice), Dec 8, 2026: Dickert 'the leading candidate'; Wake 12-1, ACC title, Rose Bowl quarterfinal Jan. 1", "url": "https://sports.yahoo.com/college-football/articles/michigan-coaching-search-updates-jake-223742917.html" }
+  ],
+  "photos": {
+    "a": { "provider": "imagn", "imageId": "30521984", "credit": "Jim Dedmon-Imagn Images", "link": "https://imagn.com/setImages/905458/preview/30521984" }
+  },
+  "caption": "Michigan is going after a PLAYOFF coach. 👀\n\nWake Forest's Jake Dickert has had an initial conversation with Michigan about its head coaching job, ESPN's Pete Thamel and The Athletic's Bruce Feldman reported Tuesday. Sources told USA TODAY Sports that Dickert is the leading candidate.\n\nDickert has Wake Forest at 12-1 with the ACC title and a CFP quarterfinal in the Rose Bowl on Jan. 1. Michigan is also set to meet with Kentucky's Will Stein and Arizona State's Kenny Dillingham this week, per Feldman.\n\nShould Dickert take the Michigan job?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      { "text": "Michigan has reportedly talked with Wake Forest's Jake Dickert about its head coaching job.\n\nHis team is 12-1 and plays a CFP quarterfinal in the Rose Bowl on Jan. 1.", "photo": "a" }
+    ]
+  }
+}

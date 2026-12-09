@@ -1,0 +1,32 @@
+{
+  "id": "coach-of-the-year-race",
+  "story": "The FWAA names 11 finalists for the Eddie Robinson Coach of the Year award, led by turnaround and unbeaten stories at UCLA, UMass, Utah and Wake Forest; Bob Chesney is also named Big Ten Coach of the Year.",
+  "sources": [
+    { "name": "FWAA, Dec 8, 2026: 11 Eddie Robinson Coach of the Year finalists with records; winner announced Dec 17; UCLA 3-9 to 10-3 program-record seven-win jump; UMass 0-12 to 6-6, first six-win season since joining FBS in 2012; Scalley first season at Utah, 13-0", "url": "https://www.sportswriters.net/fwaa/news/2026/12/08/fwaa-selects-11-head-coaches-as-finalists-for-2026-eddie-robinson-coach-of-the-year-award" },
+    { "name": "The Sporting Tribune via Yahoo Sports (Jack Haslett), Dec 8, 2026: Bob Chesney named Big Ten Coach of the Year", "url": "https://sports.yahoo.com/college-football/articles/bob-chesney-named-big-ten-210050502.html" },
+    { "name": "USA TODAY Sports via Yahoo (Curtright, Brice), Dec 8, 2026: Wake Forest program-record 12 wins, ACC title, Rose Bowl quarterfinal Jan. 1", "url": "https://sports.yahoo.com/college-football/articles/michigan-coaching-search-updates-jake-223742917.html" },
+    { "name": "ESPN (Mark Schlabach), Dec 6, 2026: Wake Forest 34-31 over Miami, No. 4 seed and first-round bye", "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff" },
+    { "name": "Deseret News, Dec 4, 2026: Utah wins Big 12 championship over Texas Tech (headline; AP: Utah 34-33 on late TD)", "url": "https://www.deseret.com/sports/2026/12/04/utah-football-wins-big-12-championship-over-texas-tech/" },
+    { "name": "AP via NBC Sports, Dec 1, 2026: TCU hires New Mexico's Jason Eck", "url": "https://www.nbcsports.com/college-football/news/tcu-hires-jason-eck-as-football-coach-after-he-led-big-turnarounds-at-new-mexico-and-idaho" }
+  ],
+  "photos": {
+    "cover": { "provider": "imagn", "imageId": "30465449", "credit": "Kirby Lee-Imagn Images", "link": "https://imagn.com/setImages/904297/preview/30465449" },
+    "s1": { "provider": "imagn", "imageId": "30522903", "credit": "Trevor Ruszkowski-Imagn Images", "link": "https://imagn.com/setImages/905519/preview/30522903" },
+    "s2": { "provider": "imagn", "imageId": "29734417", "credit": "Vincent Carchietta-Imagn Images", "link": "https://imagn.com/setImages/886674/preview/29734417" },
+    "s3": { "provider": "imagn", "imageId": "30514839", "credit": "Jerome Miron-Imagn Images", "link": "https://imagn.com/setImages/905389/preview/30514839" },
+    "s4": { "provider": "imagn", "imageId": "30521980", "credit": "Jim Dedmon-Imagn Images", "link": "https://imagn.com/setImages/905458/preview/30521980" },
+    "closer": { "provider": "imagn", "imageId": "30521397", "credit": "Brett Davis-Imagn Images", "link": "https://imagn.com/setImages/905489/preview/30521397" }
+  },
+  "caption": "Who's the REAL coach of the year? 🏆\n\nThe FWAA named 11 finalists for the Eddie Robinson Coach of the Year award on Tuesday. The winner will be announced Dec. 17.\n\nBob Chesney took UCLA from 3-9 to 10-3 in his first season and was named Big Ten Coach of the Year. Joe Harasymiak took UMass from 0-12 to 6-6.\n\nMorgan Scalley went 13-0 in his first season as Utah's head coach, and Jake Dickert led Wake Forest to a program-record 12 wins and the ACC title.\n\nAlso on the list: Spencer Danielson, Jason Eck (now TCU's coach), Kirk Ferentz, Marcus Freeman, Josh Heupel, Joey McGuire and Kirby Smart.\n\nWho gets your vote? 👇",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      { "role": "cover", "hook": "11 FINALISTS. ONE TROPHY.", "photo": "cover" },
+      { "role": "story", "headline": "CHESNEY FLIPPED UCLA", "detail": "UCLA WENT 3-9 IN 2025. IN BOB CHESNEY'S FIRST SEASON, THE BRUINS WENT 10-3, [[A PROGRAM-RECORD SEVEN-WIN JUMP]], AND HE WAS NAMED BIG TEN COACH OF THE YEAR.", "photo": "s1" },
+      { "role": "story", "headline": "UMASS WENT 0-12 TO 6-6", "detail": "ONE YEAR AFTER A WINLESS SEASON, JOE HARASYMIAK GAVE UMASS [[ITS FIRST SIX-WIN SEASON]] SINCE JOINING THE FBS IN 2012.", "photo": "s2" },
+      { "role": "story", "headline": "SCALLEY WENT 13-0", "detail": "MORGAN SCALLEY HASN'T LOST A GAME IN HIS FIRST SEASON AS UTAH'S HEAD COACH. THE UTES ARE 13-0 AND [[BIG 12 CHAMPIONS]].", "photo": "s3" },
+      { "role": "story", "headline": "DICKERT WON THE ACC", "detail": "WAKE FOREST WON A PROGRAM-RECORD 12 GAMES, BEAT MIAMI 34-31 FOR THE ACC TITLE AND [[EARNED A FIRST-ROUND CFP BYE]].", "photo": "s4" },
+      { "role": "closer", "form": "headline", "headline": "WHO'S YOUR COACH OF THE YEAR?", "photo": "closer" }
+    ]
+  }
+}

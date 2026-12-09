@@ -1,0 +1,27 @@
+{
+  "id": "austin-simmons-going-pro",
+  "story": "Missouri QB Austin Simmons, the SEC leader in TD passes and Jaxson Dart's former backup at Ole Miss, is declaring for the 2027 NFL Draft after one season in Columbia.",
+  "sources": [
+    { "name": "ESPN (Max Olson), Dec 7, 2026, 5:35 PM ET: Simmons declaring per Adam Schefter; 3,078 yds, 28 TD, 6 INT; Ole Miss backup to Dart, ankle injury in second 2025 start, Chambliss took over", "url": "https://www.espn.com/college-football/story/_/id/50717033/missouri-qb-austin-simmons-declares-nfl-draft" },
+    { "name": "Heavy via Yahoo Sports (Jonathan Vankin), Dec 8, 2026: led the SEC in TD passes, 228 of 357 in 12 games", "url": "https://sports.yahoo.com/college-football/articles/sec-leading-touchdown-passer-announces-015618097.html" },
+    { "name": "Columbia Daily Tribune via Yahoo Sports (Calum McAndrew), Dec 8, 2026: Drinkwitz 'projected first-round pick' quote; Matt Zollers starts Texas Bowl vs Baylor Dec 31", "url": "https://sports.yahoo.com/college-football/articles/eli-drinkwitz-says-mizzou-qb-183000111.html" }
+  ],
+  "photos": {
+    "cover": { "provider": "imagn", "imageId": "30467547", "credit": "Jay Biggerstaff-Imagn Images", "link": "https://imagn.com/setImages/904323/preview/30467547" },
+    "s1": { "provider": "imagn", "imageId": "27993689", "credit": "Mark J. Rebilas-Imagn Images", "link": "https://imagn.com/setImages/797198/preview/27993689" },
+    "s2": { "provider": "imagn", "imageId": "30466297", "credit": "Jay Biggerstaff-Imagn Images", "link": "https://imagn.com/setImages/904323/preview/30466297" },
+    "s3": { "provider": "imagn", "imageId": "30353848", "credit": "Dale Zanine-Imagn Images", "link": "https://imagn.com/setImages/901984/preview/30353848" },
+    "closer": { "provider": "imagn", "imageId": "30112926", "credit": "Petre Thomas-Imagn Images", "link": "https://imagn.com/setImages/896258/preview/30112926" }
+  },
+  "caption": "Austin Simmons is going PRO. 🐯\n\nThe Missouri QB is declaring for the 2027 NFL Draft, per ESPN's Adam Schefter. He threw for 3,078 yards, 28 touchdowns (most in the SEC) and 6 interceptions in his first full season as a starter, after two years as Jaxson Dart's backup at Ole Miss.\n\nEli Drinkwitz said the feedback was that Simmons \"was going to be a projected first-round pick.\" Matt Zollers will start the Texas Bowl against Baylor on Dec. 31, per the Columbia Daily Tribune.\n\nDid Simmons make the right call?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      { "role": "cover", "hook": "FROM BACKUP TO FIRST ROUND?", "photo": "cover" },
+      { "role": "story", "headline": "DART'S BACKUP AT OLE MISS", "detail": "AUSTIN SIMMONS SPENT TWO SEASONS BEHIND JAXSON DART. HE WON THE JOB IN 2025, BUT [[AN ANKLE INJURY IN HIS SECOND START]] OPENED THE DOOR FOR TRINIDAD CHAMBLISS.", "photo": "s1" },
+      { "role": "story", "headline": "LED THE SEC IN TD PASSES", "detail": "AFTER TRANSFERRING TO MISSOURI, SIMMONS THREW FOR 3,078 YARDS WITH [[28 TOUCHDOWNS AND SIX INTERCEPTIONS]] IN HIS FIRST FULL SEASON AS A STARTER.", "photo": "s2" },
+      { "role": "story", "headline": "NOW HE'S GOING PRO", "detail": "SIMMONS IS ENTERING THE 2027 NFL DRAFT, PER ESPN. ELI DRINKWITZ SAID THE FEEDBACK HAD HIM AS [[\"A PROJECTED FIRST-ROUND PICK.\"]]", "photo": "s3" },
+      { "role": "closer", "form": "headline", "headline": "RIGHT CALL TO LEAVE AFTER ONE SEASON?", "photo": "closer" }
+    ]
+  }
+}

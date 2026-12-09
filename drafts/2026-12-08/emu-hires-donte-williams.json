@@ -1,0 +1,18 @@
+{
+  "id": "emu-hires-donte-williams",
+  "story": "Eastern Michigan hires Georgia defensive backs coach and associate head coach Donté Williams, who will stay with Georgia through its CFP run.",
+  "sources": [
+    { "name": "AP via ClickOnDetroit, Dec 8, 2026, 7:55 PM: EMU announced the hire Tuesday; Williams, 44, Georgia DBs coach 3 years and associate HC 2; USC interim HC in 2021; stays through Georgia's CFP run; replaces Chris Creighton after 13 years; Eagles 5-7", "url": "https://www.clickondetroit.com/sports/2026/12/09/eastern-michigan-hires-georgia-assistant-donte-williams-as-football-coach" },
+    { "name": "ESPN, Dec 6, 2026: CFP final ranking and bracket (Georgia No. 1 seed)", "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket" }
+  ],
+  "photos": {
+    "a": { "provider": "imagn", "imageId": "17247675", "credit": "Kirby Lee-Imagn Images", "link": "https://imagn.com/setImages/396509/preview/17247675" }
+  },
+  "caption": "Georgia's DBs coach is getting his own program.\n\nEastern Michigan announced Tuesday that it has hired Donté Williams, Georgia's defensive backs coach and associate head coach, according to the AP. He'll stay with the No. 1 Bulldogs through their College Football Playoff run.\n\nWilliams, 44, was USC's interim head coach in 2021. He replaces Chris Creighton, who was let go in November after 13 seasons. The Eagles finished 5-7.\n\nCan Williams turn Eastern Michigan into a winner?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      { "text": "Eastern Michigan has hired Georgia associate head coach Donté Williams as its new head coach.\n\nHe'll finish the playoff run with the No. 1 Bulldogs first.", "photo": "a" }
+    ]
+  }
+}

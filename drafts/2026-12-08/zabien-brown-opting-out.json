@@ -1,0 +1,28 @@
+{
+  "id": "zabien-brown-opting-out",
+  "story": "Alabama CB and team captain Zabien Brown is reportedly expected to skip the Gasparilla Bowl to prepare for the 2027 NFL Draft, joining fellow captain Ryan Coleman-Williams.",
+  "sources": [
+    {
+      "name": "247Sports (Mike Rodak), citing BamaOnline/On3 report Monday (Dec 7, 2026): Brown expected to opt out, no formal announcement; captain; 39 career games, all starts; 6 career INTs, 2 pick-sixes in 2025; Coleman-Williams also expected to opt out",
+      "url": "https://247sports.com/college/alabama/article/report-alabama-cb-zabien-brown-opting-out-of-bowl-game-preparing-for-nfl-draft-294054704/"
+    }
+  ],
+  "photos": {
+    "a": {
+      "provider": "imagn",
+      "imageId": "30111436",
+      "credit": "Randy Sartin-Imagn Images",
+      "link": "https://imagn.com/setImages/896263/preview/30111436"
+    }
+  },
+  "caption": "Alabama's bowl roster keeps shrinking. 👀\n\nCornerback Zabien Brown is expected to skip the Gasparilla Bowl and prepare for the 2027 NFL Draft, per BamaOnline (via 247Sports). He hasn't made a formal announcement yet.\n\nBrown, one of Alabama's 2026 team captains, started all 39 games of his career with six interceptions, two returned for touchdowns. Fellow captain Ryan Coleman-Williams is also expected to opt out.\n\nShould players still suit up for non-playoff bowls?",
+  "post": {
+    "format": "tweet-card",
+    "cards": [
+      {
+        "text": "Alabama CB Zabien Brown is reportedly expected to skip the Gasparilla Bowl to prepare for the NFL Draft.\n\nThat would make two Bama captains sitting out, along with WR Ryan Coleman-Williams.",
+        "photo": "a"
+      }
+    ]
+  }
+}
