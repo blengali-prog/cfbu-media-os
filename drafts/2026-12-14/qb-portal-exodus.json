@@ -1,0 +1,101 @@
+{
+  "id": "qb-portal-exodus",
+  "story": "The QB portal wave begins: K-State's Avery Johnson announces he'll enter, Baylor's DJ Lagway reportedly heads to a third school, and Clemson's Christopher Vizzina plans to transfer; the window runs Jan. 4-13.",
+  "sources": [
+    {
+      "name": "ESPN (Max Olson), Dec 13, 2026: Avery Johnson announced Sunday on Instagram he'll enter the portal; one more year of eligibility; school-record 83 total touchdowns; portal window opens Jan. 4",
+      "url": "https://www.espn.com/college-football/story/_/id/50777109/kansas-state-qb-avery-johnson-enter-transfer-portal"
+    },
+    {
+      "name": "Yahoo Sports transfer portal live updates, Dec 10, 2026: Baylor QB DJ Lagway entering transfer portal (reported, via ESPN's Pete Thamel), 'moving on to a third college football team' after Florida and Baylor",
+      "url": "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-qb-dj-lagway-enters-transfer-portal-after-stints-at-florida-baylor-143756978.html"
+    },
+    {
+      "name": "Clemson On SI (Griffin Barfield), Dec 10, 2026: Christopher Vizzina plans to enter the portal per CBS Sports' Matt Zenitz and Chris Hummer; one year of eligibility remaining",
+      "url": "https://www.si.com/college/clemson/football/clemson-quarterback-enters-transfer-portal-becomes-first-offical-entry"
+    },
+    {
+      "name": "The State (Chapel Fowler) via Yahoo, Dec 10, 2026: Vizzina intent also reported by On3 and ESPN; portal window runs Jan. 4-13, the sole window to enter",
+      "url": "https://sports.yahoo.com/college-football/articles/clemson-football-quarterback-plans-enter-165426127.html"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30114461",
+      "credit": "Scott Sewell-Imagn Images",
+      "link": "https://imagn.com/setImages/896243/preview/30114461"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "30368199",
+      "credit": "Mark J. Rebilas-Imagn Images",
+      "link": "https://imagn.com/setImages/897708/preview/30368199"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30470281",
+      "credit": "Troy Taormina-Imagn Images",
+      "link": "https://imagn.com/setImages/904395/preview/30470281"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "30352935",
+      "credit": "Ashley Tumlin-Imagn Images",
+      "link": "https://imagn.com/setImages/901977/preview/30352935"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "30113726",
+      "credit": "Scott Sewell-Imagn Images",
+      "link": "https://imagn.com/setImages/896243/preview/30113726"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30114467",
+      "credit": "Scott Sewell-Imagn Images",
+      "link": "https://imagn.com/setImages/896243/preview/30114467"
+    }
+  },
+  "caption": "The QB carousel is already spinning. 🔄\n\nKansas State's Avery Johnson announced Sunday that he'll enter the transfer portal, per ESPN. He leaves with a school-record 83 total touchdowns and one year of eligibility left.\n\nBaylor's DJ Lagway is reportedly headed to his third school after Florida and Baylor, and Clemson's Christopher Vizzina plans to transfer, per CBS Sports.\n\nThe portal window runs Jan. 4-13.\n\nWhere should Avery Johnson play next season?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "THE QB EXODUS BEGINS",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "AVERY JOHNSON IS LEAVING",
+        "detail": "KANSAS STATE'S AVERY JOHNSON ANNOUNCED SUNDAY HE'LL ENTER THE PORTAL. HE LEAVES WITH [[A SCHOOL-RECORD 83 TOTAL TOUCHDOWNS]] AND ONE YEAR LEFT.",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "DJ LAGWAY'S THIRD STOP",
+        "detail": "DJ LAGWAY IS REPORTEDLY ENTERING THE PORTAL AFTER STINTS AT FLORIDA AND BAYLOR, MEANING HE'S HEADED TO [[HIS THIRD SCHOOL]].",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "CLEMSON'S VIZZINA TOO",
+        "detail": "CLEMSON QB CHRISTOPHER VIZZINA PLANS TO TRANSFER, PER CBS SPORTS, AND WILL HAVE [[ONE YEAR OF ELIGIBILITY]] LEFT AT HIS NEXT STOP.",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "THE WINDOW OPENS JAN. 4",
+        "detail": "PLAYERS CAN ANNOUNCE THEIR PLANS ANY TIME, BUT THE ONLY WINDOW TO ENTER THE PORTAL RUNS FROM [[JAN. 4 TO JAN. 13]].",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "WHERE SHOULD AVERY JOHNSON GO?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

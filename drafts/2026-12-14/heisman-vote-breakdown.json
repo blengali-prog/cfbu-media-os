@@ -1,0 +1,97 @@
+{
+  "id": "heisman-vote-breakdown",
+  "story": "Full 2026 Heisman voting: Jeremiah Smith won with 618 first-place votes and 2,341 points, 497 ahead of Devon Dampier; first true WR winner since 2020 and Ohio State's eighth, tying USC.",
+  "sources": [
+    {
+      "name": "USA TODAY Sports (John Leuzzi) via Yahoo, Dec 12, 2026: Smith 618 first-place votes, 2,341 points; Dampier 253, 1,844; Lopez 23, 623; Mensah 10, 286; first true WR winner since DeVonta Smith in 2020; first Ohio State winner since Troy Smith in 2006, eighth Buckeye winner, tying USC",
+      "url": "https://sports.yahoo.com/college-football/articles/won-heisman-trophy-2026-voting-010157262.html"
+    },
+    {
+      "name": "NCAA.com (Stan Becton), Dec 12, 2026: 497-point margin; first Ohio State winner since 2006; Ohio State and USC eight winners each; 94 catches, 1,572 yards, 20 TD",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-12/ohio-states-jeremiah-smith-wins-2026-heisman-trophy"
+    },
+    {
+      "name": "Bleacher Report (Timothy Rapp), Dec 12, 2026: finishing order Smith, Dampier, Lopez, Mensah; 94 catches, 1,572 yards, 20 TD",
+      "url": "https://bleacherreport.com/articles/25544491-heisman-trophy-2026-voting-results-stats-jeremiah-smith-devon-dampier-gio-lopez-top-10"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "30577322",
+      "credit": "Todd Van Emst/Heisman Trust via Imagn Images",
+      "link": "https://imagn.com/setImages/906637/preview/30577322"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "30577685",
+      "credit": "Pamela Smith-Imagn Images",
+      "link": "https://imagn.com/setImages/906637/preview/30577685"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "30514836",
+      "credit": "Jerome Miron-Imagn Images",
+      "link": "https://imagn.com/setImages/905389/preview/30514836"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "29843863",
+      "credit": "Adam Cairns/Columbus Dispatch / USA TODAY NETWORK via Imagn Images",
+      "link": "https://imagn.com/setImages/889406/preview/29843863"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "30577719",
+      "credit": "Pamela Smith-Imagn Images",
+      "link": "https://imagn.com/setImages/906637/preview/30577719"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "30577693",
+      "credit": "Pamela Smith-Imagn Images",
+      "link": "https://imagn.com/setImages/906637/preview/30577693"
+    }
+  },
+  "caption": "It wasn't even close. 🏆\n\nJeremiah Smith won the 2026 Heisman Trophy with 618 first-place votes and 2,341 points, per USA TODAY Sports. Utah's Devon Dampier was second with 1,844 points, 497 behind.\n\nWake Forest's Gio Lopez finished third with 623 points, and Miami's Darian Mensah was fourth with 286.\n\nSmith is the first true wide receiver to win since DeVonta Smith in 2020 and Ohio State's first winner since Troy Smith in 2006. The Buckeyes now have eight Heismans, tied with USC for the most.\n\nDid the voters get it right?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "HOW THE HEISMAN WAS WON",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "618 FIRST-PLACE VOTES",
+        "detail": "JEREMIAH SMITH TOOK 618 FIRST-PLACE VOTES AND 2,341 POINTS, [[BEATING DEVON DAMPIER BY 497 POINTS]].",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "DAMPIER A CLEAR NO. 2",
+        "detail": "UTAH'S DEVON DAMPIER FINISHED SECOND WITH 253 FIRST-PLACE VOTES AND 1,844 POINTS. WAKE FOREST'S GIO LOPEZ WAS [[A DISTANT THIRD]] WITH 623.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "FIRST WIDEOUT SINCE 2020",
+        "detail": "SMITH IS THE FIRST TRUE WIDE RECEIVER TO WIN SINCE ALABAMA'S DEVONTA SMITH IN 2020, AFTER [[94 CATCHES, 1,572 YARDS AND 20 TDS]].",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "OHIO STATE TIES USC",
+        "detail": "HE'S THE FIRST BUCKEYE TO WIN SINCE TROY SMITH IN 2006, GIVING OHIO STATE [[ITS EIGHTH HEISMAN]], TIED WITH USC FOR THE MOST.",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "DID THE VOTERS GET IT RIGHT?",
+        "photo": "closer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "brian-kelly-western-michigan",
+  "story": "Western Michigan hires Brian Kelly (five-year deal per ESPN), Notre Dame's all-time winningest coach, about 14 months after LSU let him go; he replaces Lance Taylor, who left for Maryland.",
+  "sources": [
+    {
+      "name": "Cincinnati.com/USA TODAY Network (John Brice) via Yahoo, Dec 12, 2026: WMU confirmed in a release Saturday Dec 12; 113-40 at Notre Dame, program's all-time winningest coach; 34-6 at Cincinnati; back-to-back D-II titles at GVSU 2002-03; fired eight games into the 2025 season, 34-14 at LSU; quote 'Coming back to West Michigan means a great deal to me and my family.'",
+      "url": "https://sports.yahoo.com/college-football/articles/western-michigan-hires-former-uc-210647190.html"
+    },
+    {
+      "name": "FOX Sports coaching carousel tracker, updated Dec 12, 2026: five-year deal per ESPN; GVSU 118-35-2, CMU 19-16 (2004-06), Cincinnati 34-6, Notre Dame 113-40 (2010-21), LSU 34-14 (2022-25); didn't coach in 2026; replaces Lance Taylor (to Maryland)",
+      "url": "https://www.foxsports.com/stories/college-football/coaching-carousel-tracker-fired-list"
+    }
+  ],
+  "photos": {
+    "cover": {
+      "provider": "imagn",
+      "imageId": "17107658",
+      "credit": "Matt Cashore-Imagn Images",
+      "link": "https://imagn.com/setImages/391725/preview/17107658"
+    },
+    "s1": {
+      "provider": "imagn",
+      "imageId": "17271232",
+      "credit": "Darren Yamashita-Imagn Images",
+      "link": "https://imagn.com/setImages/396482/preview/17271232"
+    },
+    "s2": {
+      "provider": "imagn",
+      "imageId": "17271178",
+      "credit": "Darren Yamashita-Imagn Images",
+      "link": "https://imagn.com/setImages/396482/preview/17271178"
+    },
+    "s3": {
+      "provider": "imagn",
+      "imageId": "27304015",
+      "credit": "Stephen Lew-Imagn Images",
+      "link": "https://imagn.com/setImages/765990/preview/27304015"
+    },
+    "s4": {
+      "provider": "imagn",
+      "imageId": "2153274",
+      "credit": "John E. Sokolowski-Imagn Images",
+      "link": "https://imagn.com/setImages/333/preview/2153274"
+    },
+    "closer": {
+      "provider": "imagn",
+      "imageId": "27189181",
+      "credit": "Petre Thomas-Imagn Images",
+      "link": "https://imagn.com/setImages/761284/preview/27189181"
+    }
+  },
+  "caption": "Brian Kelly is BACK in the MAC. 👀\n\nWestern Michigan announced Saturday that Kelly is its new head coach, on a five-year deal per ESPN. He replaces Lance Taylor, who left for Maryland.\n\nKelly went 113-40 at Notre Dame, the most wins in program history, and 34-14 at LSU before he was let go eight games into the 2025 season. He didn't coach in 2026.\n\n\"Coming back to West Michigan means a great deal to me and my family,\" Kelly said, per the Cincinnati Enquirer.\n\nIs this a home run hire for Western Michigan?",
+  "post": {
+    "format": "story-carousel",
+    "slides": [
+      {
+        "role": "cover",
+        "hook": "BRIAN KELLY IS BACK",
+        "photo": "cover"
+      },
+      {
+        "role": "story",
+        "headline": "WESTERN MICHIGAN HIRED HIM",
+        "detail": "WESTERN MICHIGAN ANNOUNCED SATURDAY THAT BRIAN KELLY IS ITS NEW HEAD COACH, ON A [[FIVE-YEAR DEAL]] PER ESPN. HE REPLACES LANCE TAYLOR, WHO LEFT FOR MARYLAND.",
+        "photo": "s1"
+      },
+      {
+        "role": "story",
+        "headline": "NOTRE DAME'S WINNINGEST COACH",
+        "detail": "KELLY WENT 113-40 IN 12 SEASONS AT NOTRE DAME, [[THE MOST WINS IN PROGRAM HISTORY]], BEFORE LEAVING FOR LSU IN 2021.",
+        "photo": "s2"
+      },
+      {
+        "role": "story",
+        "headline": "LSU LET HIM GO IN 2025",
+        "detail": "LSU PARTED WAYS WITH KELLY EIGHT GAMES INTO THE 2025 SEASON AFTER GOING 34-14 IN BATON ROUGE. [[HE DIDN'T COACH IN 2026]].",
+        "photo": "s3"
+      },
+      {
+        "role": "story",
+        "headline": "BACK WHERE IT STARTED",
+        "detail": "BEFORE NOTRE DAME, KELLY WON TWO DIVISION II TITLES AT GRAND VALLEY STATE, COACHED CENTRAL MICHIGAN AND [[WENT 34-6 AT CINCINNATI]].",
+        "photo": "s4"
+      },
+      {
+        "role": "closer",
+        "form": "headline",
+        "headline": "IS THIS A HOME RUN HIRE?",
+        "photo": "closer"
+      }
+    ]
+  }
+}
