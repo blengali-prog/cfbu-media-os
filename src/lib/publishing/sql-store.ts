@@ -1,5 +1,6 @@
 import type { MediaFile, ProviderPost } from "./types";
 import type { JobContext, PublishStore } from "./publisher";
+import { mapLimit } from "../parallel";
 
 /** Minimal SQL surface. PGlite matches it directly; postgres.js is wrapped in src/lib/db.ts. */
 export interface Sql {
@@ -42,18 +43,19 @@ export class SqlPublishStore implements PublishStore {
       const byId = new Map(assets.rows.map((r) => [r.id, r]));
       const expected: string[] = a.rendered_asset_hashes ?? [];
 
-      const media: JobContext["media"] = [];
-      for (const [i, id] of (a.rendered_asset_ids as string[]).entries()) {
+      const approved = (a.rendered_asset_ids as string[]).map((id, i) => {
         const asset = byId.get(id);
         if (!asset) throw new Error(`rendered asset ${id} missing`);
         if (asset.sha256 !== expected[i]) throw new Error(`asset ${id} hash differs from the approved version`);
-        media.push({
-          name: asset.storage_path.split("/").pop()!,
-          mimeType: asset.mime_type as MediaFile["mimeType"],
-          bytes: await this.loadAsset(asset.storage_path),
-          expectedSha256: expected[i],
-        });
-      }
+        return asset;
+      });
+      // Downloads overlap because this transaction holds the job's row lock until they finish.
+      const media: JobContext["media"] = await mapLimit(approved, 4, async (asset, i) => ({
+        name: asset.storage_path.split("/").pop()!,
+        mimeType: asset.mime_type as MediaFile["mimeType"],
+        bytes: await this.loadAsset(asset.storage_path),
+        expectedSha256: expected[i],
+      }));
 
       return {
         jobId,

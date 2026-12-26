@@ -1,6 +1,8 @@
 import satori from "satori";
-import { Resvg } from "@resvg/resvg-js";
+import { renderAsync } from "@resvg/resvg-js";
 import { createHash } from "node:crypto";
+import { availableParallelism } from "node:os";
+import { mapLimit } from "../parallel";
 import { fitText, measurer, type Run } from "./fit";
 import { resolveColor, Scene, type BrandKit, type Layer, type Slide } from "./scene";
 
@@ -72,13 +74,13 @@ export async function renderSlide(slide: Slide, kit: BrandKit): Promise<Rendered
     height: slide.height,
     fonts: kit.fonts.map((f) => ({ name: f.name, data: f.data as ArrayBuffer, weight: f.weight as any, style: "normal" as const })),
   });
-  const png = new Resvg(svg, { fitTo: { mode: "original" }, font: { loadSystemFonts: false } }).render().asPng();
+  // Rasterizing is most of the work; renderAsync runs it off the main thread, so slides can overlap.
+  const png = (await renderAsync(svg, { fitTo: { mode: "original" }, font: { loadSystemFonts: false } })).asPng();
   return { png, sha256: createHash("sha256").update(png).digest("hex"), width: slide.width, height: slide.height };
 }
 
 export async function renderScene(scene: Scene, kit: BrandKit): Promise<RenderedSlide[]> {
   const parsed = Scene.parse(scene);
-  const out: RenderedSlide[] = [];
-  for (const s of parsed.slides) out.push(await renderSlide(s, kit));
-  return out;
+  // Bounded: each slide in flight holds its photo as base64 plus a decoded copy. Node's pool has 4 threads.
+  return mapLimit(parsed.slides, Math.min(4, availableParallelism()), (s) => renderSlide(s, kit));
 }

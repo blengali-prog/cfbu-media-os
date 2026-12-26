@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { mapLimit } from "../parallel";
 import {
   AmbiguousOutcomeError,
   ProviderRejectedError,
@@ -110,8 +111,8 @@ export async function publishApprovedJob(
 
   let mediaIds: string[];
   try {
-    mediaIds = [];
-    for (const m of ctx.media) mediaIds.push((await provider.uploadMedia(m)).mediaId);
+    // Slides upload together; ids stay in slide order.
+    mediaIds = await mapLimit(ctx.media, 4, async (m) => (await provider.uploadMedia(m)).mediaId);
   } catch (err) {
     const error = `media upload failed: ${(err as Error).message}`;
     await store.recordFailed(jobId, error, true); // nothing was posted yet

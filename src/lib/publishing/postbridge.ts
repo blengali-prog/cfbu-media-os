@@ -151,10 +151,12 @@ export class PostBridgeClient implements PublishingProvider {
     }
   }
 
+  /** Reserves the next slot before waiting, so calls made at the same time still space out. */
   private async throttle() {
-    const wait = this.lastCall + MIN_INTERVAL_MS - Date.now();
-    if (wait > 0) await sleep(wait);
-    this.lastCall = Date.now();
+    const now = Date.now();
+    const slot = Math.max(now, this.lastCall + MIN_INTERVAL_MS);
+    this.lastCall = slot;
+    if (slot > now) await sleep(slot - now);
   }
 
   private async withTimeout<R>(fn: (signal: AbortSignal) => Promise<R>): Promise<R> {

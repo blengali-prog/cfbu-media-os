@@ -10,8 +10,21 @@ export const OWNER = "11111111-1111-1111-1111-111111111111";
 export const EDITOR = "22222222-2222-2222-2222-222222222222";
 export const OUTSIDER = "33333333-3333-3333-3333-333333333333";
 
-/** A fresh in-memory Postgres with the real migration applied. */
-export async function freshDb() {
+let template: Promise<PGlite> | null = null;
+let previous: PGlite | null = null;
+
+/**
+ * A fresh in-memory Postgres with the real migrations applied. The migrations run once per
+ * test file; each test gets its own isolated clone of that untouched database. The previous
+ * test's clone is closed first, since each one holds a whole Postgres in memory.
+ */
+export async function freshDb(): Promise<PGlite> {
+  await previous?.close();
+  previous = null;
+  return (previous = (await (await (template ??= migratedDb())).clone()) as PGlite);
+}
+
+export async function migratedDb() {
   const db = new PGlite();
   await db.exec(read("supabase/tests/auth_stub.sql"));
   for (const f of readdirSync(join(root, "supabase/migrations")).filter((f) => f.endsWith(".sql")).sort()) {

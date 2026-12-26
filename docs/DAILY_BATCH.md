@@ -65,7 +65,7 @@ working example). Copy rules live in src/brands/cfb-university/formats.ts and ar
   0-3 emoji, no hashtag walls.
 
 ```bash
-npx tsx scripts/make-post.ts drafts/$DAY/<id>.json --out out/$DAY
+npx tsx scripts/make-post.ts drafts/$DAY/*.json --out out/$DAY    # or one file, for a re-render
 ```
 Fix every BLOCKED message and re-run. Then open each slide PNG and look at it: crop, faces, text over
 busy areas, typos. Re-render until it is clean.

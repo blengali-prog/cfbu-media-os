@@ -150,3 +150,40 @@ describe("publishing through the MOCK Post Bridge", () => {
     expect(m).toBe(encodeMarker("a1b2c3d4e5f6ffffffff"));
   });
 });
+
+describe("overlapping uploads", () => {
+  const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+  it("keeps slides in order even when later uploads finish first", async () => {
+    const real = pb.uploadMedia.bind(pb);
+    pb.uploadMedia = async (f) => { await wait(f.name.includes("slide-1") ? 60 : 5); return real(f); };
+    let sent: string[] = [];
+    const create = pb.createPost.bind(pb);
+    pb.createPost = async (input) => { sent = input.mediaIds.map((id) => pb.media.get(id)!.name); return create(input); };
+    expect((await publishApprovedJob(jobId, store, pb)).kind).toBe("created");
+    expect(sent).toEqual(["slide-1.png", "slide-2.png"]);
+  });
+
+  it("posts nothing when one upload fails, and waits for the others to finish", async () => {
+    let inFlight = 0;
+    pb.uploadMedia = async (f) => {
+      inFlight++;
+      try { await wait(f.name.includes("slide-1") ? 5 : 40); if (f.name.includes("slide-1")) throw new Error("boom"); return { mediaId: "x" }; }
+      finally { inFlight--; }
+    };
+    expect(await publishApprovedJob(jobId, store, pb)).toMatchObject({ kind: "failed", retryable: true });
+    expect(inFlight).toBe(0);
+    expect(pb.posts).toHaveLength(0);
+  });
+});
+
+describe("Post Bridge rate limit", () => {
+  it("spaces out calls that start at the same moment", async () => {
+    const { PostBridgeClient } = await import("../../src/lib/publishing/postbridge");
+    const at: number[] = [];
+    const client = new PostBridgeClient("test-key", (async () => { at.push(performance.now()); return new Response("{}"); }) as typeof fetch);
+    await Promise.all(Array.from({ length: 5 }, (_, i) => client.getPost(String(i))));
+    const gaps = at.slice(1).map((t, i) => t - at[i]);
+    expect(Math.min(...gaps)).toBeGreaterThan(90);
+  });
+});
