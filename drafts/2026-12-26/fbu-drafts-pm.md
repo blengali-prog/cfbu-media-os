@@ -114,6 +114,39 @@ Sources:
 
 ---
 
-## 3. Tweet card (plain): Bengals at Colts
+## 3. Tweet card (plain): Samaje Perine carries the Bengals past the Colts 41-23
 
-Written after the final. See the follow-up message.
+Card text:
+The Bengals hadn’t had a 20-yard run ALL season. Samaje Perine broke a 58-yarder on the game’s second play and finished with a career-high 137 yards.
+
+Caption:
+Samaje Perine stepped in and took over 🐅
+
+With Chase Brown out (ankle), Perine ran 20 times for a career-high 137 yards and scored twice: a 1-yard run and a 3-yard catch. His 58-yard run on the game’s second play was Cincinnati’s first 20-yard rush of the season.
+
+Joe Burrow threw 4 TDs, and the defense forced 5 Colts turnovers. Bengals 41, Colts 23.
+
+At 10-5, Cincinnati hosts Baltimore on Thursday.
+
+Should Perine keep the job when Brown is back? 👇
+
+#Bengals #SamajePerine #NFL
+
+Check before approving:
+- Score: Bengals 41, Colts 23, Saturday Dec 26 at Lucas Oil Stadium (AP/Michael Marot, PFT/Josh Alper, WKRC Local 12).
+- Perine 20-137, 2 TD (1-yd run, 3-yd catch), 3 catches for 29: AP, Local 12, PFT, and the Cincinnati Enquirer (Kelsey Conway).
+- Career high: AP only (previous best 117). It isn't surprising, but it is single-source. Drop "career-high" if you want everything double-sourced.
+- First 20-yard run of the season: AP, Enquirer, FOX live blog. The 58-yarder came on the second play of the game (Enquirer, FOX).
+- Burrow 17-of-23, 117 yards, 4 TD, 0 INT (AP, Local 12). PFT says Joe Flacco finished the game.
+- 5 takeaways, 4 INTs plus a Richardson fumble (AP, Local 12, PFT). Left out: PFT calls Richardson's 5 turnovers the most by any player this season. Only PFT has it.
+- Record: Bengals 10-5 (Enquirer; 9-5 before kickoff per FOX). Next game vs. Baltimore on Thursday (AP, PFT). The AFC North clinch scenario is left out because no source spells it out clearly.
+- Timing: post tonight or tomorrow morning.
+
+Photo: the Imagn search didn't run. The built-in browser on Sami's computer went offline before I could search. Shot needed: Perine running with the ball vs. the Colts at Lucas Oil Stadium, Dec 26, 2026, face visible, at least 1080x1080. The 58-yard run in the 1st quarter or his 1-yard TD in the 2nd would be best. Search "Samaje Perine Colts" on imagn.com; Imagn staff credits come first.
+
+Sources:
+- AP (Michael Marot) via ClickOnDetroit, Dec 26, 2026: score, Perine career high, first 20-yard run, Burrow line, takeaways, next game: https://www.clickondetroit.com/sports/2026/12/27/perines-strong-running-gives-afc-north-leading-bengals-boost-in-crucial-41-23-victory-over-colts/
+- PFT (Josh Alper), Dec 26, 2026: https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title
+- WKRC Local 12, Dec 26, 2026: https://local12.com/sports/bengals/bengals-rout-colts-41-23-behind-five-takeaways-four-joe-burrow-touchdown-passes-interceptions-semaje-perine
+- Cincinnati Enquirer (Kelsey Conway) on Yahoo, Dec 26, 2026: Perine line, 10-5: https://sports.yahoo.com/nfl/articles/bengals-move-game-closer-securing-003628798.html
+- FOX Sports live blog, Dec 26, 2026: first 20-yard rush of 2026, pregame 9-5: https://www.foxsports.com/live-blog/nfl/bengals-vs-colts-live-updates-score
